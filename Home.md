@@ -28,7 +28,7 @@ In the tables below, each line represents:
 
 ## 2025
 
-| Month                  | Builds | Images | Commits                                                                                         |
-| ---------------------- | ------ | ------ | ----------------------------------------------------------------------------------------------- |
-| [`2025-02`](./2025-02) | 0      | 350    | [60](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2025-02-01&until=2025-02-28) |
-| **Total**              | 0      | 350    | [60](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2025-01-01&until=2025-12-31) |
+| Month                  |   Builds |   Images | Commits                                                                                            |
+|------------------------|----------|----------|----------------------------------------------------------------------------------------------------|
+| [`2025-02`](./2025-02) |        0 |      375 | [62](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2025-02-01&until=2025-02-28) |
+| **Total**              |        0 |      375 | [62](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2025-01-01&until=2025-12-31) |
