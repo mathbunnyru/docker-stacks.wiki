@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-03-10T01:30:53Z
+- Build timestamp: 2025-03-10T03:38:23Z
 - Docker image: `quay.io/mathbunnyru/pyspark-notebook:22efe37e400e`
 - Docker image size: 4.5GB
 - Git commit SHA: [22efe37e400eaf47d0d24a107900949c8d87c096](https://github.com/mathbunnyru/docker-stacks/commit/22efe37e400eaf47d0d24a107900949c8d87c096)
@@ -26,7 +26,7 @@ Python 3.12.9
     conda-build version : not installed
          python version : 3.12.9.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=neoverse_n1
+       virtual packages : __archspec=1=neoverse_n2
                           __conda=25.1.1=0
                           __glibc=2.39=0
                           __linux=6.8.0=0
