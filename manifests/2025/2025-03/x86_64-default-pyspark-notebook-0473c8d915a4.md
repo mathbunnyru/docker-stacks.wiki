@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-03-28T15:18:52Z
+- Build timestamp: 2025-03-31T03:52:21Z
 - Docker image: `quay.io/mathbunnyru/pyspark-notebook:0473c8d915a4`
 - Docker image size: 4.5GB
 - Git commit SHA: [0473c8d915a4cb5ff292e8d904f4937679a273ce](https://github.com/mathbunnyru/docker-stacks/commit/0473c8d915a4cb5ff292e8d904f4937679a273ce)
@@ -80,7 +80,7 @@ List of packages in environment: "/opt/conda"
 ──────────────────────────────────────────────────────────────────────────────────────────
   _libgcc_mutex                     0.1             conda_forge              conda-forge
   _openmp_mutex                     4.5             2_gnu                    conda-forge
-  alembic                           1.15.1          pyhd8ed1ab_0             conda-forge
+  alembic                           1.15.2          pyhd8ed1ab_0             conda-forge
   altair                            5.5.0           pyhd8ed1ab_1             conda-forge
   annotated-types                   0.7.0           pyhd8ed1ab_1             conda-forge
   anyio                             4.9.0           pyh29332c3_0             conda-forge
@@ -133,7 +133,7 @@ List of packages in environment: "/opt/conda"
   cached-property                   1.5.2           hd8ed1ab_1               conda-forge
   cached_property                   1.5.2           pyha770c72_1             conda-forge
   certifi                           2025.1.31       pyhd8ed1ab_0             conda-forge
-  certipy                           0.2.1           pyhd8ed1ab_1             conda-forge
+  certipy                           0.2.2           pyhd8ed1ab_0             conda-forge
   cffi                              1.17.1          py312h06ac9bb_0          conda-forge
   charls                            2.4.2           h59595ed_0               conda-forge
   charset-normalizer                3.4.1           pyhd8ed1ab_0             conda-forge
@@ -169,7 +169,7 @@ List of packages in environment: "/opt/conda"
   fqdn                              1.5.1           pyhd8ed1ab_1             conda-forge
   freetype                          2.13.3          h48d6fc4_0               conda-forge
   frozendict                        2.4.6           py312h66e93f0_0          conda-forge
-  fsspec                            2025.3.0        pyhd8ed1ab_0             conda-forge
+  fsspec                            2025.3.1        pyhd8ed1ab_0             conda-forge
   gflags                            2.2.2           h5888daf_1005            conda-forge
   giflib                            5.2.2           hd590300_0               conda-forge
   gitdb                             4.0.12          pyhd8ed1ab_0             conda-forge
@@ -240,7 +240,7 @@ List of packages in environment: "/opt/conda"
   libarrow-acero                    19.0.1          hcb10f89_5_cpu           conda-forge
   libarrow-dataset                  19.0.1          hcb10f89_5_cpu           conda-forge
   libarrow-substrait                19.0.1          h1bed206_5_cpu           conda-forge
-  libavif16                         1.2.1           h63b8bd6_0               conda-forge
+  libavif16                         1.2.1           hbb36593_2               conda-forge
   libblas                           3.9.0           31_h59b9bed_openblas     conda-forge
   libbrotlicommon                   1.1.0           hb9d3cd8_2               conda-forge
   libbrotlidec                      1.1.0           hb9d3cd8_2               conda-forge
@@ -409,11 +409,11 @@ List of packages in environment: "/opt/conda"
   sniffio                           1.3.1           pyhd8ed1ab_1             conda-forge
   sortedcontainers                  2.4.0           pyhd8ed1ab_1             conda-forge
   soupsieve                         2.5             pyhd8ed1ab_1             conda-forge
-  spdlog                            1.15.1          h10b92b3_1               conda-forge
+  spdlog                            1.15.2          h10b92b3_0               conda-forge
   sqlalchemy                        2.0.40          py312h66e93f0_0          conda-forge
   stack_data                        0.6.3           pyhd8ed1ab_1             conda-forge
   statsmodels                       0.14.4          py312hc0a28a1_0          conda-forge
-  svt-av1                           3.0.1           h5888daf_0               conda-forge
+  svt-av1                           3.0.2           h5888daf_0               conda-forge
   sympy                             1.13.3          pyh2585a3b_105           conda-forge
   tblib                             3.0.0           pyhd8ed1ab_1             conda-forge
   terminado                         0.18.1          pyh0d859eb_0             conda-forge
@@ -428,8 +428,8 @@ List of packages in environment: "/opt/conda"
   traitlets                         5.14.3          pyhd8ed1ab_1             conda-forge
   truststore                        0.10.1          pyh29332c3_0             conda-forge
   types-python-dateutil             2.9.0.20241206  pyhd8ed1ab_0             conda-forge
-  typing-extensions                 4.12.2          hd8ed1ab_1               conda-forge
-  typing_extensions                 4.12.2          pyha770c72_1             conda-forge
+  typing-extensions                 4.13.0          h9fa5a19_1               conda-forge
+  typing_extensions                 4.13.0          pyh29332c3_1             conda-forge
   typing_utils                      0.1.0           pyhd8ed1ab_1             conda-forge
   tzdata                            2025b           h78e105d_0               conda-forge
   unicodedata2                      16.0.0          py312h66e93f0_0          conda-forge
