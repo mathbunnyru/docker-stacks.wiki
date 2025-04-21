@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-04-14T03:42:54Z
+- Build timestamp: 2025-04-21T03:47:06Z
 - Docker image: `quay.io/mathbunnyru/minimal-notebook:cbe74ff1da41`
-- Docker image size: 1.49GB
+- Docker image size: 1.5GB
 - Git commit SHA: [cbe74ff1da41feb79495bbdc77ebc36cfcb19ea4](https://github.com/mathbunnyru/docker-stacks/commit/cbe74ff1da41feb79495bbdc77ebc36cfcb19ea4)
 - Git commit message:
 
@@ -92,7 +92,7 @@ List of packages in environment: "/opt/conda"
   async_generator                1.10            pyhd8ed1ab_2        conda-forge
   attrs                          25.3.0          pyh71513ae_0        conda-forge
   babel                          2.17.0          pyhd8ed1ab_0        conda-forge
-  beautifulsoup4                 4.13.3          pyha770c72_0        conda-forge
+  beautifulsoup4                 4.13.4          pyha770c72_0        conda-forge
   bleach                         6.2.0           pyh29332c3_4        conda-forge
   bleach-with-css                6.2.0           h82add2a_4          conda-forge
   blinker                        1.9.0           pyhff2d567_0        conda-forge
@@ -124,7 +124,7 @@ List of packages in environment: "/opt/conda"
   fmt                            11.1.4          h07f6e7f_1          conda-forge
   fqdn                           1.5.1           pyhd8ed1ab_1        conda-forge
   frozendict                     2.4.6           py312h66e93f0_0     conda-forge
-  greenlet                       3.1.1           py312h2ec8cdc_1     conda-forge
+  greenlet                       3.2.0           py312h2ec8cdc_0     conda-forge
   h11                            0.14.0          pyhd8ed1ab_1        conda-forge
   h2                             4.2.0           pyhd8ed1ab_0        conda-forge
   hpack                          4.1.0           pyhd8ed1ab_0        conda-forge
@@ -153,8 +153,8 @@ List of packages in environment: "/opt/conda"
   jupyter_events                 0.12.0          pyh29332c3_0        conda-forge
   jupyter_server                 2.15.0          pyhd8ed1ab_0        conda-forge
   jupyter_server_terminals       0.5.3           pyhd8ed1ab_1        conda-forge
-  jupyterhub-base                5.2.1           pyh31011fe_0        conda-forge
-  jupyterhub-singleuser          5.2.1           pyh31011fe_0        conda-forge
+  jupyterhub-base                5.3.0           pyhda7c55b_0        conda-forge
+  jupyterhub-singleuser          5.3.0           h4422900_0          conda-forge
   jupyterlab                     4.4.0           pyhd8ed1ab_0        conda-forge
   jupyterlab_pygments            0.3.0           pyhd8ed1ab_2        conda-forge
   jupyterlab_server              2.27.3          pyhd8ed1ab_1        conda-forge
@@ -206,7 +206,7 @@ List of packages in environment: "/opt/conda"
   oauthlib                       3.2.2           pyhd8ed1ab_1        conda-forge
   openssl                        3.5.0           h7b32b05_0          conda-forge
   overrides                      7.7.0           pyhd8ed1ab_1        conda-forge
-  packaging                      24.2            pyhd8ed1ab_2        conda-forge
+  packaging                      25.0            pyhd8ed1ab_0        conda-forge
   pamela                         1.2.0           pyhd8ed1ab_1        conda-forge
   pandocfilters                  1.5.0           pyhd8ed1ab_0        conda-forge
   parso                          0.8.4           pyhd8ed1ab_1        conda-forge
@@ -217,7 +217,7 @@ List of packages in environment: "/opt/conda"
   platformdirs                   4.3.7           pyh29332c3_0        conda-forge
   pluggy                         1.5.0           pyhd8ed1ab_1        conda-forge
   prometheus_client              0.21.1          pyhd8ed1ab_0        conda-forge
-  prompt-toolkit                 3.0.50          pyha770c72_0        conda-forge
+  prompt-toolkit                 3.0.51          pyha770c72_0        conda-forge
   psutil                         7.0.0           py312h66e93f0_0     conda-forge
   ptyprocess                     0.7.0           pyhd8ed1ab_1        conda-forge
   pure_eval                      0.2.3           pyhd8ed1ab_1        conda-forge
@@ -248,7 +248,7 @@ List of packages in environment: "/opt/conda"
   ruamel.yaml                    0.18.10         py312h66e93f0_0     conda-forge
   ruamel.yaml.clib               0.2.8           py312h66e93f0_1     conda-forge
   send2trash                     1.8.3           pyh0d859eb_1        conda-forge
-  setuptools                     78.1.0          pyhff2d567_0        conda-forge
+  setuptools                     78.1.1          pyhff2d567_0        conda-forge
   simdjson                       3.12.3          h84d6215_0          conda-forge
   six                            1.17.0          pyhd8ed1ab_0        conda-forge
   sniffio                        1.3.1           pyhd8ed1ab_1        conda-forge
@@ -397,7 +397,7 @@ libpaper-utils/now 1.1.29build1 amd64 [installed,local]
 libpaper1/now 1.1.29build1 amd64 [installed,local]
 libpcre2-8-0/now 10.42-4ubuntu2.1 amd64 [installed,local]
 libpdfbox-java/now 1:1.8.16-5 all [installed,local]
-libperl5.38t64/now 5.38.2-3.2build2.1 amd64 [installed,local]
+libperl5.38t64/now 5.38.2-3.2ubuntu0.1 amd64 [installed,local]
 libpixman-1-0/now 0.42.2-1build1 amd64 [installed,local]
 libpng16-16t64/now 1.6.43-5build1 amd64 [installed,local]
 libpotrace0/now 1.16-2build1 amd64 [installed,local]
@@ -465,9 +465,9 @@ openssl/now 3.0.13-0ubuntu3.5 amd64 [installed,local]
 pandoc-data/now 3.1.3-1 all [installed,local]
 pandoc/now 3.1.3+ds-2 amd64 [installed,local]
 passwd/now 1:4.13+dfsg1-4ubuntu3.2 amd64 [installed,local]
-perl-base/now 5.38.2-3.2build2.1 amd64 [installed,local]
-perl-modules-5.38/now 5.38.2-3.2build2.1 all [installed,local]
-perl/now 5.38.2-3.2build2.1 amd64 [installed,local]
+perl-base/now 5.38.2-3.2ubuntu0.1 amd64 [installed,local]
+perl-modules-5.38/now 5.38.2-3.2ubuntu0.1 all [installed,local]
+perl/now 5.38.2-3.2ubuntu0.1 amd64 [installed,local]
 preview-latex-style/now 13.2-1 all [installed,local]
 procps/now 2:4.0.4-4ubuntu3.2 amd64 [installed,local]
 python3-minimal/now 3.12.3-0ubuntu2 amd64 [installed,local]

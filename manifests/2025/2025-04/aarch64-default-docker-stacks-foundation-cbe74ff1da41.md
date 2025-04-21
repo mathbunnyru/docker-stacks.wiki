@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-04-14T03:38:09Z
+- Build timestamp: 2025-04-21T03:42:10Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:cbe74ff1da41`
-- Docker image size: 386MB
+- Docker image size: 394MB
 - Git commit SHA: [cbe74ff1da41feb79495bbdc77ebc36cfcb19ea4](https://github.com/mathbunnyru/docker-stacks/commit/cbe74ff1da41feb79495bbdc77ebc36cfcb19ea4)
 - Git commit message:
 
@@ -139,7 +139,7 @@ List of packages in environment: "/opt/conda"
   ncurses                  6.5           ha32ae93_3          conda-forge
   nlohmann_json            3.11.3        h0a1ffab_1          conda-forge
   openssl                  3.5.0         hd08dc88_0          conda-forge
-  packaging                24.2          pyhd8ed1ab_2        conda-forge
+  packaging                25.0          pyhd8ed1ab_0        conda-forge
   pip                      25.0.1        pyh8b19718_0        conda-forge
   platformdirs             4.3.7         pyh29332c3_0        conda-forge
   pluggy                   1.5.0         pyhd8ed1ab_1        conda-forge
@@ -155,7 +155,7 @@ List of packages in environment: "/opt/conda"
   requests                 2.32.3        pyhd8ed1ab_1        conda-forge
   ruamel.yaml              0.18.10       py312hb2c0f52_0     conda-forge
   ruamel.yaml.clib         0.2.8         py312hb2c0f52_1     conda-forge
-  setuptools               78.1.0        pyhff2d567_0        conda-forge
+  setuptools               78.1.1        pyhff2d567_0        conda-forge
   simdjson                 3.12.3        h17cf362_0          conda-forge
   spdlog                   1.15.2        h7344f28_0          conda-forge
   tk                       8.6.13        h194ca79_0          conda-forge
@@ -267,7 +267,7 @@ ncurses-bin/now 6.4+20240113-1ubuntu2 arm64 [installed,local]
 netbase/now 6.4 all [installed,local]
 openssl/now 3.0.13-0ubuntu3.5 arm64 [installed,local]
 passwd/now 1:4.13+dfsg1-4ubuntu3.2 arm64 [installed,local]
-perl-base/now 5.38.2-3.2build2.1 arm64 [installed,local]
+perl-base/now 5.38.2-3.2ubuntu0.1 arm64 [installed,local]
 procps/now 2:4.0.4-4ubuntu3.2 arm64 [installed,local]
 sed/now 4.9-2build1 arm64 [installed,local]
 sensible-utils/now 0.0.22 all [installed,local]
