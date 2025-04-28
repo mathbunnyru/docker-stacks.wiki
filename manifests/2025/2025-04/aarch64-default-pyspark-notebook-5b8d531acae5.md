@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-04-26T01:25:17Z
+- Build timestamp: 2025-04-28T04:00:05Z
 - Docker image: `quay.io/mathbunnyru/pyspark-notebook:5b8d531acae5`
-- Docker image size: 4.45GB
+- Docker image size: 4.48GB
 - Git commit SHA: [5b8d531acae5ef4f56a75961d68bfdaaf1ea0fb8](https://github.com/mathbunnyru/docker-stacks/commit/5b8d531acae5ef4f56a75961d68bfdaaf1ea0fb8)
 - Git commit message:
 
@@ -130,7 +130,7 @@ List of packages in environment: "/opt/conda"
   bzip2                             1.0.8           h68df207_7               conda-forge
   c-ares                            1.34.5          h86ecc28_0               conda-forge
   c-blosc2                          2.15.2          h6221edb_1               conda-forge
-  ca-certificates                   2025.1.31       hbd8a1cb_1               conda-forge
+  ca-certificates                   2025.4.26       hbd8a1cb_0               conda-forge
   cached-property                   1.5.2           hd8ed1ab_1               conda-forge
   cached_property                   1.5.2           pyha770c72_1             conda-forge
   certifi                           2025.1.31       pyhd8ed1ab_0             conda-forge
@@ -198,7 +198,7 @@ List of packages in environment: "/opt/conda"
   importlib_resources               6.5.2           pyhd8ed1ab_0             conda-forge
   ipykernel                         6.29.5          pyh3099207_0             conda-forge
   ipympl                            0.9.7           pyhd8ed1ab_1             conda-forge
-  ipython                           9.1.0           pyhfb0248b_0             conda-forge
+  ipython                           9.2.0           pyhfb0248b_0             conda-forge
   ipython_genutils                  0.2.0           pyhd8ed1ab_2             conda-forge
   ipython_pygments_lexers           1.1.1           pyhd8ed1ab_0             conda-forge
   ipywidgets                        8.1.6           pyhd8ed1ab_0             conda-forge
@@ -318,7 +318,7 @@ List of packages in environment: "/opt/conda"
   msgpack-python                    1.1.0           py312h451a7dd_0          conda-forge
   munkres                           1.1.4           pyh9f0ad1d_0             conda-forge
   narwhals                          1.36.0          pyh29332c3_0             conda-forge
-  nbclassic                         1.2.0           pyhd8ed1ab_0             conda-forge
+  nbclassic                         1.3.0           pyh29332c3_0             conda-forge
   nbclient                          0.10.2          pyhd8ed1ab_0             conda-forge
   nbconvert-core                    7.16.6          pyh29332c3_0             conda-forge
   nbdime                            4.0.2           pyhd8ed1ab_1             conda-forge
@@ -349,7 +349,7 @@ List of packages in environment: "/opt/conda"
   pexpect                           4.9.0           pyhd8ed1ab_1             conda-forge
   pickleshare                       0.7.5           pyhd8ed1ab_1004          conda-forge
   pillow                            11.1.0          py312h719f0cf_0          conda-forge
-  pip                               25.0.1          pyh8b19718_0             conda-forge
+  pip                               25.1            pyh8b19718_0             conda-forge
   pkgutil-resolve-name              1.3.10          pyhd8ed1ab_2             conda-forge
   platformdirs                      4.3.7           pyh29332c3_0             conda-forge
   pluggy                            1.5.0           pyhd8ed1ab_1             conda-forge

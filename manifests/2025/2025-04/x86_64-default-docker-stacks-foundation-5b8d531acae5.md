@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-04-26T01:05:29Z
+- Build timestamp: 2025-04-28T03:40:49Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:5b8d531acae5`
 - Docker image size: 373MB
 - Git commit SHA: [5b8d531acae5ef4f56a75961d68bfdaaf1ea0fb8](https://github.com/mathbunnyru/docker-stacks/commit/5b8d531acae5ef4f56a75961d68bfdaaf1ea0fb8)
@@ -87,7 +87,7 @@ List of packages in environment: "/opt/conda"
   brotli-python            1.1.0         py312h2ec8cdc_2     conda-forge
   bzip2                    1.0.8         h4bc722e_7          conda-forge
   c-ares                   1.34.5        hb9d3cd8_0          conda-forge
-  ca-certificates          2025.1.31     hbd8a1cb_1          conda-forge
+  ca-certificates          2025.4.26     hbd8a1cb_0          conda-forge
   certifi                  2025.1.31     pyhd8ed1ab_0        conda-forge
   cffi                     1.17.1        py312h06ac9bb_0     conda-forge
   charset-normalizer       3.4.1         pyhd8ed1ab_0        conda-forge
@@ -142,7 +142,7 @@ List of packages in environment: "/opt/conda"
   nlohmann_json            3.11.3        he02047a_1          conda-forge
   openssl                  3.5.0         h7b32b05_0          conda-forge
   packaging                25.0          pyh29332c3_1        conda-forge
-  pip                      25.0.1        pyh8b19718_0        conda-forge
+  pip                      25.1          pyh8b19718_0        conda-forge
   platformdirs             4.3.7         pyh29332c3_0        conda-forge
   pluggy                   1.5.0         pyhd8ed1ab_1        conda-forge
   pybind11-abi             4             hd8ed1ab_3          conda-forge
