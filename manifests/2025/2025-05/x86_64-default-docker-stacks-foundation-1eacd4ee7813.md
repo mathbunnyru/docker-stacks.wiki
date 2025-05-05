@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-05-01T01:01:19Z
+- Build timestamp: 2025-05-05T03:42:02Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:1eacd4ee7813`
-- Docker image size: 372MB
+- Docker image size: 371MB
 - Git commit SHA: [1eacd4ee78139d9e1dce107bf83ba604202d16ed](https://github.com/mathbunnyru/docker-stacks/commit/1eacd4ee78139d9e1dce107bf83ba604202d16ed)
 - Git commit message:
 
@@ -88,7 +88,7 @@ List of packages in environment: "/opt/conda"
   ca-certificates          2025.4.26     hbd8a1cb_0          conda-forge
   certifi                  2025.1.31     pyhd8ed1ab_0        conda-forge
   cffi                     1.17.1        py312h06ac9bb_0     conda-forge
-  charset-normalizer       3.4.1         pyhd8ed1ab_0        conda-forge
+  charset-normalizer       3.4.2         pyhd8ed1ab_0        conda-forge
   colorama                 0.4.6         pyhd8ed1ab_1        conda-forge
   conda                    25.3.1        py312h7900ff3_1     conda-forge
   conda-libmamba-solver    25.4.0        pyhd8ed1ab_0        conda-forge
@@ -138,9 +138,9 @@ List of packages in environment: "/opt/conda"
   menuinst                 2.2.0         py312h7900ff3_0     conda-forge
   ncurses                  6.5           h2d0b736_3          conda-forge
   nlohmann_json            3.11.3        he02047a_1          conda-forge
-  openssl                  3.5.0         h7b32b05_0          conda-forge
+  openssl                  3.5.0         h7b32b05_1          conda-forge
   packaging                25.0          pyh29332c3_1        conda-forge
-  pip                      25.1          pyh8b19718_0        conda-forge
+  pip                      25.1.1        pyh8b19718_0        conda-forge
   platformdirs             4.3.7         pyh29332c3_0        conda-forge
   pluggy                   1.5.0         pyhd8ed1ab_1        conda-forge
   pybind11-abi             4             hd8ed1ab_3          conda-forge
@@ -155,7 +155,7 @@ List of packages in environment: "/opt/conda"
   requests                 2.32.3        pyhd8ed1ab_1        conda-forge
   ruamel.yaml              0.18.10       py312h66e93f0_0     conda-forge
   ruamel.yaml.clib         0.2.8         py312h66e93f0_1     conda-forge
-  setuptools               79.0.1        pyhff2d567_0        conda-forge
+  setuptools               80.1.0        pyhff2d567_0        conda-forge
   simdjson                 3.12.3        h84d6215_0          conda-forge
   tk                       8.6.13        noxft_h4845f30_101  conda-forge
   tqdm                     4.67.1        pyhd8ed1ab_1        conda-forge

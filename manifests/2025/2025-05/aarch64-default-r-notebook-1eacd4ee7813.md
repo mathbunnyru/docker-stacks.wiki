@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-05-01T01:14:17Z
+- Build timestamp: 2025-05-05T03:54:25Z
 - Docker image: `quay.io/mathbunnyru/r-notebook:1eacd4ee7813`
 - Docker image size: 3.2GB
 - Git commit SHA: [1eacd4ee78139d9e1dce107bf83ba604202d16ed](https://github.com/mathbunnyru/docker-stacks/commit/1eacd4ee78139d9e1dce107bf83ba604202d16ed)
@@ -109,7 +109,7 @@ List of packages in environment: "/opt/conda"
   certifi                        2025.1.31       pyhd8ed1ab_0          conda-forge
   certipy                        0.2.2           pyhd8ed1ab_0          conda-forge
   cffi                           1.17.1          py312hac81daf_0       conda-forge
-  charset-normalizer             3.4.1           pyhd8ed1ab_0          conda-forge
+  charset-normalizer             3.4.2           pyhd8ed1ab_0          conda-forge
   colorama                       0.4.6           pyhd8ed1ab_1          conda-forge
   comm                           0.2.2           pyhd8ed1ab_1          conda-forge
   conda                          25.3.1          py312h996f985_1       conda-forge
@@ -117,7 +117,7 @@ List of packages in environment: "/opt/conda"
   conda-package-handling         2.4.0           pyh7900ff3_2          conda-forge
   conda-package-streaming        0.11.0          pyhd8ed1ab_1          conda-forge
   cpp-expected                   1.1.0           h17cf362_1            conda-forge
-  cryptography                   44.0.2          py312he723553_0       conda-forge
+  cryptography                   44.0.3          py312he723553_0       conda-forge
   curl                           8.13.0          h6702fde_0            conda-forge
   debugpy                        1.8.14          py312h6f74592_0       conda-forge
   decorator                      5.2.1           pyhd8ed1ab_0          conda-forge
@@ -248,7 +248,7 @@ List of packages in environment: "/opt/conda"
   notebook                       7.4.1           pyhd8ed1ab_0          conda-forge
   notebook-shim                  0.2.4           pyhd8ed1ab_1          conda-forge
   oauthlib                       3.2.2           pyhd8ed1ab_1          conda-forge
-  openssl                        3.5.0           hd08dc88_0            conda-forge
+  openssl                        3.5.0           hd08dc88_1            conda-forge
   overrides                      7.7.0           pyhd8ed1ab_1          conda-forge
   packaging                      25.0            pyh29332c3_1          conda-forge
   pamela                         1.2.0           pyhd8ed1ab_1          conda-forge
@@ -259,7 +259,7 @@ List of packages in environment: "/opt/conda"
   pcre2                          10.44           hf4ec17f_2            conda-forge
   pexpect                        4.9.0           pyhd8ed1ab_1          conda-forge
   pickleshare                    0.7.5           pyhd8ed1ab_1004       conda-forge
-  pip                            25.1            pyh8b19718_0          conda-forge
+  pip                            25.1.1          pyh8b19718_0          conda-forge
   pixman                         0.46.0          h86a87f0_0            conda-forge
   pkgutil-resolve-name           1.3.10          pyhd8ed1ab_2          conda-forge
   platformdirs                   4.3.7           pyh29332c3_0          conda-forge
@@ -412,7 +412,7 @@ List of packages in environment: "/opt/conda"
   r-pillar                       1.10.2          r44hc72bb7e_0         conda-forge
   r-pkgbuild                     1.4.7           r44hc72bb7e_0         conda-forge
   r-pkgconfig                    2.0.3           r44hc72bb7e_4         conda-forge
-  r-pkgdown                      2.1.2           r44hc72bb7e_0         conda-forge
+  r-pkgdown                      2.1.2           r44hc72bb7e_1         conda-forge
   r-pkgload                      1.4.0           r44hc72bb7e_0         conda-forge
   r-plogr                        0.2.0           r44hc72bb7e_1006      conda-forge
   r-plyr                         1.8.9           r44h6170684_1         conda-forge
@@ -455,7 +455,7 @@ List of packages in environment: "/opt/conda"
   r-rpart                        4.1.24          r44hdd76399_0         conda-forge
   r-rprojroot                    2.0.4           r44hc72bb7e_1         conda-forge
   r-rsample                      1.3.0           r44hc72bb7e_0         conda-forge
-  r-rsqlite                      2.3.9           r44h21d2c02_0         conda-forge
+  r-rsqlite                      2.3.11          r44h21d2c02_0         conda-forge
   r-rstudioapi                   0.17.1          r44hc72bb7e_0         conda-forge
   r-rversions                    2.1.2           r44hc72bb7e_3         conda-forge
   r-rvest                        1.0.4           r44hc72bb7e_1         conda-forge
@@ -474,9 +474,9 @@ List of packages in environment: "/opt/conda"
   r-stringr                      1.5.1           r44h785f33e_1         conda-forge
   r-survival                     3.8_3           r44hdd76399_0         conda-forge
   r-sys                          3.4.3           r44hdd76399_0         conda-forge
-  r-systemfonts                  1.2.1           r44haae91bf_0         conda-forge
+  r-systemfonts                  1.2.3           r44haae91bf_0         conda-forge
   r-testthat                     3.2.3           r44h21d2c02_0         conda-forge
-  r-textshaping                  1.0.0           r44he7a0295_0         conda-forge
+  r-textshaping                  1.0.1           r44h8f250d8_0         conda-forge
   r-tibble                       3.2.1           r44hc1cf72c_3         conda-forge
   r-tidymodels                   1.3.0           r44hc72bb7e_0         conda-forge
   r-tidyr                        1.3.1           r44h6170684_1         conda-forge
@@ -492,7 +492,7 @@ List of packages in environment: "/opt/conda"
   r-urca                         1.3_4           r44h5b510ea_1         conda-forge
   r-urlchecker                   1.0.1           r44hc72bb7e_3         conda-forge
   r-usethis                      3.1.0           r44hc72bb7e_0         conda-forge
-  r-utf8                         1.2.4           r44hc1cf72c_1         conda-forge
+  r-utf8                         1.2.5           r44hdd76399_0         conda-forge
   r-uuid                         1.2_1           r44hc1cf72c_0         conda-forge
   r-vctrs                        0.6.5           r44h6170684_1         conda-forge
   r-viridislite                  0.4.2           r44hc72bb7e_2         conda-forge
@@ -524,7 +524,7 @@ List of packages in environment: "/opt/conda"
   ruamel.yaml.clib               0.2.8           py312hb2c0f52_1       conda-forge
   sed                            4.8             ha0d5d3d_0            conda-forge
   send2trash                     1.8.3           pyh0d859eb_1          conda-forge
-  setuptools                     79.0.1          pyhff2d567_0          conda-forge
+  setuptools                     80.1.0          pyhff2d567_0          conda-forge
   simdjson                       3.12.3          h17cf362_0            conda-forge
   six                            1.17.0          pyhd8ed1ab_0          conda-forge
   sniffio                        1.3.1           pyhd8ed1ab_1          conda-forge
@@ -807,7 +807,7 @@ libxxhash0/now 0.8.2-2build1 arm64 [installed,local]
 libyaml-0-2/now 0.2.5-1build1 arm64 [installed,local]
 libzstd1/now 1.5.5+dfsg2-2build1.1 arm64 [installed,local]
 libzzip-0-13t64/now 0.13.72+dfsg.1-1.2build1 arm64 [installed,local]
-linux-libc-dev/now 6.8.0-58.60 arm64 [installed,local]
+linux-libc-dev/now 6.8.0-59.61 arm64 [installed,local]
 locales/now 2.39-0ubuntu8.4 all [installed,local]
 login/now 1:4.13+dfsg1-4ubuntu3.2 arm64 [installed,local]
 logsave/now 1.47.0-2.4~exp1ubuntu4.1 arm64 [installed,local]
@@ -1072,7 +1072,7 @@ roxygen2      "roxygen2"      "7.3.2"
 rpart         "rpart"         "4.1.24"
 rprojroot     "rprojroot"     "2.0.4"
 rsample       "rsample"       "1.3.0"
-RSQLite       "RSQLite"       "2.3.9"
+RSQLite       "RSQLite"       "2.3.11"
 rstudioapi    "rstudioapi"    "0.17.1"
 rversions     "rversions"     "2.1.2"
 rvest         "rvest"         "1.0.4"
@@ -1094,10 +1094,10 @@ stringi       "stringi"       "1.8.7"
 stringr       "stringr"       "1.5.1"
 survival      "survival"      "3.8-3"
 sys           "sys"           "3.4.3"
-systemfonts   "systemfonts"   "1.2.1"
+systemfonts   "systemfonts"   "1.2.3"
 tcltk         "tcltk"         "4.4.3"
 testthat      "testthat"      "3.2.3"
-textshaping   "textshaping"   "1.0.0"
+textshaping   "textshaping"   "1.0.1"
 tibble        "tibble"        "3.2.1"
 tidymodels    "tidymodels"    "1.3.0"
 tidyr         "tidyr"         "1.3.1"
@@ -1114,7 +1114,7 @@ tzdb          "tzdb"          "0.5.0"
 urca          "urca"          "1.3-4"
 urlchecker    "urlchecker"    "1.0.1"
 usethis       "usethis"       "3.1.0"
-utf8          "utf8"          "1.2.4"
+utf8          "utf8"          "1.2.5"
 utils         "utils"         "4.4.3"
 uuid          "uuid"          "1.2-1"
 vctrs         "vctrs"         "0.6.5"

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-05-01T01:04:19Z
+- Build timestamp: 2025-05-05T03:44:45Z
 - Docker image: `quay.io/mathbunnyru/base-notebook:1eacd4ee7813`
 - Docker image size: 979MB
 - Git commit SHA: [1eacd4ee78139d9e1dce107bf83ba604202d16ed](https://github.com/mathbunnyru/docker-stacks/commit/1eacd4ee78139d9e1dce107bf83ba604202d16ed)
@@ -105,7 +105,7 @@ List of packages in environment: "/opt/conda"
   certifi                        2025.1.31       pyhd8ed1ab_0        conda-forge
   certipy                        0.2.2           pyhd8ed1ab_0        conda-forge
   cffi                           1.17.1          py312hac81daf_0     conda-forge
-  charset-normalizer             3.4.1           pyhd8ed1ab_0        conda-forge
+  charset-normalizer             3.4.2           pyhd8ed1ab_0        conda-forge
   colorama                       0.4.6           pyhd8ed1ab_1        conda-forge
   comm                           0.2.2           pyhd8ed1ab_1        conda-forge
   conda                          25.3.1          py312h996f985_1     conda-forge
@@ -113,7 +113,7 @@ List of packages in environment: "/opt/conda"
   conda-package-handling         2.4.0           pyh7900ff3_2        conda-forge
   conda-package-streaming        0.11.0          pyhd8ed1ab_1        conda-forge
   cpp-expected                   1.1.0           h17cf362_1          conda-forge
-  cryptography                   44.0.2          py312he723553_0     conda-forge
+  cryptography                   44.0.3          py312he723553_0     conda-forge
   debugpy                        1.8.14          py312h6f74592_0     conda-forge
   decorator                      5.2.1           pyhd8ed1ab_0        conda-forge
   defusedxml                     0.7.1           pyhd8ed1ab_0        conda-forge
@@ -204,7 +204,7 @@ List of packages in environment: "/opt/conda"
   notebook                       7.4.1           pyhd8ed1ab_0        conda-forge
   notebook-shim                  0.2.4           pyhd8ed1ab_1        conda-forge
   oauthlib                       3.2.2           pyhd8ed1ab_1        conda-forge
-  openssl                        3.5.0           hd08dc88_0          conda-forge
+  openssl                        3.5.0           hd08dc88_1          conda-forge
   overrides                      7.7.0           pyhd8ed1ab_1        conda-forge
   packaging                      25.0            pyh29332c3_1        conda-forge
   pamela                         1.2.0           pyhd8ed1ab_1        conda-forge
@@ -212,7 +212,7 @@ List of packages in environment: "/opt/conda"
   parso                          0.8.4           pyhd8ed1ab_1        conda-forge
   pexpect                        4.9.0           pyhd8ed1ab_1        conda-forge
   pickleshare                    0.7.5           pyhd8ed1ab_1004     conda-forge
-  pip                            25.1            pyh8b19718_0        conda-forge
+  pip                            25.1.1          pyh8b19718_0        conda-forge
   pkgutil-resolve-name           1.3.10          pyhd8ed1ab_2        conda-forge
   platformdirs                   4.3.7           pyh29332c3_0        conda-forge
   pluggy                         1.5.0           pyhd8ed1ab_1        conda-forge
@@ -248,7 +248,7 @@ List of packages in environment: "/opt/conda"
   ruamel.yaml                    0.18.10         py312hb2c0f52_0     conda-forge
   ruamel.yaml.clib               0.2.8           py312hb2c0f52_1     conda-forge
   send2trash                     1.8.3           pyh0d859eb_1        conda-forge
-  setuptools                     79.0.1          pyhff2d567_0        conda-forge
+  setuptools                     80.1.0          pyhff2d567_0        conda-forge
   simdjson                       3.12.3          h17cf362_0          conda-forge
   six                            1.17.0          pyhd8ed1ab_0        conda-forge
   sniffio                        1.3.1           pyhd8ed1ab_1        conda-forge
