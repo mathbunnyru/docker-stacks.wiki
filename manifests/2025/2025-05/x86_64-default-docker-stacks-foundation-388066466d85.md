@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-05-12T08:16:08Z
+- Build timestamp: 2025-05-19T03:46:56Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:388066466d85`
 - Docker image size: 409MB
 - Git commit SHA: [388066466d859232261ffd05e7b3c32a8d3463b3](https://github.com/mathbunnyru/docker-stacks/commit/388066466d859232261ffd05e7b3c32a8d3463b3)
@@ -41,7 +41,7 @@ Python 3.12.10
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/25.3.1 requests/2.32.3 CPython/3.12.10 Linux/6.11.0-1013-azure ubuntu/24.04.2 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.1.1
+             user-agent : conda/25.3.1 requests/2.32.3 CPython/3.12.10 Linux/6.11.0-1014-azure ubuntu/24.04.2 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.1.1
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -143,7 +143,7 @@ List of packages in environment: "/opt/conda"
   packaging                25.0          pyh29332c3_1        conda-forge
   pip                      25.1.1        pyh8b19718_0        conda-forge
   platformdirs             4.3.8         pyhe01879c_0        conda-forge
-  pluggy                   1.5.0         pyhd8ed1ab_1        conda-forge
+  pluggy                   1.6.0         pyhd8ed1ab_0        conda-forge
   pybind11-abi             4             hd8ed1ab_3          conda-forge
   pycosat                  0.6.6         py312h66e93f0_2     conda-forge
   pycparser                2.22          pyh29332c3_1        conda-forge

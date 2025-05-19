@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-05-12T08:16:44Z
+- Build timestamp: 2025-05-19T03:47:22Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:388066466d85`
 - Docker image size: 339MB
 - Git commit SHA: [388066466d859232261ffd05e7b3c32a8d3463b3](https://github.com/mathbunnyru/docker-stacks/commit/388066466d859232261ffd05e7b3c32a8d3463b3)
@@ -141,7 +141,7 @@ List of packages in environment: "/opt/conda"
   packaging                25.0          pyh29332c3_1        conda-forge
   pip                      25.1.1        pyh8b19718_0        conda-forge
   platformdirs             4.3.8         pyhe01879c_0        conda-forge
-  pluggy                   1.5.0         pyhd8ed1ab_1        conda-forge
+  pluggy                   1.6.0         pyhd8ed1ab_0        conda-forge
   pybind11-abi             4             hd8ed1ab_3          conda-forge
   pycosat                  0.6.6         py312hb2c0f52_2     conda-forge
   pycparser                2.22          pyh29332c3_1        conda-forge
