@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-05-24T21:42:27Z
+- Build timestamp: 2025-05-26T04:03:42Z
 - Docker image: `quay.io/mathbunnyru/pytorch-notebook:08cc9f7d1789`
 - Docker image size: 10.4GB
 - Git commit SHA: [08cc9f7d17896a8d9653c14731b670ab62755498](https://github.com/mathbunnyru/docker-stacks/commit/08cc9f7d17896a8d9653c14731b670ab62755498)
@@ -148,7 +148,7 @@ List of packages in environment: "/opt/conda"
   contourpy                         1.3.2           py312h68727a3_0          conda-forge
   cpp-expected                      1.1.0           hff21bea_1               conda-forge
   cpython                           3.12.10         py312hd8ed1ab_0          conda-forge
-  cryptography                      45.0.2          py312hda17c39_0          conda-forge
+  cryptography                      45.0.3          py312hda17c39_0          conda-forge
   cycler                            0.12.1          pyhd8ed1ab_1             conda-forge
   cython                            3.1.1           py312h2614dfc_1          conda-forge
   cytoolz                           1.0.1           py312h66e93f0_0          conda-forge

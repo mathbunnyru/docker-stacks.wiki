@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-05-24T21:36:30Z
+- Build timestamp: 2025-05-26T03:58:44Z
 - Docker image: `quay.io/mathbunnyru/r-notebook:08cc9f7d1789`
 - Docker image size: 3.23GB
 - Git commit SHA: [08cc9f7d17896a8d9653c14731b670ab62755498](https://github.com/mathbunnyru/docker-stacks/commit/08cc9f7d17896a8d9653c14731b670ab62755498)
@@ -117,7 +117,7 @@ List of packages in environment: "/opt/conda"
   conda-package-handling         2.4.0           pyh7900ff3_2          conda-forge
   conda-package-streaming        0.11.0          pyhd8ed1ab_1          conda-forge
   cpp-expected                   1.1.0           h17cf362_1            conda-forge
-  cryptography                   45.0.2          py312he723553_0       conda-forge
+  cryptography                   45.0.3          py312he723553_0       conda-forge
   curl                           8.13.0          h6702fde_0            conda-forge
   debugpy                        1.8.14          py312h6f74592_0       conda-forge
   decorator                      5.2.1           pyhd8ed1ab_0          conda-forge
@@ -412,7 +412,7 @@ List of packages in environment: "/opt/conda"
   r-pillar                       1.10.2          r44hc72bb7e_0         conda-forge
   r-pkgbuild                     1.4.7           r44hc72bb7e_0         conda-forge
   r-pkgconfig                    2.0.3           r44hc72bb7e_4         conda-forge
-  r-pkgdown                      2.1.2           r44hc72bb7e_1         conda-forge
+  r-pkgdown                      2.1.3           r44hc72bb7e_0         conda-forge
   r-pkgload                      1.4.0           r44hc72bb7e_0         conda-forge
   r-plogr                        0.2.0           r44hc72bb7e_1006      conda-forge
   r-plyr                         1.8.9           r44h6170684_1         conda-forge
@@ -1029,7 +1029,7 @@ pbdZMQ        "pbdZMQ"        "0.3-14"
 pillar        "pillar"        "1.10.2"
 pkgbuild      "pkgbuild"      "1.4.7"
 pkgconfig     "pkgconfig"     "2.0.3"
-pkgdown       "pkgdown"       "2.1.2"
+pkgdown       "pkgdown"       "2.1.3"
 pkgload       "pkgload"       "1.4.0"
 plogr         "plogr"         "0.2.0"
 plyr          "plyr"          "1.8.9"

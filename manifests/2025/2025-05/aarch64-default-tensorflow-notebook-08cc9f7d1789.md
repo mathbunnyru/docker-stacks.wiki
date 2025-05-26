@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-05-24T21:43:31Z
+- Build timestamp: 2025-05-26T04:06:18Z
 - Docker image: `quay.io/mathbunnyru/tensorflow-notebook:08cc9f7d1789`
 - Docker image size: 4.99GB
 - Git commit SHA: [08cc9f7d17896a8d9653c14731b670ab62755498](https://github.com/mathbunnyru/docker-stacks/commit/08cc9f7d17896a8d9653c14731b670ab62755498)
@@ -150,7 +150,7 @@ List of packages in environment: "/opt/conda"
   contourpy                         1.3.2           py312h451a7dd_0          conda-forge
   cpp-expected                      1.1.0           h17cf362_1               conda-forge
   cpython                           3.12.10         py312hd8ed1ab_0          conda-forge
-  cryptography                      45.0.2          py312he723553_0          conda-forge
+  cryptography                      45.0.3          py312he723553_0          conda-forge
   cycler                            0.12.1          pyhd8ed1ab_1             conda-forge
   cython                            3.1.1           py312hb75641d_1          conda-forge
   cytoolz                           1.0.1           py312h52516f5_0          conda-forge

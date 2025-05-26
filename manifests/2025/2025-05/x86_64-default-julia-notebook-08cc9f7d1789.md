@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-05-24T21:41:50Z
+- Build timestamp: 2025-05-26T04:03:06Z
 - Docker image: `quay.io/mathbunnyru/julia-notebook:08cc9f7d1789`
 - Docker image size: 3.09GB
 - Git commit SHA: [08cc9f7d17896a8d9653c14731b670ab62755498](https://github.com/mathbunnyru/docker-stacks/commit/08cc9f7d17896a8d9653c14731b670ab62755498)
@@ -117,7 +117,7 @@ List of packages in environment: "/opt/conda"
   conda-package-handling         2.4.0           pyh7900ff3_2        conda-forge
   conda-package-streaming        0.11.0          pyhd8ed1ab_1        conda-forge
   cpp-expected                   1.1.0           hff21bea_1          conda-forge
-  cryptography                   45.0.2          py312hda17c39_0     conda-forge
+  cryptography                   45.0.3          py312hda17c39_0     conda-forge
   debugpy                        1.8.14          py312h2ec8cdc_0     conda-forge
   decorator                      5.2.1           pyhd8ed1ab_0        conda-forge
   defusedxml                     0.7.1           pyhd8ed1ab_0        conda-forge
