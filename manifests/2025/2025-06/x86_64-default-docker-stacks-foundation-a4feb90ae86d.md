@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-06-17T22:03:41Z
+- Build timestamp: 2025-06-23T03:55:08Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:a4feb90ae86d`
-- Docker image size: 410MB
+- Docker image size: 411MB
 - Git commit SHA: [a4feb90ae86da97b29761ba91dfec595184a9f08](https://github.com/mathbunnyru/docker-stacks/commit/a4feb90ae86da97b29761ba91dfec595184a9f08)
 - Git commit message:
 
@@ -139,9 +139,9 @@ List of packages in environment: "/opt/conda"
   libmamba                 2.3.0         h44402ff_1          conda-forge
   libmambapy               2.3.0         py312hd15d01f_1     conda-forge
   libnghttp2               1.64.0        h161d5f1_0          conda-forge
-  libnsl                   2.0.1         hd590300_0          conda-forge
+  libnsl                   2.0.1         hb9d3cd8_1          conda-forge
   libsolv                  0.7.33        h7955e40_0          conda-forge
-  libsqlite                3.50.1        hee588c1_0          conda-forge
+  libsqlite                3.50.1        hee588c1_4          conda-forge
   libssh2                  1.11.1        hcf80075_0          conda-forge
   libstdcxx                15.1.0        h8f9b012_2          conda-forge
   libstdcxx-ng             15.1.0        h4852527_2          conda-forge
@@ -179,7 +179,7 @@ List of packages in environment: "/opt/conda"
   traitlets                5.14.3        pyhd8ed1ab_1        conda-forge
   truststore               0.10.1        pyh29332c3_0        conda-forge
   tzdata                   2025b         h78e105d_0          conda-forge
-  urllib3                  2.4.0         pyhd8ed1ab_0        conda-forge
+  urllib3                  2.5.0         pyhd8ed1ab_0        conda-forge
   wheel                    0.45.1        pyhd8ed1ab_1        conda-forge
   yaml-cpp                 0.8.0         h3f2d84a_0          conda-forge
   zstandard                0.23.0        py312h66e93f0_2     conda-forge
@@ -249,10 +249,10 @@ libncursesw6/now 6.4+20240113-1ubuntu2 amd64 [installed,local]
 libnettle8t64/now 3.9.1-2.2build1.1 amd64 [installed,local]
 libnpth0t64/now 1.6-3.1build1 amd64 [installed,local]
 libp11-kit0/now 0.25.3-4ubuntu2.1 amd64 [installed,local]
-libpam-modules-bin/now 1.5.3-5ubuntu5.1 amd64 [installed,local]
-libpam-modules/now 1.5.3-5ubuntu5.1 amd64 [installed,local]
-libpam-runtime/now 1.5.3-5ubuntu5.1 all [installed,local]
-libpam0g/now 1.5.3-5ubuntu5.1 amd64 [installed,local]
+libpam-modules-bin/now 1.5.3-5ubuntu5.4 amd64 [installed,local]
+libpam-modules/now 1.5.3-5ubuntu5.4 amd64 [installed,local]
+libpam-runtime/now 1.5.3-5ubuntu5.4 all [installed,local]
+libpam0g/now 1.5.3-5ubuntu5.4 amd64 [installed,local]
 libpcre2-8-0/now 10.42-4ubuntu2.1 amd64 [installed,local]
 libproc2-0/now 2:4.0.4-4ubuntu3.2 amd64 [installed,local]
 libpsl5t64/now 0.21.2-1.1build1 amd64 [installed,local]

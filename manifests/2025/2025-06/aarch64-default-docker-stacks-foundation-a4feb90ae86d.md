@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-06-17T22:04:45Z
+- Build timestamp: 2025-06-23T03:55:22Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:a4feb90ae86d`
-- Docker image size: 341MB
+- Docker image size: 345MB
 - Git commit SHA: [a4feb90ae86da97b29761ba91dfec595184a9f08](https://github.com/mathbunnyru/docker-stacks/commit/a4feb90ae86da97b29761ba91dfec595184a9f08)
 - Git commit message:
 
@@ -45,7 +45,7 @@ Python 3.12.11
        virtual packages : __archspec=1=neoverse_n2
                           __conda=25.5.1=0
                           __glibc=2.39=0
-                          __linux=6.8.0=0
+                          __linux=6.11.0=0
                           __unix=0=0
        base environment : /opt/conda  (writable)
       conda av data dir : /opt/conda/etc/conda
@@ -57,7 +57,7 @@ Python 3.12.11
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/25.5.1 requests/2.32.4 CPython/3.12.11 Linux/6.8.0-1021-azure ubuntu/24.04.2 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.0
+             user-agent : conda/25.5.1 requests/2.32.4 CPython/3.12.11 Linux/6.11.0-1015-azure ubuntu/24.04.2 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -78,7 +78,7 @@ Python 3.12.11
       user config files : /home/jovyan/.mambarc
  populated config files : /opt/conda/.condarc
        virtual packages : __unix=0=0
-                          __linux=6.8.0=0
+                          __linux=6.11.0=0
                           __glibc=2.39=0
                           __archspec=1=aarch64
                channels : https://conda.anaconda.org/conda-forge/linux-aarch64
@@ -137,9 +137,9 @@ List of packages in environment: "/opt/conda"
   libmamba                 2.3.0         hb4ed4c6_1          conda-forge
   libmambapy               2.3.0         py312h2cef7aa_1     conda-forge
   libnghttp2               1.64.0        hc8609a4_0          conda-forge
-  libnsl                   2.0.1         h31becfc_0          conda-forge
+  libnsl                   2.0.1         h86ecc28_1          conda-forge
   libsolv                  0.7.33        hf428078_0          conda-forge
-  libsqlite                3.50.1        h5eb1b54_0          conda-forge
+  libsqlite                3.50.1        h5eb1b54_4          conda-forge
   libssh2                  1.11.1        h18c354c_0          conda-forge
   libstdcxx                15.1.0        h3f4de04_2          conda-forge
   libstdcxx-ng             15.1.0        hf1166c9_2          conda-forge
@@ -177,7 +177,7 @@ List of packages in environment: "/opt/conda"
   traitlets                5.14.3        pyhd8ed1ab_1        conda-forge
   truststore               0.10.1        pyh29332c3_0        conda-forge
   tzdata                   2025b         h78e105d_0          conda-forge
-  urllib3                  2.4.0         pyhd8ed1ab_0        conda-forge
+  urllib3                  2.5.0         pyhd8ed1ab_0        conda-forge
   wheel                    0.45.1        pyhd8ed1ab_1        conda-forge
   yaml-cpp                 0.8.0         h5ad3122_0          conda-forge
   zstandard                0.23.0        py312hb2c0f52_2     conda-forge
@@ -247,10 +247,10 @@ libncursesw6/now 6.4+20240113-1ubuntu2 arm64 [installed,local]
 libnettle8t64/now 3.9.1-2.2build1.1 arm64 [installed,local]
 libnpth0t64/now 1.6-3.1build1 arm64 [installed,local]
 libp11-kit0/now 0.25.3-4ubuntu2.1 arm64 [installed,local]
-libpam-modules-bin/now 1.5.3-5ubuntu5.1 arm64 [installed,local]
-libpam-modules/now 1.5.3-5ubuntu5.1 arm64 [installed,local]
-libpam-runtime/now 1.5.3-5ubuntu5.1 all [installed,local]
-libpam0g/now 1.5.3-5ubuntu5.1 arm64 [installed,local]
+libpam-modules-bin/now 1.5.3-5ubuntu5.4 arm64 [installed,local]
+libpam-modules/now 1.5.3-5ubuntu5.4 arm64 [installed,local]
+libpam-runtime/now 1.5.3-5ubuntu5.4 all [installed,local]
+libpam0g/now 1.5.3-5ubuntu5.4 arm64 [installed,local]
 libpcre2-8-0/now 10.42-4ubuntu2.1 arm64 [installed,local]
 libproc2-0/now 2:4.0.4-4ubuntu3.2 arm64 [installed,local]
 libpsl5t64/now 0.21.2-1.1build1 arm64 [installed,local]

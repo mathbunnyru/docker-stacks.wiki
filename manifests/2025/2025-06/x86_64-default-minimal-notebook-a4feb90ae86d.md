@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-06-17T22:09:54Z
+- Build timestamp: 2025-06-23T04:01:31Z
 - Docker image: `quay.io/mathbunnyru/minimal-notebook:a4feb90ae86d`
 - Docker image size: 1.57GB
 - Git commit SHA: [a4feb90ae86da97b29761ba91dfec595184a9f08](https://github.com/mathbunnyru/docker-stacks/commit/a4feb90ae86da97b29761ba91dfec595184a9f08)
@@ -192,10 +192,10 @@ List of packages in environment: "/opt/conda"
   libmamba                       2.3.0           h44402ff_1          conda-forge
   libmambapy                     2.3.0           py312hd15d01f_1     conda-forge
   libnghttp2                     1.64.0          h161d5f1_0          conda-forge
-  libnsl                         2.0.1           hd590300_0          conda-forge
+  libnsl                         2.0.1           hb9d3cd8_1          conda-forge
   libsodium                      1.0.20          h4ab18f5_0          conda-forge
   libsolv                        0.7.33          h7955e40_0          conda-forge
-  libsqlite                      3.50.1          hee588c1_0          conda-forge
+  libsqlite                      3.50.1          hee588c1_4          conda-forge
   libssh2                        1.11.1          hcf80075_0          conda-forge
   libstdcxx                      15.1.0          h8f9b012_2          conda-forge
   libstdcxx-ng                   15.1.0          h4852527_2          conda-forge
@@ -220,7 +220,7 @@ List of packages in environment: "/opt/conda"
   nlohmann_json                  3.11.3          he02047a_1          conda-forge
   notebook                       7.4.3           pyhd8ed1ab_0        conda-forge
   notebook-shim                  0.2.4           pyhd8ed1ab_1        conda-forge
-  oauthlib                       3.2.2           pyhd8ed1ab_1        conda-forge
+  oauthlib                       3.3.1           pyhd8ed1ab_0        conda-forge
   openssl                        3.5.0           h7b32b05_1          conda-forge
   overrides                      7.7.0           pyhd8ed1ab_1        conda-forge
   packaging                      25.0            pyh29332c3_1        conda-forge
@@ -243,7 +243,7 @@ List of packages in environment: "/opt/conda"
   pycparser                      2.22            pyh29332c3_1        conda-forge
   pydantic                       2.11.7          pyh3cfb1c2_0        conda-forge
   pydantic-core                  2.33.2          py312h680f630_0     conda-forge
-  pygments                       2.19.1          pyhd8ed1ab_0        conda-forge
+  pygments                       2.19.2          pyhd8ed1ab_0        conda-forge
   pyjwt                          2.10.1          pyhd8ed1ab_0        conda-forge
   pysocks                        1.7.1           pyha55dd90_7        conda-forge
   python                         3.12.11         h9e4cc4f_0_cpython  conda-forge
@@ -287,7 +287,7 @@ List of packages in environment: "/opt/conda"
   typing_utils                   0.1.0           pyhd8ed1ab_1        conda-forge
   tzdata                         2025b           h78e105d_0          conda-forge
   uri-template                   1.3.0           pyhd8ed1ab_1        conda-forge
-  urllib3                        2.4.0           pyhd8ed1ab_0        conda-forge
+  urllib3                        2.5.0           pyhd8ed1ab_0        conda-forge
   wcwidth                        0.2.13          pyhd8ed1ab_1        conda-forge
   webcolors                      24.11.1         pyhd8ed1ab_0        conda-forge
   webencodings                   0.5.1           pyhd8ed1ab_3        conda-forge
@@ -405,10 +405,10 @@ libnettle8t64/now 3.9.1-2.2build1.1 amd64 [installed,local]
 libnghttp2-14/now 1.59.0-1ubuntu0.2 amd64 [installed,local]
 libnpth0t64/now 1.6-3.1build1 amd64 [installed,local]
 libp11-kit0/now 0.25.3-4ubuntu2.1 amd64 [installed,local]
-libpam-modules-bin/now 1.5.3-5ubuntu5.1 amd64 [installed,local]
-libpam-modules/now 1.5.3-5ubuntu5.1 amd64 [installed,local]
-libpam-runtime/now 1.5.3-5ubuntu5.1 all [installed,local]
-libpam0g/now 1.5.3-5ubuntu5.1 amd64 [installed,local]
+libpam-modules-bin/now 1.5.3-5ubuntu5.4 amd64 [installed,local]
+libpam-modules/now 1.5.3-5ubuntu5.4 amd64 [installed,local]
+libpam-runtime/now 1.5.3-5ubuntu5.4 all [installed,local]
+libpam0g/now 1.5.3-5ubuntu5.4 amd64 [installed,local]
 libpaper-utils/now 1.1.29build1 amd64 [installed,local]
 libpaper1/now 1.1.29build1 amd64 [installed,local]
 libpcre2-8-0/now 10.42-4ubuntu2.1 amd64 [installed,local]
@@ -421,8 +421,8 @@ libproc2-0/now 2:4.0.4-4ubuntu3.2 amd64 [installed,local]
 libpsl5t64/now 0.21.2-1.1build1 amd64 [installed,local]
 libptexenc1/now 2023.20230311.66589-9build3 amd64 [installed,local]
 libpython3-stdlib/now 3.12.3-0ubuntu2 amd64 [installed,local]
-libpython3.12-minimal/now 3.12.3-1ubuntu0.6 amd64 [installed,local]
-libpython3.12-stdlib/now 3.12.3-1ubuntu0.6 amd64 [installed,local]
+libpython3.12-minimal/now 3.12.3-1ubuntu0.7 amd64 [installed,local]
+libpython3.12-stdlib/now 3.12.3-1ubuntu0.7 amd64 [installed,local]
 libreadline8t64/now 8.2-4build1 amd64 [installed,local]
 librtmp1/now 2.4+20151223.gitfa8646d.1-2build7 amd64 [installed,local]
 libsasl2-2/now 2.1.28+dfsg1-5ubuntu3.1 amd64 [installed,local]
@@ -487,8 +487,8 @@ perl/now 5.38.2-3.2ubuntu0.1 amd64 [installed,local]
 preview-latex-style/now 13.2-1 all [installed,local]
 procps/now 2:4.0.4-4ubuntu3.2 amd64 [installed,local]
 python3-minimal/now 3.12.3-0ubuntu2 amd64 [installed,local]
-python3.12-minimal/now 3.12.3-1ubuntu0.6 amd64 [installed,local]
-python3.12/now 3.12.3-1ubuntu0.6 amd64 [installed,local]
+python3.12-minimal/now 3.12.3-1ubuntu0.7 amd64 [installed,local]
+python3.12/now 3.12.3-1ubuntu0.7 amd64 [installed,local]
 python3/now 3.12.3-0ubuntu2 amd64 [installed,local]
 readline-common/now 8.2-4build1 all [installed,local]
 run-one/now 1.17-0ubuntu2 all [installed,local]
