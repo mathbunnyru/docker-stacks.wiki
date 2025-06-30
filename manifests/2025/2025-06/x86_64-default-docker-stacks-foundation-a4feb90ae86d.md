@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-06-23T03:55:08Z
+- Build timestamp: 2025-06-30T03:54:15Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:a4feb90ae86d`
-- Docker image size: 411MB
+- Docker image size: 412MB
 - Git commit SHA: [a4feb90ae86da97b29761ba91dfec595184a9f08](https://github.com/mathbunnyru/docker-stacks/commit/a4feb90ae86da97b29761ba91dfec595184a9f08)
 - Git commit message:
 
@@ -131,9 +131,9 @@ List of packages in environment: "/opt/conda"
   libev                    4.33          hd590300_2          conda-forge
   libexpat                 2.7.0         h5888daf_0          conda-forge
   libffi                   3.4.6         h2dba641_1          conda-forge
-  libgcc                   15.1.0        h767d61c_2          conda-forge
-  libgcc-ng                15.1.0        h69a702a_2          conda-forge
-  libgomp                  15.1.0        h767d61c_2          conda-forge
+  libgcc                   15.1.0        h767d61c_3          conda-forge
+  libgcc-ng                15.1.0        h69a702a_3          conda-forge
+  libgomp                  15.1.0        h767d61c_3          conda-forge
   libiconv                 1.18          h4ce23a2_1          conda-forge
   liblzma                  5.8.1         hb9d3cd8_2          conda-forge
   libmamba                 2.3.0         h44402ff_1          conda-forge
@@ -141,10 +141,10 @@ List of packages in environment: "/opt/conda"
   libnghttp2               1.64.0        h161d5f1_0          conda-forge
   libnsl                   2.0.1         hb9d3cd8_1          conda-forge
   libsolv                  0.7.33        h7955e40_0          conda-forge
-  libsqlite                3.50.1        hee588c1_4          conda-forge
+  libsqlite                3.50.2        h6cd9bfd_0          conda-forge
   libssh2                  1.11.1        hcf80075_0          conda-forge
-  libstdcxx                15.1.0        h8f9b012_2          conda-forge
-  libstdcxx-ng             15.1.0        h4852527_2          conda-forge
+  libstdcxx                15.1.0        h8f9b012_3          conda-forge
+  libstdcxx-ng             15.1.0        h4852527_3          conda-forge
   libuuid                  2.38.1        h0b41bf4_0          conda-forge
   libxcrypt                4.4.36        hd590300_1          conda-forge
   libxml2                  2.13.8        h4bc477f_0          conda-forge
@@ -152,7 +152,7 @@ List of packages in environment: "/opt/conda"
   lz4-c                    1.10.0        h5888daf_1          conda-forge
   lzo                      2.10          hd590300_1001       conda-forge
   mamba                    2.3.0         h233bd08_1          conda-forge
-  menuinst                 2.2.0         py312h7900ff3_0     conda-forge
+  menuinst                 2.3.0         py312h7900ff3_0     conda-forge
   ncurses                  6.5           h2d0b736_3          conda-forge
   nlohmann_json            3.11.3        he02047a_1          conda-forge
   openssl                  3.5.0         h7b32b05_1          conda-forge

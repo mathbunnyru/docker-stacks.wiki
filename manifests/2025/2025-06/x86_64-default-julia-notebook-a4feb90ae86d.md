@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-06-23T04:12:38Z
+- Build timestamp: 2025-06-30T04:12:55Z
 - Docker image: `quay.io/mathbunnyru/julia-notebook:a4feb90ae86d`
 - Docker image size: 3.1GB
 - Git commit SHA: [a4feb90ae86da97b29761ba91dfec595184a9f08](https://github.com/mathbunnyru/docker-stacks/commit/a4feb90ae86da97b29761ba91dfec595184a9f08)
@@ -178,7 +178,7 @@ List of packages in environment: "/opt/conda"
   jupyter_server_terminals       0.5.3           pyhd8ed1ab_1        conda-forge
   jupyterhub-base                5.3.0           pyhda7c55b_0        conda-forge
   jupyterhub-singleuser          5.3.0           h4422900_0          conda-forge
-  jupyterlab                     4.4.3           pyhd8ed1ab_0        conda-forge
+  jupyterlab                     4.4.4           pyhd8ed1ab_0        conda-forge
   jupyterlab_pygments            0.3.0           pyhd8ed1ab_2        conda-forge
   jupyterlab_server              2.27.3          pyhd8ed1ab_1        conda-forge
   keyutils                       1.6.1           h166bdaf_0          conda-forge
@@ -190,9 +190,9 @@ List of packages in environment: "/opt/conda"
   libev                          4.33            hd590300_2          conda-forge
   libexpat                       2.7.0           h5888daf_0          conda-forge
   libffi                         3.4.6           h2dba641_1          conda-forge
-  libgcc                         15.1.0          h767d61c_2          conda-forge
-  libgcc-ng                      15.1.0          h69a702a_2          conda-forge
-  libgomp                        15.1.0          h767d61c_2          conda-forge
+  libgcc                         15.1.0          h767d61c_3          conda-forge
+  libgcc-ng                      15.1.0          h69a702a_3          conda-forge
+  libgomp                        15.1.0          h767d61c_3          conda-forge
   libiconv                       1.18            h4ce23a2_1          conda-forge
   liblzma                        5.8.1           hb9d3cd8_2          conda-forge
   libmamba                       2.3.0           h44402ff_1          conda-forge
@@ -201,10 +201,10 @@ List of packages in environment: "/opt/conda"
   libnsl                         2.0.1           hb9d3cd8_1          conda-forge
   libsodium                      1.0.20          h4ab18f5_0          conda-forge
   libsolv                        0.7.33          h7955e40_0          conda-forge
-  libsqlite                      3.50.1          hee588c1_4          conda-forge
+  libsqlite                      3.50.2          h6cd9bfd_0          conda-forge
   libssh2                        1.11.1          hcf80075_0          conda-forge
-  libstdcxx                      15.1.0          h8f9b012_2          conda-forge
-  libstdcxx-ng                   15.1.0          h4852527_2          conda-forge
+  libstdcxx                      15.1.0          h8f9b012_3          conda-forge
+  libstdcxx-ng                   15.1.0          h4852527_3          conda-forge
   libuuid                        2.38.1          h0b41bf4_0          conda-forge
   libxcrypt                      4.4.36          hd590300_1          conda-forge
   libxml2                        2.13.8          h4bc477f_0          conda-forge
@@ -215,9 +215,9 @@ List of packages in environment: "/opt/conda"
   mamba                          2.3.0           h233bd08_1          conda-forge
   markupsafe                     3.0.2           py312h178313f_1     conda-forge
   matplotlib-inline              0.1.7           pyhd8ed1ab_1        conda-forge
-  menuinst                       2.2.0           py312h7900ff3_0     conda-forge
+  menuinst                       2.3.0           py312h7900ff3_0     conda-forge
   mistune                        3.1.3           pyh29332c3_0        conda-forge
-  multidict                      6.5.0           py312h178313f_0     conda-forge
+  multidict                      6.6.0           py312h178313f_0     conda-forge
   nbclassic                      1.3.1           pyhe01879c_0        conda-forge
   nbclient                       0.10.2          pyhd8ed1ab_0        conda-forge
   nbconvert-core                 7.16.6          pyh29332c3_0        conda-forge
@@ -255,7 +255,7 @@ List of packages in environment: "/opt/conda"
   pyjwt                          2.10.1          pyhd8ed1ab_0        conda-forge
   pysocks                        1.7.1           pyha55dd90_7        conda-forge
   python                         3.12.11         h9e4cc4f_0_cpython  conda-forge
-  python-dateutil                2.9.0.post0     pyhff2d567_1        conda-forge
+  python-dateutil                2.9.0.post0     pyhe01879c_2        conda-forge
   python-fastjsonschema          2.21.1          pyhd8ed1ab_0        conda-forge
   python-json-logger             2.0.7           pyhd8ed1ab_0        conda-forge
   python_abi                     3.12            7_cp312             conda-forge
