@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-07-07T04:06:52Z
+- Build timestamp: 2025-07-14T04:13:46Z
 - Docker image: `quay.io/mathbunnyru/r-notebook:c4c4d3845eb0`
-- Docker image size: 3.17GB
+- Docker image size: 3.18GB
 - Git commit SHA: [c4c4d3845eb0fd06c3813385a388bf26c16c8641](https://github.com/mathbunnyru/docker-stacks/commit/c4c4d3845eb0fd06c3813385a388bf26c16c8641)
 - Git commit message:
 
@@ -41,7 +41,7 @@ Python 3.12.11
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/25.5.1 requests/2.32.4 CPython/3.12.11 Linux/6.11.0-1015-azure ubuntu/24.04.2 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.0
+             user-agent : conda/25.5.1 requests/2.32.4 CPython/3.12.11 Linux/6.11.0-1018-azure ubuntu/24.04.2 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -81,7 +81,7 @@ List of packages in environment: "/opt/conda"
   _libgcc_mutex                  0.1             conda_forge           conda-forge
   _openmp_mutex                  4.5             2_gnu                 conda-forge
   _r-mutex                       1.0.1           anacondar_1           conda-forge
-  alembic                        1.16.2          pyhd8ed1ab_0          conda-forge
+  alembic                        1.16.4          pyhd8ed1ab_0          conda-forge
   annotated-types                0.7.0           pyhd8ed1ab_1          conda-forge
   anyio                          4.9.0           pyh29332c3_0          conda-forge
   archspec                       0.2.5           pyhd8ed1ab_0          conda-forge
@@ -94,7 +94,7 @@ List of packages in environment: "/opt/conda"
   attrs                          25.3.0          pyh71513ae_0          conda-forge
   babel                          2.17.0          pyhd8ed1ab_0          conda-forge
   beautifulsoup4                 4.13.4          pyha770c72_0          conda-forge
-  binutils_impl_linux-64         2.44            h4bf12b8_0            conda-forge
+  binutils_impl_linux-64         2.44            h4bf12b8_1            conda-forge
   bleach                         6.2.0           pyh29332c3_4          conda-forge
   bleach-with-css                6.2.0           h82add2a_4            conda-forge
   blinker                        1.9.0           pyhff2d567_0          conda-forge
@@ -103,11 +103,11 @@ List of packages in environment: "/opt/conda"
   bwidget                        1.10.1          ha770c72_1            conda-forge
   bzip2                          1.0.8           h4bc722e_7            conda-forge
   c-ares                         1.34.5          hb9d3cd8_0            conda-forge
-  ca-certificates                2025.6.15       hbd8a1cb_0            conda-forge
+  ca-certificates                2025.7.9        hbd8a1cb_0            conda-forge
   cached-property                1.5.2           hd8ed1ab_1            conda-forge
   cached_property                1.5.2           pyha770c72_1          conda-forge
   cairo                          1.18.4          h3394656_0            conda-forge
-  certifi                        2025.6.15       pyhd8ed1ab_0          conda-forge
+  certifi                        2025.7.9        pyhd8ed1ab_0          conda-forge
   certipy                        0.2.2           pyhd8ed1ab_0          conda-forge
   cffi                           1.17.1          py312h06ac9bb_0       conda-forge
   charset-normalizer             3.4.2           pyhd8ed1ab_0          conda-forge
@@ -182,7 +182,7 @@ List of packages in environment: "/opt/conda"
   kernel-headers_linux-64        3.10.0          he073ed8_18           conda-forge
   keyutils                       1.6.1           h166bdaf_0            conda-forge
   krb5                           1.21.3          h659f571_0            conda-forge
-  ld_impl_linux-64               2.44            h1423503_0            conda-forge
+  ld_impl_linux-64               2.44            h1423503_1            conda-forge
   lerc                           4.0.0           h0aef613_1            conda-forge
   libarchive                     3.8.1           gpl_h98cc613_100      conda-forge
   libblas                        3.9.0           32_h59b9bed_openblas  conda-forge
@@ -216,8 +216,8 @@ List of packages in environment: "/opt/conda"
   libpng                         1.6.50          h943b412_0            conda-forge
   libsanitizer                   15.1.0          h97b714f_3            conda-forge
   libsodium                      1.0.20          h4ab18f5_0            conda-forge
-  libsolv                        0.7.33          h7955e40_0            conda-forge
-  libsqlite                      3.50.2          h6cd9bfd_0            conda-forge
+  libsolv                        0.7.33          h9463b59_1            conda-forge
+  libsqlite                      3.50.2          hee844dc_2            conda-forge
   libssh2                        1.11.1          hcf80075_0            conda-forge
   libstdcxx                      15.1.0          h8f9b012_3            conda-forge
   libstdcxx-devel_linux-64       15.1.0          h4c094af_103          conda-forge
@@ -225,7 +225,7 @@ List of packages in environment: "/opt/conda"
   libtiff                        4.7.0           hd9ff511_4            conda-forge
   libuuid                        2.38.1          h0b41bf4_0            conda-forge
   libuv                          1.51.0          hb9d3cd8_0            conda-forge
-  libwebp-base                   1.5.0           h851e524_0            conda-forge
+  libwebp-base                   1.6.0           hd42ef1d_0            conda-forge
   libxcb                         1.17.0          h8a09558_0            conda-forge
   libxcrypt                      4.4.36          hd590300_1            conda-forge
   libxml2                        2.13.8          h4bc477f_0            conda-forge
@@ -310,7 +310,7 @@ List of packages in environment: "/opt/conda"
   r-clock                        0.7.3           r44h93ab643_0         conda-forge
   r-codetools                    0.2_20          r44hc72bb7e_1         conda-forge
   r-colorspace                   2.1_1           r44hdb488b9_0         conda-forge
-  r-commonmark                   1.9.5           r44h2b5f3a1_0         conda-forge
+  r-commonmark                   2.0.0           r44h2b5f3a1_0         conda-forge
   r-conflicted                   1.2.0           r44h785f33e_2         conda-forge
   r-cpp11                        0.5.2           r44h785f33e_1         conda-forge
   r-crayon                       1.5.3           r44hc72bb7e_1         conda-forge
@@ -367,7 +367,7 @@ List of packages in environment: "/opt/conda"
   r-htmlwidgets                  1.6.4           r44h785f33e_3         conda-forge
   r-httpuv                       1.6.15          r44ha18555a_1         conda-forge
   r-httr                         1.4.7           r44hc72bb7e_1         conda-forge
-  r-httr2                        1.1.2           r44hc72bb7e_0         conda-forge
+  r-httr2                        1.2.0           r44hc72bb7e_0         conda-forge
   r-ids                          1.0.1           r44hc72bb7e_4         conda-forge
   r-infer                        1.0.9           r44hc72bb7e_0         conda-forge
   r-ini                          0.3.1           r44hc72bb7e_1006      conda-forge
@@ -428,7 +428,7 @@ List of packages in environment: "/opt/conda"
   r-promises                     1.3.2           r44h93ab643_0         conda-forge
   r-proxy                        0.4_27          r44hb1dbf0f_3         conda-forge
   r-ps                           1.9.1           r44h2b5f3a1_0         conda-forge
-  r-purrr                        1.0.4           r44h2b5f3a1_0         conda-forge
+  r-purrr                        1.1.0           r44h54b55ab_0         conda-forge
   r-quadprog                     1.5_8           r44hc2011d3_6         conda-forge
   r-quantmod                     0.4.28          r44hc72bb7e_0         conda-forge
   r-r6                           2.6.1           r44hc72bb7e_0         conda-forge
@@ -454,7 +454,7 @@ List of packages in environment: "/opt/conda"
   r-rodbc                        1.3_25          r44h2b5f3a1_0         conda-forge
   r-roxygen2                     7.3.2           r44h0d4f4ea_1         conda-forge
   r-rpart                        4.1.24          r44h2b5f3a1_0         conda-forge
-  r-rprojroot                    2.0.4           r44hc72bb7e_1         conda-forge
+  r-rprojroot                    2.1.0           r44hc72bb7e_0         conda-forge
   r-rsample                      1.3.0           r44hc72bb7e_0         conda-forge
   r-rsqlite                      2.4.1           r44h93ab643_0         conda-forge
   r-rstudioapi                   0.17.1          r44hc72bb7e_0         conda-forge
@@ -498,7 +498,7 @@ List of packages in environment: "/opt/conda"
   r-vctrs                        0.6.5           r44h0d4f4ea_1         conda-forge
   r-viridislite                  0.4.2           r44hc72bb7e_2         conda-forge
   r-vroom                        1.6.5           r44h0d4f4ea_1         conda-forge
-  r-waldo                        0.6.1           r44hc72bb7e_0         conda-forge
+  r-waldo                        0.6.2           r44hc72bb7e_0         conda-forge
   r-warp                         0.2.1           r44hb1dbf0f_1         conda-forge
   r-whisker                      0.4.1           r44hc72bb7e_2         conda-forge
   r-withr                        3.0.2           r44hc72bb7e_0         conda-forge
@@ -542,7 +542,7 @@ List of packages in environment: "/opt/conda"
   tqdm                           4.67.1          pyhd8ed1ab_1          conda-forge
   traitlets                      5.14.3          pyhd8ed1ab_1          conda-forge
   truststore                     0.10.1          pyh29332c3_0          conda-forge
-  types-python-dateutil          2.9.0.20250516  pyhd8ed1ab_0          conda-forge
+  types-python-dateutil          2.9.0.20250708  pyhd8ed1ab_0          conda-forge
   typing-extensions              4.14.1          h4440ef1_0            conda-forge
   typing-inspection              0.4.1           pyhd8ed1ab_0          conda-forge
   typing_extensions              4.14.1          pyhe01879c_0          conda-forge
@@ -588,7 +588,7 @@ bash/now 5.2.21-2ubuntu4 amd64 [installed,local]
 binutils-common/now 2.42-4ubuntu2.5 amd64 [installed,local]
 binutils-x86-64-linux-gnu/now 2.42-4ubuntu2.5 amd64 [installed,local]
 binutils/now 2.42-4ubuntu2.5 amd64 [installed,local]
-bsdutils/now 1:2.39.3-9ubuntu6.2 amd64 [installed,local]
+bsdutils/now 1:2.39.3-9ubuntu6.3 amd64 [installed,local]
 bzip2/now 1.0.8-5.1build0.1 amd64 [installed,local]
 ca-certificates/now 20240203 all [installed,local]
 coreutils/now 9.4-3ubuntu6 amd64 [installed,local]
@@ -622,9 +622,9 @@ gfortran-13-x86-64-linux-gnu/now 13.3.0-6ubuntu2~24.04 amd64 [installed,local]
 gfortran-13/now 13.3.0-6ubuntu2~24.04 amd64 [installed,local]
 gfortran-x86-64-linux-gnu/now 4:13.2.0-7ubuntu1 amd64 [installed,local]
 gfortran/now 4:13.2.0-7ubuntu1 amd64 [installed,local]
-git-man/now 1:2.43.0-1ubuntu7.2 all [installed,local]
-git/now 1:2.43.0-1ubuntu7.2 amd64 [installed,local]
-gpgv/now 2.4.4-2ubuntu17.2 amd64 [installed,local]
+git-man/now 1:2.43.0-1ubuntu7.3 all [installed,local]
+git/now 1:2.43.0-1ubuntu7.3 amd64 [installed,local]
+gpgv/now 2.4.4-2ubuntu17.3 amd64 [installed,local]
 grep/now 3.11-4build1 amd64 [installed,local]
 gzip/now 1.12-1ubuntu3.1 amd64 [installed,local]
 hostname/now 3.23+nmu2ubuntu2 amd64 [installed,local]
@@ -642,7 +642,7 @@ libaudit-common/now 1:3.1.2-2.1build1.1 all [installed,local]
 libaudit1/now 1:3.1.2-2.1build1.1 amd64 [installed,local]
 libbinutils/now 2.42-4ubuntu2.5 amd64 [installed,local]
 libblas3/now 3.12.0-3build1.1 amd64 [installed,local]
-libblkid1/now 2.39.3-9ubuntu6.2 amd64 [installed,local]
+libblkid1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 libbrotli1/now 1.1.0-2build2 amd64 [installed,local]
 libbsd0/now 0.12.1-1build1.1 amd64 [installed,local]
 libbz2-1.0/now 1.0.8-5.1build0.1 amd64 [installed,local]
@@ -719,7 +719,7 @@ liblua5.4-0/now 5.4.6-3build2 amd64 [installed,local]
 liblz4-1/now 1.9.4-1build1.1 amd64 [installed,local]
 liblzma5/now 5.6.1+really5.4.5-1ubuntu0.2 amd64 [installed,local]
 libmd0/now 1.1.0-2build1.1 amd64 [installed,local]
-libmount1/now 2.39.3-9ubuntu6.2 amd64 [installed,local]
+libmount1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 libmpc3/now 1.3.1-1build1.1 amd64 [installed,local]
 libmpfr6/now 4.2.1-1build1.1 amd64 [installed,local]
 libncursesw6/now 6.4+20240113-1ubuntu2 amd64 [installed,local]
@@ -764,10 +764,10 @@ libsepol2/now 3.5-2build1 amd64 [installed,local]
 libsframe1/now 2.42-4ubuntu2.5 amd64 [installed,local]
 libsharpyuv0/now 1.3.2-0.4build3 amd64 [installed,local]
 libsm6/now 2:1.2.3-1build3 amd64 [installed,local]
-libsmartcols1/now 2.39.3-9ubuntu6.2 amd64 [installed,local]
+libsmartcols1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 libsqlite3-0/now 3.45.1-1ubuntu2.3 amd64 [installed,local]
 libss2/now 1.47.0-2.4~exp1ubuntu4.1 amd64 [installed,local]
-libssh-4/now 0.10.6-2build2 amd64 [installed,local]
+libssh-4/now 0.10.6-2ubuntu0.1 amd64 [installed,local]
 libssl3t64/now 3.0.13-0ubuntu3.5 amd64 [installed,local]
 libstdc++6/now 14.2.0-4ubuntu2~24.04 amd64 [installed,local]
 libsynctex2/now 2023.20230311.66589-9build3 amd64 [installed,local]
@@ -787,7 +787,7 @@ libtsan2/now 14.2.0-4ubuntu2~24.04 amd64 [installed,local]
 libubsan1/now 14.2.0-4ubuntu2~24.04 amd64 [installed,local]
 libudev1/now 255.4-1ubuntu8.8 amd64 [installed,local]
 libunistring5/now 1.1-2build1.1 amd64 [installed,local]
-libuuid1/now 2.39.3-9ubuntu6.2 amd64 [installed,local]
+libuuid1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 libwebp7/now 1.3.2-0.4build3 amd64 [installed,local]
 libx11-6/now 2:1.8.7-1build1 amd64 [installed,local]
 libx11-data/now 2:1.8.7-1build1 all [installed,local]
@@ -815,7 +815,7 @@ login/now 1:4.13+dfsg1-4ubuntu3.2 amd64 [installed,local]
 logsave/now 1.47.0-2.4~exp1ubuntu4.1 amd64 [installed,local]
 mawk/now 1.3.4.20240123-1build1 amd64 [installed,local]
 media-types/now 10.1.0 all [installed,local]
-mount/now 2.39.3-9ubuntu6.2 amd64 [installed,local]
+mount/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 nano-tiny/now 7.2-2ubuntu0.1 amd64 [installed,local]
 ncurses-base/now 6.4+20240113-1ubuntu2 all [installed,local]
 ncurses-bin/now 6.4+20240113-1ubuntu2 amd64 [installed,local]
@@ -866,7 +866,7 @@ unixodbc-dev/now 2.3.12-1ubuntu0.24.04.1 amd64 [installed,local]
 unixodbc/now 2.3.12-1ubuntu0.24.04.1 amd64 [installed,local]
 unminimize/now 0.2.1 amd64 [installed,local]
 unzip/now 6.0-28ubuntu4.1 amd64 [installed,local]
-util-linux/now 2.39.3-9ubuntu6.2 amd64 [installed,local]
+util-linux/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 vim-common/now 2:9.1.0016-1ubuntu7.8 all [installed,local]
 vim-tiny/now 2:9.1.0016-1ubuntu7.8 amd64 [installed,local]
 wget/now 1.21.4-1ubuntu4.1 amd64 [installed,local]
@@ -921,7 +921,7 @@ clipr         "clipr"         "0.8.0"
 clock         "clock"         "0.7.3"
 codetools     "codetools"     "0.2-20"
 colorspace    "colorspace"    "2.1-1"
-commonmark    "commonmark"    "1.9.5"
+commonmark    "commonmark"    "2.0.0"
 compiler      "compiler"      "4.4.3"
 conflicted    "conflicted"    "1.2.0"
 cpp11         "cpp11"         "0.5.2"
@@ -983,7 +983,7 @@ htmltools     "htmltools"     "0.5.8.1"
 htmlwidgets   "htmlwidgets"   "1.6.4"
 httpuv        "httpuv"        "1.6.15"
 httr          "httr"          "1.4.7"
-httr2         "httr2"         "1.1.2"
+httr2         "httr2"         "1.2.0"
 ids           "ids"           "1.0.1"
 infer         "infer"         "1.0.9"
 ini           "ini"           "0.3.1"
@@ -1046,7 +1046,7 @@ progressr     "progressr"     "0.15.1"
 promises      "promises"      "1.3.2"
 proxy         "proxy"         "0.4-27"
 ps            "ps"            "1.9.1"
-purrr         "purrr"         "1.0.4"
+purrr         "purrr"         "1.1.0"
 quadprog      "quadprog"      "1.5-8"
 quantmod      "quantmod"      "0.4.28"
 R6            "R6"            "2.6.1"
@@ -1072,7 +1072,7 @@ rmarkdown     "rmarkdown"     "2.29"
 RODBC         "RODBC"         "1.3-25"
 roxygen2      "roxygen2"      "7.3.2"
 rpart         "rpart"         "4.1.24"
-rprojroot     "rprojroot"     "2.0.4"
+rprojroot     "rprojroot"     "2.1.0"
 rsample       "rsample"       "1.3.0"
 RSQLite       "RSQLite"       "2.4.1"
 rstudioapi    "rstudioapi"    "0.17.1"
@@ -1122,7 +1122,7 @@ uuid          "uuid"          "1.2-1"
 vctrs         "vctrs"         "0.6.5"
 viridisLite   "viridisLite"   "0.4.2"
 vroom         "vroom"         "1.6.5"
-waldo         "waldo"         "0.6.1"
+waldo         "waldo"         "0.6.2"
 warp          "warp"          "0.2.1"
 whisker       "whisker"       "0.4.1"
 withr         "withr"         "3.0.2"

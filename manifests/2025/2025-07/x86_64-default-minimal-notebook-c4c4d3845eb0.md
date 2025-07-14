@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-07-07T04:02:23Z
+- Build timestamp: 2025-07-14T04:09:07Z
 - Docker image: `quay.io/mathbunnyru/minimal-notebook:c4c4d3845eb0`
-- Docker image size: 1.57GB
+- Docker image size: 1.58GB
 - Git commit SHA: [c4c4d3845eb0fd06c3813385a388bf26c16c8641](https://github.com/mathbunnyru/docker-stacks/commit/c4c4d3845eb0fd06c3813385a388bf26c16c8641)
 - Git commit message:
 
@@ -41,7 +41,7 @@ Python 3.12.11
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/25.5.1 requests/2.32.4 CPython/3.12.11 Linux/6.11.0-1015-azure ubuntu/24.04.2 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.0
+             user-agent : conda/25.5.1 requests/2.32.4 CPython/3.12.11 Linux/6.11.0-1018-azure ubuntu/24.04.2 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -80,7 +80,7 @@ List of packages in environment: "/opt/conda"
 ──────────────────────────────────────────────────────────────────────────────────
   _libgcc_mutex                  0.1             conda_forge         conda-forge
   _openmp_mutex                  4.5             2_gnu               conda-forge
-  alembic                        1.16.2          pyhd8ed1ab_0        conda-forge
+  alembic                        1.16.4          pyhd8ed1ab_0        conda-forge
   annotated-types                0.7.0           pyhd8ed1ab_1        conda-forge
   anyio                          4.9.0           pyh29332c3_0        conda-forge
   archspec                       0.2.5           pyhd8ed1ab_0        conda-forge
@@ -100,10 +100,10 @@ List of packages in environment: "/opt/conda"
   brotli-python                  1.1.0           py312h2ec8cdc_3     conda-forge
   bzip2                          1.0.8           h4bc722e_7          conda-forge
   c-ares                         1.34.5          hb9d3cd8_0          conda-forge
-  ca-certificates                2025.6.15       hbd8a1cb_0          conda-forge
+  ca-certificates                2025.7.9        hbd8a1cb_0          conda-forge
   cached-property                1.5.2           hd8ed1ab_1          conda-forge
   cached_property                1.5.2           pyha770c72_1        conda-forge
-  certifi                        2025.6.15       pyhd8ed1ab_0        conda-forge
+  certifi                        2025.7.9        pyhd8ed1ab_0        conda-forge
   certipy                        0.2.2           pyhd8ed1ab_0        conda-forge
   cffi                           1.17.1          py312h06ac9bb_0     conda-forge
   charset-normalizer             3.4.2           pyhd8ed1ab_0        conda-forge
@@ -161,7 +161,7 @@ List of packages in environment: "/opt/conda"
   jupyterlab_server              2.27.3          pyhd8ed1ab_1        conda-forge
   keyutils                       1.6.1           h166bdaf_0          conda-forge
   krb5                           1.21.3          h659f571_0          conda-forge
-  ld_impl_linux-64               2.44            h1423503_0          conda-forge
+  ld_impl_linux-64               2.44            h1423503_1          conda-forge
   libarchive                     3.8.1           gpl_h98cc613_100    conda-forge
   libcurl                        8.14.1          h332b0f4_0          conda-forge
   libedit                        3.1.20250104    pl5321h7949ede_0    conda-forge
@@ -178,8 +178,8 @@ List of packages in environment: "/opt/conda"
   libnghttp2                     1.64.0          h161d5f1_0          conda-forge
   libnsl                         2.0.1           hb9d3cd8_1          conda-forge
   libsodium                      1.0.20          h4ab18f5_0          conda-forge
-  libsolv                        0.7.33          h7955e40_0          conda-forge
-  libsqlite                      3.50.2          h6cd9bfd_0          conda-forge
+  libsolv                        0.7.33          h9463b59_1          conda-forge
+  libsqlite                      3.50.2          hee844dc_2          conda-forge
   libssh2                        1.11.1          hcf80075_0          conda-forge
   libstdcxx                      15.1.0          h8f9b012_3          conda-forge
   libstdcxx-ng                   15.1.0          h4852527_3          conda-forge
@@ -264,7 +264,7 @@ List of packages in environment: "/opt/conda"
   tqdm                           4.67.1          pyhd8ed1ab_1        conda-forge
   traitlets                      5.14.3          pyhd8ed1ab_1        conda-forge
   truststore                     0.10.1          pyh29332c3_0        conda-forge
-  types-python-dateutil          2.9.0.20250516  pyhd8ed1ab_0        conda-forge
+  types-python-dateutil          2.9.0.20250708  pyhd8ed1ab_0        conda-forge
   typing-extensions              4.14.1          h4440ef1_0          conda-forge
   typing-inspection              0.4.1           pyhd8ed1ab_0        conda-forge
   typing_extensions              4.14.1          pyhe01879c_0        conda-forge
@@ -298,7 +298,7 @@ apt/now 2.8.3 amd64 [installed,local]
 base-files/now 13ubuntu10.2 amd64 [installed,local]
 base-passwd/now 3.6.3build1 amd64 [installed,local]
 bash/now 5.2.21-2ubuntu4 amd64 [installed,local]
-bsdutils/now 1:2.39.3-9ubuntu6.2 amd64 [installed,local]
+bsdutils/now 1:2.39.3-9ubuntu6.3 amd64 [installed,local]
 bzip2/now 1.0.8-5.1build0.1 amd64 [installed,local]
 ca-certificates/now 20240203 all [installed,local]
 coreutils/now 9.4-3ubuntu6 amd64 [installed,local]
@@ -314,9 +314,9 @@ fontconfig-config/now 2.15.0-1.1ubuntu2 amd64 [installed,local]
 fonts-liberation/now 1:2.1.5-3 all [installed,local]
 fonts-lmodern/now 2.005-1 all [installed,local]
 gcc-14-base/now 14.2.0-4ubuntu2~24.04 amd64 [installed,local]
-git-man/now 1:2.43.0-1ubuntu7.2 all [installed,local]
-git/now 1:2.43.0-1ubuntu7.2 amd64 [installed,local]
-gpgv/now 2.4.4-2ubuntu17.2 amd64 [installed,local]
+git-man/now 1:2.43.0-1ubuntu7.3 all [installed,local]
+git/now 1:2.43.0-1ubuntu7.3 amd64 [installed,local]
+gpgv/now 2.4.4-2ubuntu17.3 amd64 [installed,local]
 grep/now 3.11-4build1 amd64 [installed,local]
 gzip/now 1.12-1ubuntu3.1 amd64 [installed,local]
 hostname/now 3.23+nmu2ubuntu2 amd64 [installed,local]
@@ -330,7 +330,7 @@ libassuan0/now 2.5.6-1build1 amd64 [installed,local]
 libattr1/now 1:2.5.2-1build1.1 amd64 [installed,local]
 libaudit-common/now 1:3.1.2-2.1build1.1 all [installed,local]
 libaudit1/now 1:3.1.2-2.1build1.1 amd64 [installed,local]
-libblkid1/now 2.39.3-9ubuntu6.2 amd64 [installed,local]
+libblkid1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 libbrotli1/now 1.1.0-2build2 amd64 [installed,local]
 libbsd0/now 0.12.1-1build1.1 amd64 [installed,local]
 libbz2-1.0/now 1.0.8-5.1build0.1 amd64 [installed,local]
@@ -382,7 +382,7 @@ liblua5.4-0/now 5.4.6-3build2 amd64 [installed,local]
 liblz4-1/now 1.9.4-1build1.1 amd64 [installed,local]
 liblzma5/now 5.6.1+really5.4.5-1ubuntu0.2 amd64 [installed,local]
 libmd0/now 1.1.0-2build1.1 amd64 [installed,local]
-libmount1/now 2.39.3-9ubuntu6.2 amd64 [installed,local]
+libmount1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 libmpfr6/now 4.2.1-1build1.1 amd64 [installed,local]
 libncursesw6/now 6.4+20240113-1ubuntu2 amd64 [installed,local]
 libnettle8t64/now 3.9.1-2.2build1.1 amd64 [installed,local]
@@ -417,10 +417,10 @@ libsemanage-common/now 3.5-1build5 all [installed,local]
 libsemanage2/now 3.5-1build5 amd64 [installed,local]
 libsepol2/now 3.5-2build1 amd64 [installed,local]
 libsm6/now 2:1.2.3-1build3 amd64 [installed,local]
-libsmartcols1/now 2.39.3-9ubuntu6.2 amd64 [installed,local]
+libsmartcols1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 libsqlite3-0/now 3.45.1-1ubuntu2.3 amd64 [installed,local]
 libss2/now 1.47.0-2.4~exp1ubuntu4.1 amd64 [installed,local]
-libssh-4/now 0.10.6-2build2 amd64 [installed,local]
+libssh-4/now 0.10.6-2ubuntu0.1 amd64 [installed,local]
 libssl3t64/now 3.0.13-0ubuntu3.5 amd64 [installed,local]
 libstdc++6/now 14.2.0-4ubuntu2~24.04 amd64 [installed,local]
 libsynctex2/now 2023.20230311.66589-9build3 amd64 [installed,local]
@@ -431,7 +431,7 @@ libtexlua53-5/now 2023.20230311.66589-9build3 amd64 [installed,local]
 libtinfo6/now 6.4+20240113-1ubuntu2 amd64 [installed,local]
 libudev1/now 255.4-1ubuntu8.8 amd64 [installed,local]
 libunistring5/now 1.1-2build1.1 amd64 [installed,local]
-libuuid1/now 2.39.3-9ubuntu6.2 amd64 [installed,local]
+libuuid1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 libx11-6/now 2:1.8.7-1build1 amd64 [installed,local]
 libx11-data/now 2:1.8.7-1build1 all [installed,local]
 libxau6/now 1:1.0.9-1build6 amd64 [installed,local]
@@ -455,7 +455,7 @@ login/now 1:4.13+dfsg1-4ubuntu3.2 amd64 [installed,local]
 logsave/now 1.47.0-2.4~exp1ubuntu4.1 amd64 [installed,local]
 mawk/now 1.3.4.20240123-1build1 amd64 [installed,local]
 media-types/now 10.1.0 all [installed,local]
-mount/now 2.39.3-9ubuntu6.2 amd64 [installed,local]
+mount/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 nano-tiny/now 7.2-2ubuntu0.1 amd64 [installed,local]
 ncurses-base/now 6.4+20240113-1ubuntu2 all [installed,local]
 ncurses-bin/now 6.4+20240113-1ubuntu2 amd64 [installed,local]
@@ -500,7 +500,7 @@ ubuntu-keyring/now 2023.11.28.1 all [installed,local]
 ucf/now 3.0043+nmu1 all [installed,local]
 unminimize/now 0.2.1 amd64 [installed,local]
 unzip/now 6.0-28ubuntu4.1 amd64 [installed,local]
-util-linux/now 2.39.3-9ubuntu6.2 amd64 [installed,local]
+util-linux/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 vim-common/now 2:9.1.0016-1ubuntu7.8 all [installed,local]
 vim-tiny/now 2:9.1.0016-1ubuntu7.8 amd64 [installed,local]
 wget/now 1.21.4-1ubuntu4.1 amd64 [installed,local]
