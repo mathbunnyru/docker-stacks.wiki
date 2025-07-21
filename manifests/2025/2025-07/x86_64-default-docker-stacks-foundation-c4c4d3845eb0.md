@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-07-14T04:02:27Z
+- Build timestamp: 2025-07-21T04:04:23Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:c4c4d3845eb0`
-- Docker image size: 414MB
+- Docker image size: 411MB
 - Git commit SHA: [c4c4d3845eb0fd06c3813385a388bf26c16c8641](https://github.com/mathbunnyru/docker-stacks/commit/c4c4d3845eb0fd06c3813385a388bf26c16c8641)
 - Git commit message:
 
@@ -85,8 +85,8 @@ List of packages in environment: "/opt/conda"
   brotli-python            1.1.0         py312h2ec8cdc_3     conda-forge
   bzip2                    1.0.8         h4bc722e_7          conda-forge
   c-ares                   1.34.5        hb9d3cd8_0          conda-forge
-  ca-certificates          2025.7.9      hbd8a1cb_0          conda-forge
-  certifi                  2025.7.9      pyhd8ed1ab_0        conda-forge
+  ca-certificates          2025.7.14     hbd8a1cb_0          conda-forge
+  certifi                  2025.7.14     pyhd8ed1ab_0        conda-forge
   cffi                     1.17.1        py312h06ac9bb_0     conda-forge
   charset-normalizer       3.4.2         pyhd8ed1ab_0        conda-forge
   colorama                 0.4.6         pyhd8ed1ab_1        conda-forge
@@ -113,7 +113,7 @@ List of packages in environment: "/opt/conda"
   libcurl                  8.14.1        h332b0f4_0          conda-forge
   libedit                  3.1.20250104  pl5321h7949ede_0    conda-forge
   libev                    4.33          hd590300_2          conda-forge
-  libexpat                 2.7.0         h5888daf_0          conda-forge
+  libexpat                 2.7.1         hecca717_0          conda-forge
   libffi                   3.4.6         h2dba641_1          conda-forge
   libgcc                   15.1.0        h767d61c_3          conda-forge
   libgcc-ng                15.1.0        h69a702a_3          conda-forge
@@ -124,8 +124,8 @@ List of packages in environment: "/opt/conda"
   libmambapy               2.3.0         py312hd15d01f_1     conda-forge
   libnghttp2               1.64.0        h161d5f1_0          conda-forge
   libnsl                   2.0.1         hb9d3cd8_1          conda-forge
-  libsolv                  0.7.33        h9463b59_1          conda-forge
-  libsqlite                3.50.2        hee844dc_2          conda-forge
+  libsolv                  0.7.34        h9463b59_0          conda-forge
+  libsqlite                3.50.3        hee844dc_0          conda-forge
   libssh2                  1.11.1        hcf80075_0          conda-forge
   libstdcxx                15.1.0        h8f9b012_3          conda-forge
   libstdcxx-ng             15.1.0        h4852527_3          conda-forge
@@ -149,7 +149,7 @@ List of packages in environment: "/opt/conda"
   pycparser                2.22          pyh29332c3_1        conda-forge
   pysocks                  1.7.1         pyha55dd90_7        conda-forge
   python                   3.12.11       h9e4cc4f_0_cpython  conda-forge
-  python_abi               3.12          7_cp312             conda-forge
+  python_abi               3.12          8_cp312             conda-forge
   readline                 8.2           h8c095d6_2          conda-forge
   reproc                   14.2.5.post0  hb9d3cd8_0          conda-forge
   reproc-cpp               14.2.5.post0  h5888daf_0          conda-forge
@@ -208,8 +208,8 @@ libaudit-common/now 1:3.1.2-2.1build1.1 all [installed,local]
 libaudit1/now 1:3.1.2-2.1build1.1 amd64 [installed,local]
 libblkid1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 libbz2-1.0/now 1.0.8-5.1build0.1 amd64 [installed,local]
-libc-bin/now 2.39-0ubuntu8.4 amd64 [installed,local]
-libc6/now 2.39-0ubuntu8.4 amd64 [installed,local]
+libc-bin/now 2.39-0ubuntu8.5 amd64 [installed,local]
+libc6/now 2.39-0ubuntu8.5 amd64 [installed,local]
 libcap-ng0/now 0.8.4-2build2 amd64 [installed,local]
 libcap2/now 1:2.66-5ubuntu2.2 amd64 [installed,local]
 libcom-err2/now 1.47.0-2.4~exp1ubuntu4.1 amd64 [installed,local]
@@ -221,7 +221,7 @@ libffi8/now 3.4.6-1build1 amd64 [installed,local]
 libgcc-s1/now 14.2.0-4ubuntu2~24.04 amd64 [installed,local]
 libgcrypt20/now 1.10.3-2build1 amd64 [installed,local]
 libgmp10/now 2:6.3.0+dfsg-2ubuntu6.1 amd64 [installed,local]
-libgnutls30t64/now 3.8.3-1.1ubuntu3.3 amd64 [installed,local]
+libgnutls30t64/now 3.8.3-1.1ubuntu3.4 amd64 [installed,local]
 libgpg-error0/now 1.47-3build2.1 amd64 [installed,local]
 libhogweed6t64/now 3.9.1-2.2build1.1 amd64 [installed,local]
 libidn2-0/now 2.3.7-2build1.1 amd64 [installed,local]
@@ -249,15 +249,15 @@ libsmartcols1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 libss2/now 1.47.0-2.4~exp1ubuntu4.1 amd64 [installed,local]
 libssl3t64/now 3.0.13-0ubuntu3.5 amd64 [installed,local]
 libstdc++6/now 14.2.0-4ubuntu2~24.04 amd64 [installed,local]
-libsystemd0/now 255.4-1ubuntu8.8 amd64 [installed,local]
+libsystemd0/now 255.4-1ubuntu8.10 amd64 [installed,local]
 libtasn1-6/now 4.19.0-3ubuntu0.24.04.1 amd64 [installed,local]
 libtinfo6/now 6.4+20240113-1ubuntu2 amd64 [installed,local]
-libudev1/now 255.4-1ubuntu8.8 amd64 [installed,local]
+libudev1/now 255.4-1ubuntu8.10 amd64 [installed,local]
 libunistring5/now 1.1-2build1.1 amd64 [installed,local]
 libuuid1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
 libxxhash0/now 0.8.2-2build1 amd64 [installed,local]
 libzstd1/now 1.5.5+dfsg2-2build1.1 amd64 [installed,local]
-locales/now 2.39-0ubuntu8.4 all [installed,local]
+locales/now 2.39-0ubuntu8.5 all [installed,local]
 login/now 1:4.13+dfsg1-4ubuntu3.2 amd64 [installed,local]
 logsave/now 1.47.0-2.4~exp1ubuntu4.1 amd64 [installed,local]
 mawk/now 1.3.4.20240123-1build1 amd64 [installed,local]
