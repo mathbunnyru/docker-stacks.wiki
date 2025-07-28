@@ -30,10 +30,10 @@ In the tables below, each line represents:
 
 | Month                  |   Builds |   Images | Commits                                                                                             |
 |------------------------|----------|----------|-----------------------------------------------------------------------------------------------------|
-| [`2025-07`](./2025-07) |        3 |       75 | [0](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2025-07-01&until=2025-07-31)   |
+| [`2025-07`](./2025-07) |        4 |      100 | [2](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2025-07-01&until=2025-07-31)   |
 | [`2025-06`](./2025-06) |        4 |      100 | [3](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2025-06-01&until=2025-06-30)   |
 | [`2025-05`](./2025-05) |        6 |      150 | [6](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2025-05-01&until=2025-05-31)   |
 | [`2025-04`](./2025-04) |       13 |      325 | [35](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2025-04-01&until=2025-04-30)  |
 | [`2025-03`](./2025-03) |       23 |      575 | [60](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2025-03-01&until=2025-03-31)  |
 | [`2025-02`](./2025-02) |       19 |      475 | [70](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2025-02-01&until=2025-02-28)  |
-| **Total**              |       68 |     1700 | [174](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2025-01-01&until=2025-12-31) |
+| **Total**              |       69 |     1725 | [176](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2025-01-01&until=2025-12-31) |
