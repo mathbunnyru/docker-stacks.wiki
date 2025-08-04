@@ -1,0 +1,1140 @@
+# Build manifest for image: r-notebook:570b0834e778
+
+## Build Info
+
+- Build timestamp: 2025-08-04T04:28:16Z
+- Docker image: `quay.io/mathbunnyru/r-notebook:570b0834e778`
+- Docker image size: 3.55GB
+- Git commit SHA: [570b0834e77888d4d5b8b26ca52c802111067ec7](https://github.com/mathbunnyru/docker-stacks/commit/570b0834e77888d4d5b8b26ca52c802111067ec7)
+- Git commit message:
+
+```text
+Update broken links
+```
+
+## Python Packages
+
+Python 3.12.11
+
+`conda info`:
+
+```text
+     active environment : None
+       user config file : /home/jovyan/.condarc
+ populated config files : /opt/conda/.condarc
+          conda version : 25.5.1
+    conda-build version : not installed
+         python version : 3.12.11.final.0
+                 solver : libmamba (default)
+       virtual packages : __archspec=1=neoverse_n2
+                          __conda=25.5.1=0
+                          __glibc=2.39=0
+                          __linux=6.11.0=0
+                          __unix=0=0
+       base environment : /opt/conda  (writable)
+      conda av data dir : /opt/conda/etc/conda
+  conda av metadata url : None
+           channel URLs : https://conda.anaconda.org/conda-forge/linux-aarch64
+                          https://conda.anaconda.org/conda-forge/noarch
+          package cache : /opt/conda/pkgs
+                          /home/jovyan/.conda/pkgs
+       envs directories : /opt/conda/envs
+                          /home/jovyan/.conda/envs
+               platform : linux-aarch64
+             user-agent : conda/25.5.1 requests/2.32.4 CPython/3.12.11 Linux/6.11.0-1015-azure ubuntu/24.04.2 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.1
+                UID:GID : 1000:100
+             netrc file : None
+           offline mode : False
+```
+
+`mamba info`:
+
+```text
+       libmamba version : 2.3.1
+          mamba version : 2.3.1
+           curl version : libcurl/8.14.1 OpenSSL/3.5.1 zlib/1.3.1 zstd/1.5.7 libssh2/1.11.1 nghttp2/1.64.0
+     libarchive version : libarchive 3.8.1 zlib/1.3.1 liblzma/5.8.1 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.0 libb2/bundled
+       envs directories : /opt/conda/envs
+          package cache : /opt/conda/pkgs
+                          /home/jovyan/.mamba/pkgs
+            environment : base
+           env location : /opt/conda
+      user config files : /home/jovyan/.mambarc
+ populated config files : /opt/conda/.condarc
+       virtual packages : __unix=0=0
+                          __linux=6.11.0=0
+                          __glibc=2.39=0
+                          __archspec=1=aarch64
+               channels : https://conda.anaconda.org/conda-forge/linux-aarch64
+                          https://conda.anaconda.org/conda-forge/noarch
+       base environment : /opt/conda
+               platform : linux-aarch64
+```
+
+`mamba list`:
+
+```text
+List of packages in environment: "/opt/conda"
+
+  Name                           Version         Build                 Channel
+────────────────────────────────────────────────────────────────────────────────────
+  _openmp_mutex                  4.5             2_gnu                 conda-forge
+  _r-mutex                       1.0.1           anacondar_1           conda-forge
+  alembic                        1.16.4          pyhd8ed1ab_0          conda-forge
+  annotated-types                0.7.0           pyhd8ed1ab_1          conda-forge
+  anyio                          4.9.0           pyh29332c3_0          conda-forge
+  archspec                       0.2.5           pyhd8ed1ab_0          conda-forge
+  argon2-cffi                    25.1.0          pyhd8ed1ab_0          conda-forge
+  argon2-cffi-bindings           25.1.0          py312hcd1a082_0       conda-forge
+  arrow                          1.3.0           pyhd8ed1ab_1          conda-forge
+  asttokens                      3.0.0           pyhd8ed1ab_1          conda-forge
+  async-lru                      2.0.5           pyh29332c3_0          conda-forge
+  async_generator                1.10            pyhd8ed1ab_2          conda-forge
+  attrs                          25.3.0          pyh71513ae_0          conda-forge
+  babel                          2.17.0          pyhd8ed1ab_0          conda-forge
+  beautifulsoup4                 4.13.4          pyha770c72_0          conda-forge
+  binutils_impl_linux-aarch64    2.44            h4c662bb_1            conda-forge
+  bleach                         6.2.0           pyh29332c3_4          conda-forge
+  bleach-with-css                6.2.0           h82add2a_4            conda-forge
+  blinker                        1.9.0           pyhff2d567_0          conda-forge
+  boltons                        25.0.0          pyhd8ed1ab_0          conda-forge
+  brotli-python                  1.1.0           py312h6f74592_3       conda-forge
+  bwidget                        1.10.1          h8af1aa0_1            conda-forge
+  bzip2                          1.0.8           h68df207_7            conda-forge
+  c-ares                         1.34.5          h86ecc28_0            conda-forge
+  ca-certificates                2025.8.3        hbd8a1cb_0            conda-forge
+  cached-property                1.5.2           hd8ed1ab_1            conda-forge
+  cached_property                1.5.2           pyha770c72_1          conda-forge
+  cairo                          1.18.4          h83712da_0            conda-forge
+  certifi                        2025.8.3        pyhd8ed1ab_0          conda-forge
+  certipy                        0.2.2           pyhd8ed1ab_0          conda-forge
+  cffi                           1.17.1          py312hac81daf_0       conda-forge
+  charset-normalizer             3.4.2           pyhd8ed1ab_0          conda-forge
+  colorama                       0.4.6           pyhd8ed1ab_1          conda-forge
+  comm                           0.2.3           pyhe01879c_0          conda-forge
+  conda                          25.5.1          py312h996f985_0       conda-forge
+  conda-libmamba-solver          25.4.0          pyhd8ed1ab_0          conda-forge
+  conda-package-handling         2.4.0           pyh7900ff3_2          conda-forge
+  conda-package-streaming        0.12.0          pyhd8ed1ab_0          conda-forge
+  cpp-expected                   1.1.0           h17cf362_1            conda-forge
+  cryptography                   45.0.5          py312he723553_0       conda-forge
+  curl                           8.14.1          h6702fde_0            conda-forge
+  debugpy                        1.8.15          py312hf55c4e8_0       conda-forge
+  decorator                      5.2.1           pyhd8ed1ab_0          conda-forge
+  defusedxml                     0.7.1           pyhd8ed1ab_0          conda-forge
+  distro                         1.9.0           pyhd8ed1ab_1          conda-forge
+  exceptiongroup                 1.3.0           pyhd8ed1ab_0          conda-forge
+  executing                      2.2.0           pyhd8ed1ab_0          conda-forge
+  fmt                            11.2.0          h97e1849_0            conda-forge
+  font-ttf-dejavu-sans-mono      2.37            hab24e00_0            conda-forge
+  font-ttf-inconsolata           3.000           h77eed37_0            conda-forge
+  font-ttf-source-code-pro       2.038           h77eed37_0            conda-forge
+  font-ttf-ubuntu                0.83            h77eed37_3            conda-forge
+  fontconfig                     2.15.0          h8dda3cd_1            conda-forge
+  fonts-conda-ecosystem          1               0                     conda-forge
+  fonts-conda-forge              1               0                     conda-forge
+  fqdn                           1.5.1           pyhd8ed1ab_1          conda-forge
+  freetype                       2.13.3          h8af1aa0_1            conda-forge
+  fribidi                        1.0.10          hb9de7d4_0            conda-forge
+  frozendict                     2.4.6           py312hb2c0f52_0       conda-forge
+  gcc_impl_linux-aarch64         15.1.0          hed31cfe_4            conda-forge
+  gfortran_impl_linux-aarch64    15.1.0          h1fb5afe_4            conda-forge
+  graphite2                      1.3.14          hfae3067_1            conda-forge
+  greenlet                       3.2.3           py312h6f74592_0       conda-forge
+  gsl                            2.7             h294027d_0            conda-forge
+  gxx_impl_linux-aarch64         15.1.0          h2c3c454_4            conda-forge
+  h11                            0.16.0          pyhd8ed1ab_0          conda-forge
+  h2                             4.2.0           pyhd8ed1ab_0          conda-forge
+  harfbuzz                       11.2.1          h405b6a2_0            conda-forge
+  hpack                          4.1.0           pyhd8ed1ab_0          conda-forge
+  httpcore                       1.0.9           pyh29332c3_0          conda-forge
+  httpx                          0.28.1          pyhd8ed1ab_0          conda-forge
+  hyperframe                     6.1.0           pyhd8ed1ab_0          conda-forge
+  icu                            75.1            hf9b3779_0            conda-forge
+  idna                           3.10            pyhd8ed1ab_1          conda-forge
+  importlib-metadata             8.7.0           pyhe01879c_1          conda-forge
+  ipykernel                      6.30.0          pyh82676e8_0          conda-forge
+  ipython                        9.4.0           pyhfa0c392_0          conda-forge
+  ipython_genutils               0.2.0           pyhd8ed1ab_2          conda-forge
+  ipython_pygments_lexers        1.1.1           pyhd8ed1ab_0          conda-forge
+  isoduration                    20.11.0         pyhd8ed1ab_1          conda-forge
+  jedi                           0.19.2          pyhd8ed1ab_1          conda-forge
+  jinja2                         3.1.6           pyhd8ed1ab_0          conda-forge
+  json5                          0.12.0          pyhd8ed1ab_0          conda-forge
+  jsonpatch                      1.33            pyhd8ed1ab_1          conda-forge
+  jsonpointer                    3.0.0           py312h996f985_1       conda-forge
+  jsonschema                     4.25.0          pyhe01879c_0          conda-forge
+  jsonschema-specifications      2025.4.1        pyh29332c3_0          conda-forge
+  jsonschema-with-format-nongpl  4.25.0          he01879c_0            conda-forge
+  jupyter-lsp                    2.2.6           pyhe01879c_0          conda-forge
+  jupyter_client                 8.6.3           pyhd8ed1ab_1          conda-forge
+  jupyter_core                   5.8.1           pyh31011fe_0          conda-forge
+  jupyter_events                 0.12.0          pyh29332c3_0          conda-forge
+  jupyter_server                 2.16.0          pyhe01879c_0          conda-forge
+  jupyter_server_terminals       0.5.3           pyhd8ed1ab_1          conda-forge
+  jupyterhub-base                5.3.0           pyhda7c55b_0          conda-forge
+  jupyterhub-singleuser          5.3.0           h4422900_0            conda-forge
+  jupyterlab                     4.4.5           pyhd8ed1ab_0          conda-forge
+  jupyterlab_pygments            0.3.0           pyhd8ed1ab_2          conda-forge
+  jupyterlab_server              2.27.3          pyhd8ed1ab_1          conda-forge
+  kernel-headers_linux-aarch64   5.14.0          h05a177a_2            conda-forge
+  keyutils                       1.6.1           h4e544f5_0            conda-forge
+  krb5                           1.21.3          h50a48e9_0            conda-forge
+  lark                           1.2.2           pyhd8ed1ab_1          conda-forge
+  ld_impl_linux-aarch64          2.44            h5e2c951_1            conda-forge
+  lerc                           4.0.0           hfdc4d58_1            conda-forge
+  libarchive                     3.8.1           gpl_h4ccfd8d_100      conda-forge
+  libblas                        3.9.0           32_h1a9f1db_openblas  conda-forge
+  libcblas                       3.9.0           32_hab92f65_openblas  conda-forge
+  libcurl                        8.14.1          h6702fde_0            conda-forge
+  libdeflate                     1.23            he377734_0            conda-forge
+  libedit                        3.1.20250104    pl5321h976ea20_0      conda-forge
+  libev                          4.33            h31becfc_2            conda-forge
+  libexpat                       2.7.1           hfae3067_0            conda-forge
+  libffi                         3.4.6           he21f813_1            conda-forge
+  libfreetype                    2.13.3          h8af1aa0_1            conda-forge
+  libfreetype6                   2.13.3          he93130f_1            conda-forge
+  libgcc                         15.1.0          he277a41_4            conda-forge
+  libgcc-devel_linux-aarch64     15.1.0          hd0aa34e_104          conda-forge
+  libgcc-ng                      15.1.0          he9431aa_4            conda-forge
+  libgfortran                    15.1.0          he9431aa_4            conda-forge
+  libgfortran-ng                 15.1.0          he9431aa_4            conda-forge
+  libgfortran5                   15.1.0          hbc25352_4            conda-forge
+  libgit2                        1.8.4           h9e21705_1            conda-forge
+  libglib                        2.84.1          hc486b8e_0            conda-forge
+  libgomp                        15.1.0          he277a41_4            conda-forge
+  libiconv                       1.18            hc99b53d_1            conda-forge
+  libjpeg-turbo                  3.1.0           h86ecc28_0            conda-forge
+  liblapack                      3.9.0           32_h411afd4_openblas  conda-forge
+  liblzma                        5.8.1           h86ecc28_2            conda-forge
+  libmamba                       2.3.1           he37af86_1            conda-forge
+  libmambapy                     2.3.1           py312h65e1114_1       conda-forge
+  libnghttp2                     1.64.0          hc8609a4_0            conda-forge
+  libnsl                         2.0.1           h86ecc28_1            conda-forge
+  libopenblas                    0.3.30          pthreads_h9d3fd7e_1   conda-forge
+  libpng                         1.6.50          h1abf092_1            conda-forge
+  libsanitizer                   15.1.0          hfec4e15_4            conda-forge
+  libsodium                      1.0.20          h68df207_0            conda-forge
+  libsolv                        0.7.34          hdda61c4_0            conda-forge
+  libsqlite                      3.50.4          h022381a_0            conda-forge
+  libssh2                        1.11.1          h18c354c_0            conda-forge
+  libstdcxx                      15.1.0          h3f4de04_4            conda-forge
+  libstdcxx-devel_linux-aarch64  15.1.0          hd0aa34e_104          conda-forge
+  libstdcxx-ng                   15.1.0          hf1166c9_4            conda-forge
+  libtiff                        4.7.0           h88f7998_4            conda-forge
+  libuuid                        2.38.1          hb4cce97_0            conda-forge
+  libuv                          1.51.0          he30d5cf_1            conda-forge
+  libwebp-base                   1.6.0           ha2e29f5_0            conda-forge
+  libxcb                         1.17.0          h262b8f6_0            conda-forge
+  libxcrypt                      4.4.36          h31becfc_1            conda-forge
+  libxml2                        2.13.8          he060846_0            conda-forge
+  libzlib                        1.3.1           h86ecc28_2            conda-forge
+  lz4-c                          1.10.0          h5ad3122_1            conda-forge
+  lzo                            2.10            h80f16a2_1002         conda-forge
+  make                           4.4.1           h2a6d0cb_2            conda-forge
+  mako                           1.3.10          pyhd8ed1ab_0          conda-forge
+  mamba                          2.3.1           h5d4f148_1            conda-forge
+  markupsafe                     3.0.2           py312h74ce7d3_1       conda-forge
+  matplotlib-inline              0.1.7           pyhd8ed1ab_1          conda-forge
+  menuinst                       2.3.1           py312h996f985_0       conda-forge
+  mistune                        3.1.3           pyh29332c3_0          conda-forge
+  nbclassic                      1.3.1           pyhe01879c_0          conda-forge
+  nbclient                       0.10.2          pyhd8ed1ab_0          conda-forge
+  nbconvert-core                 7.16.6          pyh29332c3_0          conda-forge
+  nbformat                       5.10.4          pyhd8ed1ab_1          conda-forge
+  ncurses                        6.5             ha32ae93_3            conda-forge
+  nest-asyncio                   1.6.0           pyhd8ed1ab_1          conda-forge
+  nlohmann_json                  3.11.3          h0a1ffab_1            conda-forge
+  notebook                       7.4.4           pyhd8ed1ab_0          conda-forge
+  notebook-shim                  0.2.4           pyhd8ed1ab_1          conda-forge
+  oauthlib                       3.3.1           pyhd8ed1ab_0          conda-forge
+  openssl                        3.5.1           hd08dc88_0            conda-forge
+  overrides                      7.7.0           pyhd8ed1ab_1          conda-forge
+  packaging                      25.0            pyh29332c3_1          conda-forge
+  pamela                         1.2.0           pyhd8ed1ab_1          conda-forge
+  pandoc                         3.7.0.2         h8af1aa0_0            conda-forge
+  pandocfilters                  1.5.0           pyhd8ed1ab_0          conda-forge
+  pango                          1.56.3          h1e6a6fd_1            conda-forge
+  parso                          0.8.4           pyhd8ed1ab_1          conda-forge
+  pcre2                          10.44           hf4ec17f_2            conda-forge
+  pexpect                        4.9.0           pyhd8ed1ab_1          conda-forge
+  pickleshare                    0.7.5           pyhd8ed1ab_1004       conda-forge
+  pip                            25.2            pyh8b19718_0          conda-forge
+  pixman                         0.46.4          h3945e86_0            conda-forge
+  platformdirs                   4.3.8           pyhe01879c_0          conda-forge
+  pluggy                         1.6.0           pyhd8ed1ab_0          conda-forge
+  prometheus_client              0.22.1          pyhd8ed1ab_0          conda-forge
+  prompt-toolkit                 3.0.51          pyha770c72_0          conda-forge
+  psutil                         7.0.0           py312hb2c0f52_0       conda-forge
+  pthread-stubs                  0.4             h86ecc28_1002         conda-forge
+  ptyprocess                     0.7.0           pyhd8ed1ab_1          conda-forge
+  pure_eval                      0.2.3           pyhd8ed1ab_1          conda-forge
+  pybind11-abi                   4               hd8ed1ab_3            conda-forge
+  pycosat                        0.6.6           py312hb2c0f52_2       conda-forge
+  pycparser                      2.22            pyh29332c3_1          conda-forge
+  pydantic                       2.11.7          pyh3cfb1c2_0          conda-forge
+  pydantic-core                  2.33.2          py312h1c19210_0       conda-forge
+  pygments                       2.19.2          pyhd8ed1ab_0          conda-forge
+  pyjwt                          2.10.1          pyhd8ed1ab_0          conda-forge
+  pysocks                        1.7.1           pyha55dd90_7          conda-forge
+  python                         3.12.11         h1683364_0_cpython    conda-forge
+  python-dateutil                2.9.0.post0     pyhe01879c_2          conda-forge
+  python-fastjsonschema          2.21.1          pyhd8ed1ab_0          conda-forge
+  python-json-logger             2.0.7           pyhd8ed1ab_0          conda-forge
+  python_abi                     3.12            8_cp312               conda-forge
+  pytz                           2025.2          pyhd8ed1ab_0          conda-forge
+  pyyaml                         6.0.2           py312hcc812fe_2       conda-forge
+  pyzmq                          27.0.1          py312h5c1d9af_0       conda-forge
+  r-askpass                      1.2.1           r44hdd76399_0         conda-forge
+  r-assertthat                   0.2.1           r44hc72bb7e_5         conda-forge
+  r-backports                    1.5.0           r44hc1cf72c_1         conda-forge
+  r-base                         4.4.3           h86ec23d_0            conda-forge
+  r-base64enc                    0.1_3           r44hc1cf72c_1007      conda-forge
+  r-bit                          4.6.0           r44hdd76399_0         conda-forge
+  r-bit64                        4.6.0_1         r44hdd76399_0         conda-forge
+  r-bitops                       1.0_9           r44hdd76399_0         conda-forge
+  r-blob                         1.2.4           r44hc72bb7e_2         conda-forge
+  r-brew                         1.0_10          r44hc72bb7e_1         conda-forge
+  r-brio                         1.1.5           r44hc1cf72c_1         conda-forge
+  r-broom                        1.0.9           r44hc72bb7e_0         conda-forge
+  r-bslib                        0.9.0           r44hc72bb7e_0         conda-forge
+  r-cachem                       1.1.0           r44hc1cf72c_1         conda-forge
+  r-callr                        3.7.6           r44hc72bb7e_1         conda-forge
+  r-caret                        6.0_94          r44hc1cf72c_2         conda-forge
+  r-cellranger                   1.1.0           r44hc72bb7e_1007      conda-forge
+  r-class                        7.3_23          r44hdd76399_0         conda-forge
+  r-cli                          3.6.5           r44h21d2c02_0         conda-forge
+  r-clipr                        0.8.0           r44hc72bb7e_3         conda-forge
+  r-clock                        0.7.3           r44h21d2c02_0         conda-forge
+  r-codetools                    0.2_20          r44hc72bb7e_1         conda-forge
+  r-colorspace                   2.1_1           r44hc1cf72c_0         conda-forge
+  r-commonmark                   2.0.0           r44hdd76399_0         conda-forge
+  r-conflicted                   1.2.0           r44h785f33e_2         conda-forge
+  r-cpp11                        0.5.2           r44h785f33e_1         conda-forge
+  r-crayon                       1.5.3           r44hc72bb7e_1         conda-forge
+  r-credentials                  2.0.2           r44hc72bb7e_0         conda-forge
+  r-curl                         6.4.0           r44hd8a8d9c_1         conda-forge
+  r-data.table                   1.17.8          r44hf793dc1_0         conda-forge
+  r-dbi                          1.2.3           r44hc72bb7e_1         conda-forge
+  r-dbplyr                       2.5.0           r44hc72bb7e_1         conda-forge
+  r-desc                         1.4.3           r44hc72bb7e_1         conda-forge
+  r-devtools                     2.4.5           r44hc72bb7e_3         conda-forge
+  r-diagram                      1.6.5           r44ha770c72_3         conda-forge
+  r-dials                        1.4.1           r44hc72bb7e_0         conda-forge
+  r-dicedesign                   1.10            r44hc1cf72c_1         conda-forge
+  r-diffobj                      0.3.6           r44hdd76399_0         conda-forge
+  r-digest                       0.6.37          r44h6170684_0         conda-forge
+  r-dofuture                     1.1.2           r44hc72bb7e_0         conda-forge
+  r-downlit                      0.4.4           r44hc72bb7e_1         conda-forge
+  r-dplyr                        1.1.4           r44h6170684_1         conda-forge
+  r-dtplyr                       1.3.1           r44hc72bb7e_2         conda-forge
+  r-e1071                        1.7_16          r44h21d2c02_0         conda-forge
+  r-ellipsis                     0.3.2           r44hc1cf72c_3         conda-forge
+  r-evaluate                     1.0.4           r44hc72bb7e_0         conda-forge
+  r-fansi                        1.0.6           r44hc1cf72c_1         conda-forge
+  r-farver                       2.1.2           r44h6170684_1         conda-forge
+  r-fastmap                      1.2.0           r44h6170684_1         conda-forge
+  r-fontawesome                  0.5.3           r44hc72bb7e_0         conda-forge
+  r-forcats                      1.0.0           r44hc72bb7e_2         conda-forge
+  r-foreach                      1.5.2           r44hc72bb7e_3         conda-forge
+  r-forecast                     8.24.0          r44headdeea_0         conda-forge
+  r-fracdiff                     1.5_3           r44h7ec8b4a_1         conda-forge
+  r-fs                           1.6.6           r44h21d2c02_0         conda-forge
+  r-furrr                        0.3.1           r44hc72bb7e_3         conda-forge
+  r-future                       1.67.0          r44h785f33e_0         conda-forge
+  r-future.apply                 1.20.0          r44hc72bb7e_0         conda-forge
+  r-gargle                       1.5.2           r44h785f33e_1         conda-forge
+  r-generics                     0.1.4           r44hc72bb7e_0         conda-forge
+  r-gert                         2.1.4           r44hd9c74a6_0         conda-forge
+  r-ggplot2                      3.5.2           r44hc72bb7e_0         conda-forge
+  r-gh                           1.5.0           r44hc72bb7e_0         conda-forge
+  r-gitcreds                     0.1.2           r44hc72bb7e_3         conda-forge
+  r-globals                      0.18.0          r44hc72bb7e_0         conda-forge
+  r-glue                         1.8.0           r44hdd76399_0         conda-forge
+  r-googledrive                  2.1.1           r44hc72bb7e_2         conda-forge
+  r-googlesheets4                1.1.1           r44h785f33e_2         conda-forge
+  r-gower                        1.0.1           r44hc1cf72c_2         conda-forge
+  r-gpfit                        1.0_9           r44hc72bb7e_0         conda-forge
+  r-gtable                       0.3.6           r44hc72bb7e_0         conda-forge
+  r-hardhat                      1.4.1           r44hc72bb7e_0         conda-forge
+  r-haven                        2.5.4           r44h6170684_1         conda-forge
+  r-hexbin                       1.28.5          r44h6e524ba_0         conda-forge
+  r-highr                        0.11            r44hc72bb7e_1         conda-forge
+  r-hms                          1.1.3           r44hc72bb7e_2         conda-forge
+  r-htmltools                    0.5.8.1         r44h6170684_1         conda-forge
+  r-htmlwidgets                  1.6.4           r44h785f33e_3         conda-forge
+  r-httpuv                       1.6.15          r44h6170684_1         conda-forge
+  r-httr                         1.4.7           r44hc72bb7e_1         conda-forge
+  r-httr2                        1.2.1           r44hc72bb7e_0         conda-forge
+  r-ids                          1.0.1           r44hc72bb7e_4         conda-forge
+  r-infer                        1.0.9           r44hc72bb7e_0         conda-forge
+  r-ini                          0.3.1           r44hc72bb7e_1006      conda-forge
+  r-ipred                        0.9_15          r44hc1cf72c_1         conda-forge
+  r-irdisplay                    1.1             r44hd8ed1ab_3         conda-forge
+  r-irkernel                     1.3.2           r44h785f33e_2         conda-forge
+  r-isoband                      0.2.7           r44h6170684_3         conda-forge
+  r-iterators                    1.0.14          r44hc72bb7e_3         conda-forge
+  r-jquerylib                    0.1.4           r44hc72bb7e_3         conda-forge
+  r-jsonlite                     2.0.0           r44hdd76399_0         conda-forge
+  r-kernsmooth                   2.23_26         r44h65a6711_0         conda-forge
+  r-knitr                        1.50            r44hc72bb7e_0         conda-forge
+  r-labeling                     0.4.3           r44hc72bb7e_1         conda-forge
+  r-later                        1.4.2           r44h21d2c02_0         conda-forge
+  r-lattice                      0.22_7          r44hdd76399_0         conda-forge
+  r-lava                         1.8.1           r44hc72bb7e_0         conda-forge
+  r-lhs                          1.2.0           r44h6170684_0         conda-forge
+  r-lifecycle                    1.0.4           r44hc72bb7e_1         conda-forge
+  r-listenv                      0.9.1           r44hc72bb7e_1         conda-forge
+  r-lmtest                       0.9_40          r44h5b510ea_3         conda-forge
+  r-lubridate                    1.9.4           r44hdd76399_0         conda-forge
+  r-magrittr                     2.0.3           r44hc1cf72c_3         conda-forge
+  r-mass                         7.3_64          r44hdd76399_0         conda-forge
+  r-matrix                       1.7_3           r44h309c413_0         conda-forge
+  r-memoise                      2.0.1           r44hc72bb7e_3         conda-forge
+  r-mgcv                         1.9_3           r44h309c413_0         conda-forge
+  r-mime                         0.13            r44hdd76399_0         conda-forge
+  r-miniui                       0.1.2           r44hc72bb7e_0         conda-forge
+  r-modeldata                    1.5.0           r44hc72bb7e_0         conda-forge
+  r-modelenv                     0.2.0           r44hc72bb7e_0         conda-forge
+  r-modelmetrics                 1.2.2.2         r44h6170684_4         conda-forge
+  r-modelr                       0.1.11          r44hc72bb7e_2         conda-forge
+  r-munsell                      0.5.1           r44hc72bb7e_1         conda-forge
+  r-nlme                         3.1_168         r44h6e524ba_0         conda-forge
+  r-nnet                         7.3_20          r44hdd76399_0         conda-forge
+  r-numderiv                     2016.8_1.1      r44hc72bb7e_6         conda-forge
+  r-nycflights13                 1.0.2           r44h785f33e_4         conda-forge
+  r-openssl                      2.3.3           r44hdd99bf7_0         conda-forge
+  r-parallelly                   1.45.1          r44h0557e7b_0         conda-forge
+  r-parsnip                      1.3.2           r44hc72bb7e_0         conda-forge
+  r-patchwork                    1.3.1           r44hc72bb7e_0         conda-forge
+  r-pbdzmq                       0.3_14          r44h96295fe_0         conda-forge
+  r-pillar                       1.11.0          r44hc72bb7e_0         conda-forge
+  r-pkgbuild                     1.4.8           r44hc72bb7e_0         conda-forge
+  r-pkgconfig                    2.0.3           r44hc72bb7e_4         conda-forge
+  r-pkgdown                      2.1.3           r44hc72bb7e_0         conda-forge
+  r-pkgload                      1.4.0           r44hc72bb7e_0         conda-forge
+  r-plogr                        0.2.0           r44hc72bb7e_1006      conda-forge
+  r-plyr                         1.8.9           r44h08b74da_2         conda-forge
+  r-praise                       1.0.0           r44hc72bb7e_1008      conda-forge
+  r-prettyunits                  1.2.0           r44hc72bb7e_1         conda-forge
+  r-proc                         1.19.0.1        r44h08b74da_0         conda-forge
+  r-processx                     3.8.6           r44hdd76399_0         conda-forge
+  r-prodlim                      2025.04.28      r44h21d2c02_0         conda-forge
+  r-profvis                      0.4.0           r44hdd76399_0         conda-forge
+  r-progress                     1.2.3           r44hc72bb7e_1         conda-forge
+  r-progressr                    0.15.1          r44hc72bb7e_0         conda-forge
+  r-promises                     1.3.2           r44h21d2c02_0         conda-forge
+  r-proxy                        0.4_27          r44hc1cf72c_3         conda-forge
+  r-ps                           1.9.1           r44hdd76399_0         conda-forge
+  r-purrr                        1.1.0           r44h0557e7b_0         conda-forge
+  r-quadprog                     1.5_8           r44h34e7ce4_6         conda-forge
+  r-quantmod                     0.4.28          r44hc72bb7e_0         conda-forge
+  r-r6                           2.6.1           r44hc72bb7e_0         conda-forge
+  r-ragg                         1.4.0           r44h2f297d8_0         conda-forge
+  r-randomforest                 4.7_1.2         r44h6e524ba_0         conda-forge
+  r-rappdirs                     0.3.3           r44hc1cf72c_3         conda-forge
+  r-rcmdcheck                    1.4.0           r44h785f33e_3         conda-forge
+  r-rcolorbrewer                 1.1_3           r44h785f33e_3         conda-forge
+  r-rcpp                         1.1.0           r44h21d2c02_0         conda-forge
+  r-rcpparmadillo                14.6.0_1        r44h9e3ff46_0         conda-forge
+  r-rcurl                        1.98_1.16       r44ha5cee84_1         conda-forge
+  r-readr                        2.1.5           r44h6170684_1         conda-forge
+  r-readxl                       1.4.5           r44h1bf9921_0         conda-forge
+  r-recipes                      1.3.1           r44hc72bb7e_0         conda-forge
+  r-rematch                      2.0.0           r44hc72bb7e_1         conda-forge
+  r-rematch2                     2.1.2           r44hc72bb7e_4         conda-forge
+  r-remotes                      2.5.0           r44hc72bb7e_1         conda-forge
+  r-repr                         1.1.7           r44h785f33e_1         conda-forge
+  r-reprex                       2.1.1           r44hc72bb7e_1         conda-forge
+  r-reshape2                     1.4.4           r44h6170684_4         conda-forge
+  r-rlang                        1.1.6           r44h21d2c02_0         conda-forge
+  r-rmarkdown                    2.29            r44hc72bb7e_0         conda-forge
+  r-rodbc                        1.3_26          r44hf488e41_0         conda-forge
+  r-roxygen2                     7.3.2           r44h6170684_1         conda-forge
+  r-rpart                        4.1.24          r44hdd76399_0         conda-forge
+  r-rprojroot                    2.1.0           r44hc72bb7e_0         conda-forge
+  r-rsample                      1.3.1           r44hc72bb7e_0         conda-forge
+  r-rsqlite                      2.4.2           r44h08b74da_0         conda-forge
+  r-rstudioapi                   0.17.1          r44hc72bb7e_0         conda-forge
+  r-rversions                    2.1.2           r44hc72bb7e_3         conda-forge
+  r-rvest                        1.0.4           r44hc72bb7e_1         conda-forge
+  r-sass                         0.4.10          r44h21d2c02_0         conda-forge
+  r-scales                       1.4.0           r44hc72bb7e_0         conda-forge
+  r-selectr                      0.4_2           r44hc72bb7e_4         conda-forge
+  r-sessioninfo                  1.2.3           r44hc72bb7e_0         conda-forge
+  r-sfd                          0.1.0           r44hc72bb7e_1         conda-forge
+  r-shape                        1.4.6.1         r44ha770c72_1         conda-forge
+  r-shiny                        1.11.1          r44h785f33e_0         conda-forge
+  r-slider                       0.3.2           r44h21d2c02_0         conda-forge
+  r-sourcetools                  0.1.7_1         r44h6170684_2         conda-forge
+  r-sparsevctrs                  0.3.4           r44hdd76399_0         conda-forge
+  r-squarem                      2021.1          r44hc72bb7e_3         conda-forge
+  r-stringi                      1.8.7           r44h3606096_0         conda-forge
+  r-stringr                      1.5.1           r44h785f33e_1         conda-forge
+  r-survival                     3.8_3           r44hdd76399_0         conda-forge
+  r-sys                          3.4.3           r44hdd76399_0         conda-forge
+  r-systemfonts                  1.2.3           r44haae91bf_0         conda-forge
+  r-testthat                     3.2.3           r44h08b74da_1         conda-forge
+  r-textshaping                  1.0.1           r44h8f250d8_0         conda-forge
+  r-tibble                       3.3.0           r44hdd76399_0         conda-forge
+  r-tidymodels                   1.3.0           r44hc72bb7e_0         conda-forge
+  r-tidyr                        1.3.1           r44h6170684_1         conda-forge
+  r-tidyselect                   1.2.1           r44hc72bb7e_1         conda-forge
+  r-tidyverse                    2.0.0           r44h785f33e_2         conda-forge
+  r-timechange                   0.3.0           r44h6170684_1         conda-forge
+  r-timedate                     4041.110        r44hc72bb7e_0         conda-forge
+  r-tinytex                      0.57            r44hc72bb7e_0         conda-forge
+  r-tseries                      0.10_58         r44h65a6711_0         conda-forge
+  r-ttr                          0.24.4          r44hc1cf72c_1         conda-forge
+  r-tune                         1.3.0           r44hc72bb7e_1         conda-forge
+  r-tzdb                         0.5.0           r44h21d2c02_0         conda-forge
+  r-urca                         1.3_4           r44h5b510ea_1         conda-forge
+  r-urlchecker                   1.0.1           r44hc72bb7e_3         conda-forge
+  r-usethis                      3.1.0           r44hc72bb7e_0         conda-forge
+  r-utf8                         1.2.6           r44hdd76399_0         conda-forge
+  r-uuid                         1.2_1           r44hc1cf72c_0         conda-forge
+  r-vctrs                        0.6.5           r44h6170684_1         conda-forge
+  r-viridislite                  0.4.2           r44hc72bb7e_2         conda-forge
+  r-vroom                        1.6.5           r44h6170684_1         conda-forge
+  r-waldo                        0.6.2           r44hc72bb7e_0         conda-forge
+  r-warp                         0.2.1           r44hc1cf72c_1         conda-forge
+  r-whisker                      0.4.1           r44hc72bb7e_2         conda-forge
+  r-withr                        3.0.2           r44hc72bb7e_0         conda-forge
+  r-workflows                    1.2.0           r44hc72bb7e_0         conda-forge
+  r-workflowsets                 1.1.1           r44h785f33e_0         conda-forge
+  r-xfun                         0.52            r44h21d2c02_0         conda-forge
+  r-xml2                         1.3.8           r44hd000c85_0         conda-forge
+  r-xopen                        1.0.1           r44hc72bb7e_1         conda-forge
+  r-xtable                       1.8_4           r44hc72bb7e_6         conda-forge
+  r-xts                          0.14.1          r44hdd76399_0         conda-forge
+  r-yaml                         2.3.10          r44hc1cf72c_0         conda-forge
+  r-yardstick                    1.3.2           r44hdd76399_0         conda-forge
+  r-zip                          2.3.3           r44hdd76399_0         conda-forge
+  r-zoo                          1.8_14          r44hdd76399_0         conda-forge
+  readline                       8.2             h8382b9d_2            conda-forge
+  referencing                    0.36.2          pyh29332c3_0          conda-forge
+  reproc                         14.2.5.post0    h86ecc28_0            conda-forge
+  reproc-cpp                     14.2.5.post0    h5ad3122_0            conda-forge
+  requests                       2.32.4          pyhd8ed1ab_0          conda-forge
+  rfc3339-validator              0.1.4           pyhd8ed1ab_1          conda-forge
+  rfc3986-validator              0.1.1           pyh9f0ad1d_0          conda-forge
+  rfc3987-syntax                 1.1.0           pyhe01879c_1          conda-forge
+  rpds-py                        0.26.0          py312hf05e714_0       conda-forge
+  ruamel.yaml                    0.18.14         py312hb2c0f52_0       conda-forge
+  ruamel.yaml.clib               0.2.8           py312hb2c0f52_1       conda-forge
+  sed                            4.9             hd4cd8d4_0            conda-forge
+  send2trash                     1.8.3           pyh0d859eb_1          conda-forge
+  setuptools                     80.9.0          pyhff2d567_0          conda-forge
+  simdjson                       3.13.0          h17cf362_0            conda-forge
+  six                            1.17.0          pyhe01879c_1          conda-forge
+  sniffio                        1.3.1           pyhd8ed1ab_1          conda-forge
+  soupsieve                      2.7             pyhd8ed1ab_0          conda-forge
+  sqlalchemy                     2.0.42          py312hefbd42c_0       conda-forge
+  stack_data                     0.6.3           pyhd8ed1ab_1          conda-forge
+  sysroot_linux-aarch64          2.34            h96c1060_2            conda-forge
+  terminado                      0.18.1          pyh0d859eb_0          conda-forge
+  tinycss2                       1.4.0           pyhd8ed1ab_0          conda-forge
+  tk                             8.6.13          noxft_h5688188_102    conda-forge
+  tktable                        2.10            h89546af_7            conda-forge
+  tomli                          2.2.1           pyhe01879c_2          conda-forge
+  tornado                        6.5.1           py312h52516f5_0       conda-forge
+  tqdm                           4.67.1          pyhd8ed1ab_1          conda-forge
+  traitlets                      5.14.3          pyhd8ed1ab_1          conda-forge
+  truststore                     0.10.3          pyhe01879c_0          conda-forge
+  types-python-dateutil          2.9.0.20250708  pyhd8ed1ab_0          conda-forge
+  typing-extensions              4.14.1          h4440ef1_0            conda-forge
+  typing-inspection              0.4.1           pyhd8ed1ab_0          conda-forge
+  typing_extensions              4.14.1          pyhe01879c_0          conda-forge
+  typing_utils                   0.1.0           pyhd8ed1ab_1          conda-forge
+  tzdata                         2025b           h78e105d_0            conda-forge
+  unixodbc                       2.3.12          h7b6a552_0            conda-forge
+  uri-template                   1.3.0           pyhd8ed1ab_1          conda-forge
+  urllib3                        2.5.0           pyhd8ed1ab_0          conda-forge
+  wcwidth                        0.2.13          pyhd8ed1ab_1          conda-forge
+  webcolors                      24.11.1         pyhd8ed1ab_0          conda-forge
+  webencodings                   0.5.1           pyhd8ed1ab_3          conda-forge
+  websocket-client               1.8.0           pyhd8ed1ab_1          conda-forge
+  wheel                          0.45.1          pyhd8ed1ab_1          conda-forge
+  xorg-libice                    1.1.2           h86ecc28_0            conda-forge
+  xorg-libsm                     1.2.6           h0808dbd_0            conda-forge
+  xorg-libx11                    1.8.12          hca56bd8_0            conda-forge
+  xorg-libxau                    1.0.12          h86ecc28_0            conda-forge
+  xorg-libxdmcp                  1.1.5           h57736b2_0            conda-forge
+  xorg-libxext                   1.3.6           h57736b2_0            conda-forge
+  xorg-libxrender                0.9.12          h86ecc28_0            conda-forge
+  xorg-libxt                     1.3.1           h57736b2_0            conda-forge
+  yaml                           0.2.5           h80f16a2_3            conda-forge
+  yaml-cpp                       0.8.0           h5ad3122_0            conda-forge
+  zeromq                         4.3.5           h5efb499_7            conda-forge
+  zipp                           3.23.0          pyhd8ed1ab_0          conda-forge
+  zstandard                      0.23.0          py312hb2c0f52_2       conda-forge
+  zstd                           1.5.7           hbcf94c1_2            conda-forge
+```
+
+## Apt Packages
+
+`apt list --installed`:
+
+```text
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Listing...
+adduser/now 3.137ubuntu1 all [installed,local]
+apt/now 2.8.3 arm64 [installed,local]
+base-files/now 13ubuntu10.2 arm64 [installed,local]
+base-passwd/now 3.6.3build1 arm64 [installed,local]
+bash/now 5.2.21-2ubuntu4 arm64 [installed,local]
+binutils-aarch64-linux-gnu/now 2.42-4ubuntu2.5 arm64 [installed,local]
+binutils-common/now 2.42-4ubuntu2.5 arm64 [installed,local]
+binutils/now 2.42-4ubuntu2.5 arm64 [installed,local]
+bsdutils/now 1:2.39.3-9ubuntu6.3 arm64 [installed,local]
+bzip2/now 1.0.8-5.1build0.1 arm64 [installed,local]
+ca-certificates/now 20240203 all [installed,local]
+coreutils/now 9.4-3ubuntu6 arm64 [installed,local]
+cpp-13-aarch64-linux-gnu/now 13.3.0-6ubuntu2~24.04 arm64 [installed,local]
+cpp-13/now 13.3.0-6ubuntu2~24.04 arm64 [installed,local]
+cpp-aarch64-linux-gnu/now 4:13.2.0-7ubuntu1 arm64 [installed,local]
+cpp/now 4:13.2.0-7ubuntu1 arm64 [installed,local]
+curl/now 8.5.0-2ubuntu10.6 arm64 [installed,local]
+dash/now 0.5.12-6ubuntu5 arm64 [installed,local]
+debconf/now 1.5.86ubuntu1 all [installed,local]
+debianutils/now 5.17build1 arm64 [installed,local]
+diffutils/now 1:3.10-1build1 arm64 [installed,local]
+dpkg/now 1.22.6ubuntu6.1 arm64 [installed,local]
+e2fsprogs/now 1.47.0-2.4~exp1ubuntu4.1 arm64 [installed,local]
+findutils/now 4.9.0-5build1 arm64 [installed,local]
+fontconfig-config/now 2.15.0-1.1ubuntu2 arm64 [installed,local]
+fontconfig/now 2.15.0-1.1ubuntu2 arm64 [installed,local]
+fonts-dejavu-core/now 2.37-8 all [installed,local]
+fonts-dejavu-extra/now 2.37-8 all [installed,local]
+fonts-dejavu-mono/now 2.37-8 all [installed,local]
+fonts-dejavu/now 2.37-8 all [installed,local]
+fonts-liberation/now 1:2.1.5-3 all [installed,local]
+fonts-lmodern/now 2.005-1 all [installed,local]
+gcc-13-aarch64-linux-gnu/now 13.3.0-6ubuntu2~24.04 arm64 [installed,local]
+gcc-13-base/now 13.3.0-6ubuntu2~24.04 arm64 [installed,local]
+gcc-13/now 13.3.0-6ubuntu2~24.04 arm64 [installed,local]
+gcc-14-base/now 14.2.0-4ubuntu2~24.04 arm64 [installed,local]
+gcc-aarch64-linux-gnu/now 4:13.2.0-7ubuntu1 arm64 [installed,local]
+gcc/now 4:13.2.0-7ubuntu1 arm64 [installed,local]
+gfortran-13-aarch64-linux-gnu/now 13.3.0-6ubuntu2~24.04 arm64 [installed,local]
+gfortran-13/now 13.3.0-6ubuntu2~24.04 arm64 [installed,local]
+gfortran-aarch64-linux-gnu/now 4:13.2.0-7ubuntu1 arm64 [installed,local]
+gfortran/now 4:13.2.0-7ubuntu1 arm64 [installed,local]
+git-man/now 1:2.43.0-1ubuntu7.3 all [installed,local]
+git/now 1:2.43.0-1ubuntu7.3 arm64 [installed,local]
+gpgv/now 2.4.4-2ubuntu17.3 arm64 [installed,local]
+grep/now 3.11-4build1 arm64 [installed,local]
+gzip/now 1.12-1ubuntu3.1 arm64 [installed,local]
+hostname/now 3.23+nmu2ubuntu2 arm64 [installed,local]
+init-system-helpers/now 1.66ubuntu1 all [installed,local]
+less/now 590-2ubuntu2.1 arm64 [installed,local]
+libacl1/now 2.3.2-1build1.1 arm64 [installed,local]
+libapache-pom-java/now 29-2 all [installed,local]
+libapparmor1/now 4.0.1really4.0.1-0ubuntu0.24.04.4 arm64 [installed,local]
+libapt-pkg6.0t64/now 2.8.3 arm64 [installed,local]
+libasan8/now 14.2.0-4ubuntu2~24.04 arm64 [installed,local]
+libassuan0/now 2.5.6-1build1 arm64 [installed,local]
+libatomic1/now 14.2.0-4ubuntu2~24.04 arm64 [installed,local]
+libattr1/now 1:2.5.2-1build1.1 arm64 [installed,local]
+libaudit-common/now 1:3.1.2-2.1build1.1 all [installed,local]
+libaudit1/now 1:3.1.2-2.1build1.1 arm64 [installed,local]
+libbinutils/now 2.42-4ubuntu2.5 arm64 [installed,local]
+libblas3/now 3.12.0-3build1.1 arm64 [installed,local]
+libblkid1/now 2.39.3-9ubuntu6.3 arm64 [installed,local]
+libbrotli1/now 1.1.0-2build2 arm64 [installed,local]
+libbsd0/now 0.12.1-1build1.1 arm64 [installed,local]
+libbz2-1.0/now 1.0.8-5.1build0.1 arm64 [installed,local]
+libc-bin/now 2.39-0ubuntu8.5 arm64 [installed,local]
+libc-dev-bin/now 2.39-0ubuntu8.5 arm64 [installed,local]
+libc6-dev/now 2.39-0ubuntu8.5 arm64 [installed,local]
+libc6/now 2.39-0ubuntu8.5 arm64 [installed,local]
+libcairo2/now 1.18.0-3build1 arm64 [installed,local]
+libcap-ng0/now 0.8.4-2build2 arm64 [installed,local]
+libcap2/now 1:2.66-5ubuntu2.2 arm64 [installed,local]
+libcbor0.10/now 0.10.2-1.2ubuntu2 arm64 [installed,local]
+libcc1-0/now 14.2.0-4ubuntu2~24.04 arm64 [installed,local]
+libcom-err2/now 1.47.0-2.4~exp1ubuntu4.1 arm64 [installed,local]
+libcommons-logging-java/now 1.3.0-1ubuntu1 all [installed,local]
+libcommons-parent-java/now 56-1 all [installed,local]
+libcrypt-dev/now 1:4.4.36-4build1 arm64 [installed,local]
+libcrypt1/now 1:4.4.36-4build1 arm64 [installed,local]
+libctf-nobfd0/now 2.42-4ubuntu2.5 arm64 [installed,local]
+libctf0/now 2.42-4ubuntu2.5 arm64 [installed,local]
+libcurl3t64-gnutls/now 8.5.0-2ubuntu10.6 arm64 [installed,local]
+libcurl4t64/now 8.5.0-2ubuntu10.6 arm64 [installed,local]
+libdatrie1/now 0.2.13-3build1 arm64 [installed,local]
+libdb5.3t64/now 5.3.28+dfsg2-7 arm64 [installed,local]
+libdebconfclient0/now 0.271ubuntu3 arm64 [installed,local]
+libdeflate0/now 1.19-1build1.1 arm64 [installed,local]
+libedit2/now 3.1-20230828-1build1 arm64 [installed,local]
+liberror-perl/now 0.17029-2 all [installed,local]
+libexpat1/now 2.6.1-2ubuntu0.3 arm64 [installed,local]
+libext2fs2t64/now 1.47.0-2.4~exp1ubuntu4.1 arm64 [installed,local]
+libffi8/now 3.4.6-1build1 arm64 [installed,local]
+libfido2-1/now 1.14.0-1build3 arm64 [installed,local]
+libfontbox-java/now 1:1.8.16-5 all [installed,local]
+libfontconfig1/now 2.15.0-1.1ubuntu2 arm64 [installed,local]
+libfreetype6/now 2.13.2+dfsg-1build3 arm64 [installed,local]
+libfribidi0/now 1.0.13-3build1 arm64 [installed,local]
+libgcc-13-dev/now 13.3.0-6ubuntu2~24.04 arm64 [installed,local]
+libgcc-s1/now 14.2.0-4ubuntu2~24.04 arm64 [installed,local]
+libgcrypt20/now 1.10.3-2build1 arm64 [installed,local]
+libgdbm-compat4t64/now 1.23-5.1build1 arm64 [installed,local]
+libgdbm6t64/now 1.23-5.1build1 arm64 [installed,local]
+libgfortran-13-dev/now 13.3.0-6ubuntu2~24.04 arm64 [installed,local]
+libgfortran5/now 14.2.0-4ubuntu2~24.04 arm64 [installed,local]
+libglib2.0-0t64/now 2.80.0-6ubuntu3.4 arm64 [installed,local]
+libgmp10/now 2:6.3.0+dfsg-2ubuntu6.1 arm64 [installed,local]
+libgnutls30t64/now 3.8.3-1.1ubuntu3.4 arm64 [installed,local]
+libgomp1/now 14.2.0-4ubuntu2~24.04 arm64 [installed,local]
+libgpg-error0/now 1.47-3build2.1 arm64 [installed,local]
+libgprofng0/now 2.42-4ubuntu2.5 arm64 [installed,local]
+libgraphite2-3/now 1.3.14-2build1 arm64 [installed,local]
+libgssapi-krb5-2/now 1.20.1-6ubuntu2.6 arm64 [installed,local]
+libharfbuzz0b/now 8.3.0-2build2 arm64 [installed,local]
+libhogweed6t64/now 3.9.1-2.2build1.1 arm64 [installed,local]
+libhwasan0/now 14.2.0-4ubuntu2~24.04 arm64 [installed,local]
+libice6/now 2:1.0.10-1build3 arm64 [installed,local]
+libicu74/now 74.2-1ubuntu3.1 arm64 [installed,local]
+libidn2-0/now 2.3.7-2build1.1 arm64 [installed,local]
+libisl23/now 0.26-3build1.1 arm64 [installed,local]
+libitm1/now 14.2.0-4ubuntu2~24.04 arm64 [installed,local]
+libjansson4/now 2.14-2build2 arm64 [installed,local]
+libjbig0/now 2.1-6.1ubuntu2 arm64 [installed,local]
+libjpeg-turbo8/now 2.1.5-2ubuntu2 arm64 [installed,local]
+libjpeg8/now 8c-2ubuntu11 arm64 [installed,local]
+libk5crypto3/now 1.20.1-6ubuntu2.6 arm64 [installed,local]
+libkeyutils1/now 1.6.3-3build1 arm64 [installed,local]
+libkpathsea6/now 2023.20230311.66589-9build3 arm64 [installed,local]
+libkrb5-3/now 1.20.1-6ubuntu2.6 arm64 [installed,local]
+libkrb5support0/now 1.20.1-6ubuntu2.6 arm64 [installed,local]
+liblapack3/now 3.12.0-3build1.1 arm64 [installed,local]
+libldap2/now 2.6.7+dfsg-1~exp1ubuntu8.2 arm64 [installed,local]
+liblerc4/now 4.0.0+ds-4ubuntu2 arm64 [installed,local]
+liblsan0/now 14.2.0-4ubuntu2~24.04 arm64 [installed,local]
+libltdl7/now 2.4.7-7build1 arm64 [installed,local]
+liblua5.4-0/now 5.4.6-3build2 arm64 [installed,local]
+liblz4-1/now 1.9.4-1build1.1 arm64 [installed,local]
+liblzma5/now 5.6.1+really5.4.5-1ubuntu0.2 arm64 [installed,local]
+libmd0/now 1.1.0-2build1.1 arm64 [installed,local]
+libmount1/now 2.39.3-9ubuntu6.3 arm64 [installed,local]
+libmpc3/now 1.3.1-1build1.1 arm64 [installed,local]
+libmpfr6/now 4.2.1-1build1.1 arm64 [installed,local]
+libncursesw6/now 6.4+20240113-1ubuntu2 arm64 [installed,local]
+libnettle8t64/now 3.9.1-2.2build1.1 arm64 [installed,local]
+libnghttp2-14/now 1.59.0-1ubuntu0.2 arm64 [installed,local]
+libnpth0t64/now 1.6-3.1build1 arm64 [installed,local]
+libodbc2/now 2.3.12-1ubuntu0.24.04.1 arm64 [installed,local]
+libodbccr2/now 2.3.12-1ubuntu0.24.04.1 arm64 [installed,local]
+libodbcinst2/now 2.3.12-1ubuntu0.24.04.1 arm64 [installed,local]
+libp11-kit0/now 0.25.3-4ubuntu2.1 arm64 [installed,local]
+libpam-modules-bin/now 1.5.3-5ubuntu5.4 arm64 [installed,local]
+libpam-modules/now 1.5.3-5ubuntu5.4 arm64 [installed,local]
+libpam-runtime/now 1.5.3-5ubuntu5.4 all [installed,local]
+libpam0g/now 1.5.3-5ubuntu5.4 arm64 [installed,local]
+libpango-1.0-0/now 1.52.1+ds-1build1 arm64 [installed,local]
+libpangocairo-1.0-0/now 1.52.1+ds-1build1 arm64 [installed,local]
+libpangoft2-1.0-0/now 1.52.1+ds-1build1 arm64 [installed,local]
+libpaper-utils/now 1.1.29build1 arm64 [installed,local]
+libpaper1/now 1.1.29build1 arm64 [installed,local]
+libpcre2-8-0/now 10.42-4ubuntu2.1 arm64 [installed,local]
+libpdfbox-java/now 1:1.8.16-5 all [installed,local]
+libperl5.38t64/now 5.38.2-3.2ubuntu0.2 arm64 [installed,local]
+libpixman-1-0/now 0.42.2-1build1 arm64 [installed,local]
+libpng16-16t64/now 1.6.43-5build1 arm64 [installed,local]
+libpotrace0/now 1.16-2build1 arm64 [installed,local]
+libproc2-0/now 2:4.0.4-4ubuntu3.2 arm64 [installed,local]
+libpsl5t64/now 0.21.2-1.1build1 arm64 [installed,local]
+libptexenc1/now 2023.20230311.66589-9build3 arm64 [installed,local]
+libpython3-stdlib/now 3.12.3-0ubuntu2 arm64 [installed,local]
+libpython3.12-minimal/now 3.12.3-1ubuntu0.7 arm64 [installed,local]
+libpython3.12-stdlib/now 3.12.3-1ubuntu0.7 arm64 [installed,local]
+libreadline8t64/now 8.2-4build1 arm64 [installed,local]
+librtmp1/now 2.4+20151223.gitfa8646d.1-2build7 arm64 [installed,local]
+libsasl2-2/now 2.1.28+dfsg1-5ubuntu3.1 arm64 [installed,local]
+libsasl2-modules-db/now 2.1.28+dfsg1-5ubuntu3.1 arm64 [installed,local]
+libseccomp2/now 2.5.5-1ubuntu3.1 arm64 [installed,local]
+libselinux1/now 3.5-2ubuntu2.1 arm64 [installed,local]
+libsemanage-common/now 3.5-1build5 all [installed,local]
+libsemanage2/now 3.5-1build5 arm64 [installed,local]
+libsepol2/now 3.5-2build1 arm64 [installed,local]
+libsframe1/now 2.42-4ubuntu2.5 arm64 [installed,local]
+libsharpyuv0/now 1.3.2-0.4build3 arm64 [installed,local]
+libsm6/now 2:1.2.3-1build3 arm64 [installed,local]
+libsmartcols1/now 2.39.3-9ubuntu6.3 arm64 [installed,local]
+libsqlite3-0/now 3.45.1-1ubuntu2.4 arm64 [installed,local]
+libss2/now 1.47.0-2.4~exp1ubuntu4.1 arm64 [installed,local]
+libssh-4/now 0.10.6-2ubuntu0.1 arm64 [installed,local]
+libssl3t64/now 3.0.13-0ubuntu3.5 arm64 [installed,local]
+libstdc++6/now 14.2.0-4ubuntu2~24.04 arm64 [installed,local]
+libsynctex2/now 2023.20230311.66589-9build3 arm64 [installed,local]
+libsystemd0/now 255.4-1ubuntu8.10 arm64 [installed,local]
+libtasn1-6/now 4.19.0-3ubuntu0.24.04.1 arm64 [installed,local]
+libtcl8.6/now 8.6.14+dfsg-1build1 arm64 [installed,local]
+libteckit0/now 2.5.12+ds1-1 arm64 [installed,local]
+libtexlua53-5/now 2023.20230311.66589-9build3 arm64 [installed,local]
+libthai-data/now 0.1.29-2build1 all [installed,local]
+libthai0/now 0.1.29-2build1 arm64 [installed,local]
+libtiff6/now 4.5.1+git230720-4ubuntu2.2 arm64 [installed,local]
+libtinfo6/now 6.4+20240113-1ubuntu2 arm64 [installed,local]
+libtirpc-common/now 1.3.4+ds-1.1build1 all [installed,local]
+libtirpc3t64/now 1.3.4+ds-1.1build1 arm64 [installed,local]
+libtk8.6/now 8.6.14-1build1 arm64 [installed,local]
+libtsan2/now 14.2.0-4ubuntu2~24.04 arm64 [installed,local]
+libubsan1/now 14.2.0-4ubuntu2~24.04 arm64 [installed,local]
+libudev1/now 255.4-1ubuntu8.10 arm64 [installed,local]
+libunistring5/now 1.1-2build1.1 arm64 [installed,local]
+libuuid1/now 2.39.3-9ubuntu6.3 arm64 [installed,local]
+libwebp7/now 1.3.2-0.4build3 arm64 [installed,local]
+libx11-6/now 2:1.8.7-1build1 arm64 [installed,local]
+libx11-data/now 2:1.8.7-1build1 all [installed,local]
+libxau6/now 1:1.0.9-1build6 arm64 [installed,local]
+libxaw7/now 2:1.0.14-1build2 arm64 [installed,local]
+libxcb-render0/now 1.15-1ubuntu2 arm64 [installed,local]
+libxcb-shm0/now 1.15-1ubuntu2 arm64 [installed,local]
+libxcb1/now 1.15-1ubuntu2 arm64 [installed,local]
+libxdmcp6/now 1:1.1.3-0ubuntu6 arm64 [installed,local]
+libxext6/now 2:1.3.4-1build2 arm64 [installed,local]
+libxft2/now 2.3.6-1build1 arm64 [installed,local]
+libxi6/now 2:1.8.1-1build1 arm64 [installed,local]
+libxmu6/now 2:1.1.3-3build2 arm64 [installed,local]
+libxpm4/now 1:3.5.17-1build2 arm64 [installed,local]
+libxrender1/now 1:0.9.10-1.1build1 arm64 [installed,local]
+libxss1/now 1:1.2.3-1build3 arm64 [installed,local]
+libxt6t64/now 1:1.2.1-1.2build1 arm64 [installed,local]
+libxxhash0/now 0.8.2-2build1 arm64 [installed,local]
+libyaml-0-2/now 0.2.5-1build1 arm64 [installed,local]
+libzstd1/now 1.5.5+dfsg2-2build1.1 arm64 [installed,local]
+libzzip-0-13t64/now 0.13.72+dfsg.1-1.2build1 arm64 [installed,local]
+linux-libc-dev/now 6.8.0-71.71 arm64 [installed,local]
+locales/now 2.39-0ubuntu8.5 all [installed,local]
+login/now 1:4.13+dfsg1-4ubuntu3.2 arm64 [installed,local]
+logsave/now 1.47.0-2.4~exp1ubuntu4.1 arm64 [installed,local]
+mawk/now 1.3.4.20240123-1build1 arm64 [installed,local]
+media-types/now 10.1.0 all [installed,local]
+mount/now 2.39.3-9ubuntu6.3 arm64 [installed,local]
+nano-tiny/now 7.2-2ubuntu0.1 arm64 [installed,local]
+ncurses-base/now 6.4+20240113-1ubuntu2 all [installed,local]
+ncurses-bin/now 6.4+20240113-1ubuntu2 arm64 [installed,local]
+netbase/now 6.4 all [installed,local]
+openssh-client/now 1:9.6p1-3ubuntu13.13 arm64 [installed,local]
+openssl/now 3.0.13-0ubuntu3.5 arm64 [installed,local]
+pandoc-data/now 3.1.3-1 all [installed,local]
+pandoc/now 3.1.3+ds-2 arm64 [installed,local]
+passwd/now 1:4.13+dfsg1-4ubuntu3.2 arm64 [installed,local]
+perl-base/now 5.38.2-3.2ubuntu0.2 arm64 [installed,local]
+perl-modules-5.38/now 5.38.2-3.2ubuntu0.2 all [installed,local]
+perl/now 5.38.2-3.2ubuntu0.2 arm64 [installed,local]
+preview-latex-style/now 13.2-1 all [installed,local]
+procps/now 2:4.0.4-4ubuntu3.2 arm64 [installed,local]
+python3-minimal/now 3.12.3-0ubuntu2 arm64 [installed,local]
+python3.12-minimal/now 3.12.3-1ubuntu0.7 arm64 [installed,local]
+python3.12/now 3.12.3-1ubuntu0.7 arm64 [installed,local]
+python3/now 3.12.3-0ubuntu2 arm64 [installed,local]
+r-base-core/now 4.3.3-2build2 arm64 [installed,local]
+r-cran-rodbc/now 1.3-23-1 arm64 [installed,local]
+readline-common/now 8.2-4build1 all [installed,local]
+rpcsvc-proto/now 1.4.2-0ubuntu7 arm64 [installed,local]
+run-one/now 1.17-0ubuntu2 all [installed,local]
+sed/now 4.9-2build1 arm64 [installed,local]
+sensible-utils/now 0.0.22 all [installed,local]
+sudo/now 1.9.15p5-3ubuntu5.24.04.1 arm64 [installed,local]
+sysvinit-utils/now 3.08-6ubuntu3 arm64 [installed,local]
+t1utils/now 1.41-4build3 arm64 [installed,local]
+tar/now 1.35+dfsg-3build1 arm64 [installed,local]
+teckit/now 2.5.12+ds1-1 arm64 [installed,local]
+tex-common/now 6.18 all [installed,local]
+texlive-base/now 2023.20240207-1 all [installed,local]
+texlive-binaries/now 2023.20230311.66589-9build3 arm64 [installed,local]
+texlive-fonts-recommended/now 2023.20240207-1 all [installed,local]
+texlive-latex-base/now 2023.20240207-1 all [installed,local]
+texlive-latex-extra/now 2023.20240207-1 all [installed,local]
+texlive-latex-recommended/now 2023.20240207-1 all [installed,local]
+texlive-pictures/now 2023.20240207-1 all [installed,local]
+texlive-plain-generic/now 2023.20240207-1 all [installed,local]
+texlive-xetex/now 2023.20240207-1 all [installed,local]
+tini/now 0.19.0-1 arm64 [installed,local]
+tipa/now 2:1.3-21 all [installed,local]
+tzdata/now 2025b-0ubuntu0.24.04.1 all [installed,local]
+ubuntu-keyring/now 2023.11.28.1 all [installed,local]
+ucf/now 3.0043+nmu1 all [installed,local]
+unixodbc-common/now 2.3.12-1ubuntu0.24.04.1 all [installed,local]
+unixodbc-dev/now 2.3.12-1ubuntu0.24.04.1 arm64 [installed,local]
+unixodbc/now 2.3.12-1ubuntu0.24.04.1 arm64 [installed,local]
+unminimize/now 0.2.1 arm64 [installed,local]
+unzip/now 6.0-28ubuntu4.1 arm64 [installed,local]
+util-linux/now 2.39.3-9ubuntu6.3 arm64 [installed,local]
+vim-common/now 2:9.1.0016-1ubuntu7.8 all [installed,local]
+vim-tiny/now 2:9.1.0016-1ubuntu7.8 arm64 [installed,local]
+wget/now 1.21.4-1ubuntu4.1 arm64 [installed,local]
+x11-common/now 1:7.7+23ubuntu3 all [installed,local]
+xclip/now 0.13-3 arm64 [installed,local]
+xdg-utils/now 1.1.3-4.1ubuntu3 all [installed,local]
+zip/now 3.0-13ubuntu0.2 arm64 [installed,local]
+zlib1g/now 1:1.3.dfsg-3.1ubuntu2.1 arm64 [installed,local]
+```
+
+## R Packages
+
+`R --version`:
+
+```text
+R version 4.4.3 (2025-02-28) -- "Trophy Case"
+Copyright (C) 2025 The R Foundation for Statistical Computing
+Platform: aarch64-conda-linux-gnu
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under the terms of the
+GNU General Public License versions 2 or 3.
+For more information about these matters see
+https://www.gnu.org/licenses/.
+```
+
+`R --silent -e 'installed.packages(.Library)[, c(1,3)]'`:
+
+```text
+> installed.packages(.Library)[, c(1,3)]
+              Package         Version
+askpass       "askpass"       "1.2.1"
+assertthat    "assertthat"    "0.2.1"
+backports     "backports"     "1.5.0"
+base          "base"          "4.4.3"
+base64enc     "base64enc"     "0.1-3"
+bit           "bit"           "4.6.0"
+bit64         "bit64"         "4.6.0-1"
+bitops        "bitops"        "1.0-9"
+blob          "blob"          "1.2.4"
+brew          "brew"          "1.0-10"
+brio          "brio"          "1.1.5"
+broom         "broom"         "1.0.9"
+bslib         "bslib"         "0.9.0"
+cachem        "cachem"        "1.1.0"
+callr         "callr"         "3.7.6"
+caret         "caret"         "6.0-94"
+cellranger    "cellranger"    "1.1.0"
+class         "class"         "7.3-23"
+cli           "cli"           "3.6.5"
+clipr         "clipr"         "0.8.0"
+clock         "clock"         "0.7.3"
+codetools     "codetools"     "0.2-20"
+colorspace    "colorspace"    "2.1-1"
+commonmark    "commonmark"    "2.0.0"
+compiler      "compiler"      "4.4.3"
+conflicted    "conflicted"    "1.2.0"
+cpp11         "cpp11"         "0.5.2"
+crayon        "crayon"        "1.5.3"
+credentials   "credentials"   "2.0.2"
+curl          "curl"          "6.4.0"
+data.table    "data.table"    "1.17.8"
+datasets      "datasets"      "4.4.3"
+DBI           "DBI"           "1.2.3"
+dbplyr        "dbplyr"        "2.5.0"
+desc          "desc"          "1.4.3"
+devtools      "devtools"      "2.4.5"
+diagram       "diagram"       "1.6.5"
+dials         "dials"         "1.4.1"
+DiceDesign    "DiceDesign"    "1.10"
+diffobj       "diffobj"       "0.3.6"
+digest        "digest"        "0.6.37"
+doFuture      "doFuture"      "1.1.2"
+downlit       "downlit"       "0.4.4"
+dplyr         "dplyr"         "1.1.4"
+dtplyr        "dtplyr"        "1.3.1"
+e1071         "e1071"         "1.7-16"
+ellipsis      "ellipsis"      "0.3.2"
+evaluate      "evaluate"      "1.0.4"
+fansi         "fansi"         "1.0.6"
+farver        "farver"        "2.1.2"
+fastmap       "fastmap"       "1.2.0"
+fontawesome   "fontawesome"   "0.5.3"
+forcats       "forcats"       "1.0.0"
+foreach       "foreach"       "1.5.2"
+forecast      "forecast"      "8.24.0"
+fracdiff      "fracdiff"      "1.5-3"
+fs            "fs"            "1.6.6"
+furrr         "furrr"         "0.3.1"
+future        "future"        "1.67.0"
+future.apply  "future.apply"  "1.20.0"
+gargle        "gargle"        "1.5.2"
+generics      "generics"      "0.1.4"
+gert          "gert"          "2.1.4"
+ggplot2       "ggplot2"       "3.5.2"
+gh            "gh"            "1.5.0"
+gitcreds      "gitcreds"      "0.1.2"
+globals       "globals"       "0.18.0"
+glue          "glue"          "1.8.0"
+googledrive   "googledrive"   "2.1.1"
+googlesheets4 "googlesheets4" "1.1.1"
+gower         "gower"         "1.0.1"
+GPfit         "GPfit"         "1.0-9"
+graphics      "graphics"      "4.4.3"
+grDevices     "grDevices"     "4.4.3"
+grid          "grid"          "4.4.3"
+gtable        "gtable"        "0.3.6"
+hardhat       "hardhat"       "1.4.1"
+haven         "haven"         "2.5.4"
+hexbin        "hexbin"        "1.28.5"
+highr         "highr"         "0.11"
+hms           "hms"           "1.1.3"
+htmltools     "htmltools"     "0.5.8.1"
+htmlwidgets   "htmlwidgets"   "1.6.4"
+httpuv        "httpuv"        "1.6.15"
+httr          "httr"          "1.4.7"
+httr2         "httr2"         "1.2.1"
+ids           "ids"           "1.0.1"
+infer         "infer"         "1.0.9"
+ini           "ini"           "0.3.1"
+ipred         "ipred"         "0.9-15"
+IRdisplay     "IRdisplay"     "1.1"
+IRkernel      "IRkernel"      "1.3.2"
+isoband       "isoband"       "0.2.7"
+iterators     "iterators"     "1.0.14"
+jquerylib     "jquerylib"     "0.1.4"
+jsonlite      "jsonlite"      "2.0.0"
+KernSmooth    "KernSmooth"    "2.23-26"
+knitr         "knitr"         "1.50"
+labeling      "labeling"      "0.4.3"
+later         "later"         "1.4.2"
+lattice       "lattice"       "0.22-7"
+lava          "lava"          "1.8.1"
+lhs           "lhs"           "1.2.0"
+lifecycle     "lifecycle"     "1.0.4"
+listenv       "listenv"       "0.9.1"
+lmtest        "lmtest"        "0.9-40"
+lubridate     "lubridate"     "1.9.4"
+magrittr      "magrittr"      "2.0.3"
+MASS          "MASS"          "7.3-64"
+Matrix        "Matrix"        "1.7-3"
+memoise       "memoise"       "2.0.1"
+methods       "methods"       "4.4.3"
+mgcv          "mgcv"          "1.9-3"
+mime          "mime"          "0.13"
+miniUI        "miniUI"        "0.1.2"
+modeldata     "modeldata"     "1.5.0"
+modelenv      "modelenv"      "0.2.0"
+ModelMetrics  "ModelMetrics"  "1.2.2.2"
+modelr        "modelr"        "0.1.11"
+munsell       "munsell"       "0.5.1"
+nlme          "nlme"          "3.1-168"
+nnet          "nnet"          "7.3-20"
+numDeriv      "numDeriv"      "2016.8-1.1"
+nycflights13  "nycflights13"  "1.0.2"
+openssl       "openssl"       "2.3.3"
+parallel      "parallel"      "4.4.3"
+parallelly    "parallelly"    "1.45.1"
+parsnip       "parsnip"       "1.3.2"
+patchwork     "patchwork"     "1.3.1"
+pbdZMQ        "pbdZMQ"        "0.3-14"
+pillar        "pillar"        "1.11.0"
+pkgbuild      "pkgbuild"      "1.4.8"
+pkgconfig     "pkgconfig"     "2.0.3"
+pkgdown       "pkgdown"       "2.1.3"
+pkgload       "pkgload"       "1.4.0"
+plogr         "plogr"         "0.2.0"
+plyr          "plyr"          "1.8.9"
+praise        "praise"        "1.0.0"
+prettyunits   "prettyunits"   "1.2.0"
+pROC          "pROC"          "1.19.0.1"
+processx      "processx"      "3.8.6"
+prodlim       "prodlim"       "2025.04.28"
+profvis       "profvis"       "0.4.0"
+progress      "progress"      "1.2.3"
+progressr     "progressr"     "0.15.1"
+promises      "promises"      "1.3.2"
+proxy         "proxy"         "0.4-27"
+ps            "ps"            "1.9.1"
+purrr         "purrr"         "1.1.0"
+quadprog      "quadprog"      "1.5-8"
+quantmod      "quantmod"      "0.4.28"
+R6            "R6"            "2.6.1"
+ragg          "ragg"          "1.4.0"
+randomForest  "randomForest"  "4.7-1.2"
+rappdirs      "rappdirs"      "0.3.3"
+rcmdcheck     "rcmdcheck"     "1.4.0"
+RColorBrewer  "RColorBrewer"  "1.1-3"
+Rcpp          "Rcpp"          "1.1.0"
+RcppArmadillo "RcppArmadillo" "14.6.0-1"
+RCurl         "RCurl"         "1.98-1.16"
+readr         "readr"         "2.1.5"
+readxl        "readxl"        "1.4.5"
+recipes       "recipes"       "1.3.1"
+rematch       "rematch"       "2.0.0"
+rematch2      "rematch2"      "2.1.2"
+remotes       "remotes"       "2.5.0"
+repr          "repr"          "1.1.7"
+reprex        "reprex"        "2.1.1"
+reshape2      "reshape2"      "1.4.4"
+rlang         "rlang"         "1.1.6"
+rmarkdown     "rmarkdown"     "2.29"
+RODBC         "RODBC"         "1.3-26"
+roxygen2      "roxygen2"      "7.3.2"
+rpart         "rpart"         "4.1.24"
+rprojroot     "rprojroot"     "2.1.0"
+rsample       "rsample"       "1.3.1"
+RSQLite       "RSQLite"       "2.4.2"
+rstudioapi    "rstudioapi"    "0.17.1"
+rversions     "rversions"     "2.1.2"
+rvest         "rvest"         "1.0.4"
+sass          "sass"          "0.4.10"
+scales        "scales"        "1.4.0"
+selectr       "selectr"       "0.4-2"
+sessioninfo   "sessioninfo"   "1.2.3"
+sfd           "sfd"           "0.1.0"
+shape         "shape"         "1.4.6.1"
+shiny         "shiny"         "1.11.1"
+slider        "slider"        "0.3.2"
+sourcetools   "sourcetools"   "0.1.7-1"
+sparsevctrs   "sparsevctrs"   "0.3.4"
+splines       "splines"       "4.4.3"
+SQUAREM       "SQUAREM"       "2021.1"
+stats         "stats"         "4.4.3"
+stats4        "stats4"        "4.4.3"
+stringi       "stringi"       "1.8.7"
+stringr       "stringr"       "1.5.1"
+survival      "survival"      "3.8-3"
+sys           "sys"           "3.4.3"
+systemfonts   "systemfonts"   "1.2.3"
+tcltk         "tcltk"         "4.4.3"
+testthat      "testthat"      "3.2.3"
+textshaping   "textshaping"   "1.0.1"
+tibble        "tibble"        "3.3.0"
+tidymodels    "tidymodels"    "1.3.0"
+tidyr         "tidyr"         "1.3.1"
+tidyselect    "tidyselect"    "1.2.1"
+tidyverse     "tidyverse"     "2.0.0"
+timechange    "timechange"    "0.3.0"
+timeDate      "timeDate"      "4041.110"
+tinytex       "tinytex"       "0.57"
+tools         "tools"         "4.4.3"
+tseries       "tseries"       "0.10-58"
+TTR           "TTR"           "0.24.4"
+tune          "tune"          "1.3.0"
+tzdb          "tzdb"          "0.5.0"
+urca          "urca"          "1.3-4"
+urlchecker    "urlchecker"    "1.0.1"
+usethis       "usethis"       "3.1.0"
+utf8          "utf8"          "1.2.6"
+utils         "utils"         "4.4.3"
+uuid          "uuid"          "1.2-1"
+vctrs         "vctrs"         "0.6.5"
+viridisLite   "viridisLite"   "0.4.2"
+vroom         "vroom"         "1.6.5"
+waldo         "waldo"         "0.6.2"
+warp          "warp"          "0.2.1"
+whisker       "whisker"       "0.4.1"
+withr         "withr"         "3.0.2"
+workflows     "workflows"     "1.2.0"
+workflowsets  "workflowsets"  "1.1.1"
+xfun          "xfun"          "0.52"
+xml2          "xml2"          "1.3.8"
+xopen         "xopen"         "1.0.1"
+xtable        "xtable"        "1.8-4"
+xts           "xts"           "0.14.1"
+yaml          "yaml"          "2.3.10"
+yardstick     "yardstick"     "1.3.2"
+zip           "zip"           "2.3.3"
+zoo           "zoo"           "1.8-14"
+>
+>
+```
