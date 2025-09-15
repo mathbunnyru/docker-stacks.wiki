@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-09-09T16:17:18Z
+- Build timestamp: 2025-09-15T03:39:39Z
 - Docker image: `quay.io/mathbunnyru/julia-notebook:8515ad39f045`
 - Docker image size: 3.06GB
 - Git commit SHA: [8515ad39f045a876b18629bad2c1a88b1f26b561](https://github.com/mathbunnyru/docker-stacks/commit/8515ad39f045a876b18629bad2c1a88b1f26b561)
@@ -104,7 +104,7 @@ List of packages in environment: "/opt/conda"
   blinker                        1.9.0           pyhff2d567_0        conda-forge
   boltons                        25.0.0          pyhd8ed1ab_0        conda-forge
   brotli-python                  1.1.0           py313h7033f15_4     conda-forge
-  bzip2                          1.0.8           h4bc722e_7          conda-forge
+  bzip2                          1.0.8           hda65f42_8          conda-forge
   c-ares                         1.34.5          hb9d3cd8_0          conda-forge
   ca-certificates                2025.8.3        hbd8a1cb_0          conda-forge
   cached-property                1.5.2           hd8ed1ab_1          conda-forge
@@ -232,9 +232,9 @@ List of packages in environment: "/opt/conda"
   ptyprocess                     0.7.0           pyhd8ed1ab_1        conda-forge
   pure_eval                      0.2.3           pyhd8ed1ab_1        conda-forge
   pybind11-abi                   4               hd8ed1ab_3          conda-forge
-  pycosat                        0.6.6           py313h536fd9c_2     conda-forge
+  pycosat                        0.6.6           py313h07c4f96_3     conda-forge
   pycparser                      2.22            pyh29332c3_1        conda-forge
-  pydantic                       2.11.7          pyh3cfb1c2_0        conda-forge
+  pydantic                       2.11.9          pyh3cfb1c2_0        conda-forge
   pydantic-core                  2.33.2          py313h4b2b08d_0     conda-forge
   pygments                       2.19.2          pyhd8ed1ab_0        conda-forge
   pyjwt                          2.10.1          pyhd8ed1ab_0        conda-forge
@@ -549,6 +549,6 @@ nothing
 Status `/opt/julia/environments/v1.11/Project.toml`
   [f67ccb44] HDF5 v0.17.2
   [7073ff75] IJulia v1.30.4
-  [c3e4b0f8] Pluto v0.20.17
+  [c3e4b0f8] Pluto v0.20.18
 nothing
 ```

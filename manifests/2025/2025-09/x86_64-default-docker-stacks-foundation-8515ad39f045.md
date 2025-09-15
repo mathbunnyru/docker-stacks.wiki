@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-09-09T15:59:11Z
+- Build timestamp: 2025-09-15T03:22:02Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:8515ad39f045`
 - Docker image size: 375MB
 - Git commit SHA: [8515ad39f045a876b18629bad2c1a88b1f26b561](https://github.com/mathbunnyru/docker-stacks/commit/8515ad39f045a876b18629bad2c1a88b1f26b561)
@@ -85,7 +85,7 @@ List of packages in environment: "/opt/conda"
   archspec                 0.2.5         pyhd8ed1ab_0        conda-forge
   boltons                  25.0.0        pyhd8ed1ab_0        conda-forge
   brotli-python            1.1.0         py313h7033f15_4     conda-forge
-  bzip2                    1.0.8         h4bc722e_7          conda-forge
+  bzip2                    1.0.8         hda65f42_8          conda-forge
   c-ares                   1.34.5        hb9d3cd8_0          conda-forge
   ca-certificates          2025.8.3      hbd8a1cb_0          conda-forge
   certifi                  2025.8.3      pyhd8ed1ab_0        conda-forge
@@ -145,7 +145,7 @@ List of packages in environment: "/opt/conda"
   platformdirs             4.4.0         pyhcf101f3_0        conda-forge
   pluggy                   1.6.0         pyhd8ed1ab_0        conda-forge
   pybind11-abi             4             hd8ed1ab_3          conda-forge
-  pycosat                  0.6.6         py313h536fd9c_2     conda-forge
+  pycosat                  0.6.6         py313h07c4f96_3     conda-forge
   pycparser                2.22          pyh29332c3_1        conda-forge
   pysocks                  1.7.1         pyha55dd90_7        conda-forge
   python                   3.13.7        h2b335a9_100_cp313  conda-forge
