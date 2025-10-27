@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-10-26T00:34:44Z
+- Build timestamp: 2025-10-27T03:59:13Z
 - Docker image: `quay.io/mathbunnyru/all-spark-notebook:47423b6d549e`
 - Docker image size: 5.77GB
 - Git commit SHA: [47423b6d549e323427f326dec301eff0f02363fc](https://github.com/mathbunnyru/docker-stacks/commit/47423b6d549e323427f326dec301eff0f02363fc)
