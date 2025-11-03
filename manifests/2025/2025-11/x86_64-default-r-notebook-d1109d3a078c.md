@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-01T01:28:18Z
+- Build timestamp: 2025-11-03T03:44:45Z
 - Docker image: `quay.io/mathbunnyru/r-notebook:d1109d3a078c`
 - Docker image size: 3.52GB
 - Git commit SHA: [d1109d3a078c5502a20da8ad863bf84e8e032d2a](https://github.com/mathbunnyru/docker-stacks/commit/d1109d3a078c5502a20da8ad863bf84e8e032d2a)
@@ -209,7 +209,7 @@ List of packages in environment: "/opt/conda"
   libglib                        2.86.1        h32235b2_1            conda-forge
   libgomp                        15.2.0        h767d61c_7            conda-forge
   libiconv                       1.18          h3b78370_2            conda-forge
-  libjpeg-turbo                  3.1.0         hb9d3cd8_0            conda-forge
+  libjpeg-turbo                  3.1.2         hb03c661_0            conda-forge
   liblapack                      3.9.0         38_h47877c9_openblas  conda-forge
   liblzma                        5.8.1         hb9d3cd8_2            conda-forge
   libmamba                       2.3.3         h09abcb8_1            conda-forge
@@ -270,7 +270,7 @@ List of packages in environment: "/opt/conda"
   pluggy                         1.6.0         pyhd8ed1ab_0          conda-forge
   prometheus_client              0.23.1        pyhd8ed1ab_0          conda-forge
   prompt-toolkit                 3.0.52        pyha770c72_0          conda-forge
-  psutil                         7.1.2         py313h54dd161_1       conda-forge
+  psutil                         7.1.3         py313h54dd161_0       conda-forge
   pthread-stubs                  0.4           hb9d3cd8_1002         conda-forge
   ptyprocess                     0.7.0         pyhd8ed1ab_1          conda-forge
   pure_eval                      0.2.3         pyhd8ed1ab_1          conda-forge
@@ -295,7 +295,7 @@ List of packages in environment: "/opt/conda"
   r-askpass                      1.2.1         r45h54b55ab_1         conda-forge
   r-assertthat                   0.2.1         r45hc72bb7e_6         conda-forge
   r-backports                    1.5.0         r45h54b55ab_2         conda-forge
-  r-base                         4.5.1         h14df4e6_3            conda-forge
+  r-base                         4.5.2         h14df4e6_0            conda-forge
   r-base64enc                    0.1_3         r45h54b55ab_1008      conda-forge
   r-bit                          4.6.0         r45h54b55ab_1         conda-forge
   r-bit64                        4.6.0_1       r45h54b55ab_1         conda-forge
@@ -390,7 +390,7 @@ List of packages in environment: "/opt/conda"
   r-lava                         1.8.2         r45hc72bb7e_0         conda-forge
   r-lhs                          1.2.0         r45h3697838_1         conda-forge
   r-lifecycle                    1.0.4         r45hc72bb7e_2         conda-forge
-  r-listenv                      0.9.1         r45hc72bb7e_2         conda-forge
+  r-listenv                      0.10.0        r45hc72bb7e_0         conda-forge
   r-lmtest                       0.9_40        r45heaba542_4         conda-forge
   r-lubridate                    1.9.4         r45h54b55ab_1         conda-forge
   r-magrittr                     2.0.4         r45h54b55ab_0         conda-forge
@@ -429,7 +429,7 @@ List of packages in environment: "/opt/conda"
   r-profvis                      0.4.0         r45h54b55ab_1         conda-forge
   r-progress                     1.2.3         r45hc72bb7e_2         conda-forge
   r-progressr                    0.17.0        r45hc72bb7e_0         conda-forge
-  r-promises                     1.4.0         r45h3697838_0         conda-forge
+  r-promises                     1.5.0         r45h3697838_0         conda-forge
   r-proxy                        0.4_27        r45h54b55ab_4         conda-forge
   r-ps                           1.9.1         r45h54b55ab_1         conda-forge
   r-purrr                        1.1.0         r45h54b55ab_1         conda-forge
@@ -887,7 +887,7 @@ zlib1g/now 1:1.3.dfsg-3.1ubuntu2.1 amd64 [installed,local]
 `R --version`:
 
 ```text
-R version 4.5.1 (2025-06-13) -- "Great Square Root"
+R version 4.5.2 (2025-10-31) -- "[Not] Part in a Rumble"
 Copyright (C) 2025 The R Foundation for Statistical Computing
 Platform: x86_64-conda-linux-gnu
 
@@ -906,7 +906,7 @@ https://www.gnu.org/licenses/.
 askpass       "askpass"       "1.2.1"
 assertthat    "assertthat"    "0.2.1"
 backports     "backports"     "1.5.0"
-base          "base"          "4.5.1"
+base          "base"          "4.5.2"
 base64enc     "base64enc"     "0.1-3"
 bit           "bit"           "4.6.0"
 bit64         "bit64"         "4.6.0-1"
@@ -927,14 +927,14 @@ clock         "clock"         "0.7.3"
 codetools     "codetools"     "0.2-20"
 colorspace    "colorspace"    "2.1-2"
 commonmark    "commonmark"    "2.0.0"
-compiler      "compiler"      "4.5.1"
+compiler      "compiler"      "4.5.2"
 conflicted    "conflicted"    "1.2.0"
 cpp11         "cpp11"         "0.5.2"
 crayon        "crayon"        "1.5.3"
 credentials   "credentials"   "2.0.3"
 curl          "curl"          "7.0.0"
 data.table    "data.table"    "1.17.8"
-datasets      "datasets"      "4.5.1"
+datasets      "datasets"      "4.5.2"
 DBI           "DBI"           "1.2.3"
 dbplyr        "dbplyr"        "2.5.1"
 desc          "desc"          "1.4.3"
@@ -974,9 +974,9 @@ googledrive   "googledrive"   "2.1.2"
 googlesheets4 "googlesheets4" "1.1.2"
 gower         "gower"         "1.0.1"
 GPfit         "GPfit"         "1.0-9"
-graphics      "graphics"      "4.5.1"
-grDevices     "grDevices"     "4.5.1"
-grid          "grid"          "4.5.1"
+graphics      "graphics"      "4.5.2"
+grDevices     "grDevices"     "4.5.2"
+grid          "grid"          "4.5.2"
 gtable        "gtable"        "0.3.6"
 hardhat       "hardhat"       "1.4.2"
 haven         "haven"         "2.5.5"
@@ -1006,14 +1006,14 @@ lattice       "lattice"       "0.22-7"
 lava          "lava"          "1.8.2"
 lhs           "lhs"           "1.2.0"
 lifecycle     "lifecycle"     "1.0.4"
-listenv       "listenv"       "0.9.1"
+listenv       "listenv"       "0.10.0"
 lmtest        "lmtest"        "0.9-40"
 lubridate     "lubridate"     "1.9.4"
 magrittr      "magrittr"      "2.0.4"
 MASS          "MASS"          "7.3-65"
 Matrix        "Matrix"        "1.7-4"
 memoise       "memoise"       "2.0.1"
-methods       "methods"       "4.5.1"
+methods       "methods"       "4.5.2"
 mime          "mime"          "0.13"
 miniUI        "miniUI"        "0.1.2"
 modeldata     "modeldata"     "1.5.1"
@@ -1027,7 +1027,7 @@ numDeriv      "numDeriv"      "2016.8-1.1"
 nycflights13  "nycflights13"  "1.0.2"
 openssl       "openssl"       "2.3.4"
 otel          "otel"          "0.2.0"
-parallel      "parallel"      "4.5.1"
+parallel      "parallel"      "4.5.2"
 parallelly    "parallelly"    "1.45.1"
 parsnip       "parsnip"       "1.3.3"
 patchwork     "patchwork"     "1.3.2"
@@ -1047,7 +1047,7 @@ prodlim       "prodlim"       "2025.04.28"
 profvis       "profvis"       "0.4.0"
 progress      "progress"      "1.2.3"
 progressr     "progressr"     "0.17.0"
-promises      "promises"      "1.4.0"
+promises      "promises"      "1.5.0"
 proxy         "proxy"         "0.4-27"
 ps            "ps"            "1.9.1"
 purrr         "purrr"         "1.1.0"
@@ -1093,17 +1093,17 @@ shiny         "shiny"         "1.11.1"
 slider        "slider"        "0.3.2"
 sourcetools   "sourcetools"   "0.1.7-1"
 sparsevctrs   "sparsevctrs"   "0.3.4"
-splines       "splines"       "4.5.1"
+splines       "splines"       "4.5.2"
 SQUAREM       "SQUAREM"       "2021.1"
-stats         "stats"         "4.5.1"
-stats4        "stats4"        "4.5.1"
+stats         "stats"         "4.5.2"
+stats4        "stats4"        "4.5.2"
 stringi       "stringi"       "1.8.7"
 stringr       "stringr"       "1.5.2"
 survival      "survival"      "3.8-3"
 sys           "sys"           "3.4.3"
 systemfonts   "systemfonts"   "1.3.1"
 tailor        "tailor"        "0.1.0"
-tcltk         "tcltk"         "4.5.1"
+tcltk         "tcltk"         "4.5.2"
 testthat      "testthat"      "3.2.3"
 textshaping   "textshaping"   "1.0.4"
 tibble        "tibble"        "3.3.0"
@@ -1114,7 +1114,7 @@ tidyverse     "tidyverse"     "2.0.0"
 timechange    "timechange"    "0.3.0"
 timeDate      "timeDate"      "4051.111"
 tinytex       "tinytex"       "0.57"
-tools         "tools"         "4.5.1"
+tools         "tools"         "4.5.2"
 tseries       "tseries"       "0.10-58"
 TTR           "TTR"           "0.24.4"
 tune          "tune"          "2.0.1"
@@ -1123,7 +1123,7 @@ urca          "urca"          "1.3-4"
 urlchecker    "urlchecker"    "1.0.1"
 usethis       "usethis"       "3.2.1"
 utf8          "utf8"          "1.2.6"
-utils         "utils"         "4.5.1"
+utils         "utils"         "4.5.2"
 uuid          "uuid"          "1.2-1"
 vctrs         "vctrs"         "0.6.5"
 viridisLite   "viridisLite"   "0.4.2"

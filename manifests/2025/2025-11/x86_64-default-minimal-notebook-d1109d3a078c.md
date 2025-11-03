@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-01T01:21:56Z
+- Build timestamp: 2025-11-03T03:38:32Z
 - Docker image: `quay.io/mathbunnyru/minimal-notebook:d1109d3a078c`
 - Docker image size: 1.53GB
 - Git commit SHA: [d1109d3a078c5502a20da8ad863bf84e8e032d2a](https://github.com/mathbunnyru/docker-stacks/commit/d1109d3a078c5502a20da8ad863bf84e8e032d2a)
@@ -29,7 +29,7 @@ Python 3.13.9
     conda-build version : not installed
          python version : 3.13.9.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=icelake
+       virtual packages : __archspec=1=zen2
                           __conda=25.9.1=0
                           __glibc=2.39=0
                           __linux=6.11.0=0
@@ -67,7 +67,7 @@ Python 3.13.9
        virtual packages : __unix=0=0
                           __linux=6.11.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -221,7 +221,7 @@ List of packages in environment: "/opt/conda"
   pluggy                         1.6.0         pyhd8ed1ab_0        conda-forge
   prometheus_client              0.23.1        pyhd8ed1ab_0        conda-forge
   prompt-toolkit                 3.0.52        pyha770c72_0        conda-forge
-  psutil                         7.1.2         py313h54dd161_1     conda-forge
+  psutil                         7.1.3         py313h54dd161_0     conda-forge
   ptyprocess                     0.7.0         pyhd8ed1ab_1        conda-forge
   pure_eval                      0.2.3         pyhd8ed1ab_1        conda-forge
   pybind11-abi                   4             hd8ed1ab_3          conda-forge

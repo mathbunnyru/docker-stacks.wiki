@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-01T01:40:44Z
+- Build timestamp: 2025-11-03T03:56:29Z
 - Docker image: `quay.io/mathbunnyru/all-spark-notebook:d1109d3a078c`
-- Docker image size: 5.77GB
+- Docker image size: 5.79GB
 - Git commit SHA: [d1109d3a078c5502a20da8ad863bf84e8e032d2a](https://github.com/mathbunnyru/docker-stacks/commit/d1109d3a078c5502a20da8ad863bf84e8e032d2a)
 - Git commit message:
 
@@ -194,7 +194,7 @@ List of packages in environment: "/opt/conda"
   glog                              0.7.1         h468a4a4_0               conda-forge
   gmp                               6.3.0         h0a1ffab_2               conda-forge
   gmpy2                             2.2.1         py313h4ba42fe_1          conda-forge
-  googleapis-common-protos          1.70.0        pyhd8ed1ab_0             conda-forge
+  googleapis-common-protos          1.71.0        pyhd8ed1ab_0             conda-forge
   graphite2                         1.3.14        hfae3067_2               conda-forge
   greenlet                          3.2.4         py313he352c24_1          conda-forge
   grpcio                            1.73.1        py313h8a5c2c2_1          conda-forge
@@ -220,7 +220,7 @@ List of packages in environment: "/opt/conda"
   ipython                           9.6.0         pyhfa0c392_0             conda-forge
   ipython_genutils                  0.2.0         pyhd8ed1ab_2             conda-forge
   ipython_pygments_lexers           1.1.1         pyhd8ed1ab_0             conda-forge
-  ipywidgets                        8.1.7         pyhd8ed1ab_0             conda-forge
+  ipywidgets                        8.1.8         pyhd8ed1ab_0             conda-forge
   isoduration                       20.11.0       pyhd8ed1ab_1             conda-forge
   jedi                              0.19.2        pyhd8ed1ab_1             conda-forge
   jinja2                            3.1.6         pyhd8ed1ab_0             conda-forge
@@ -244,7 +244,7 @@ List of packages in environment: "/opt/conda"
   jupyterlab-git                    0.51.2        pyhd8ed1ab_0             conda-forge
   jupyterlab_pygments               0.3.0         pyhd8ed1ab_2             conda-forge
   jupyterlab_server                 2.28.0        pyhcf101f3_0             conda-forge
-  jupyterlab_widgets                3.0.15        pyhd8ed1ab_0             conda-forge
+  jupyterlab_widgets                3.0.16        pyhd8ed1ab_0             conda-forge
   jxrlib                            1.1           h31becfc_3               conda-forge
   kernel-headers_linux-aarch64      5.14.0        h05a177a_2               conda-forge
   keyutils                          1.6.3         h86ecc28_0               conda-forge
@@ -292,7 +292,7 @@ List of packages in environment: "/opt/conda"
   libgrpc                           1.73.1        h002f8c2_1               conda-forge
   libhwy                            1.3.0         h81d0cf9_1               conda-forge
   libiconv                          1.18          h90929bb_2               conda-forge
-  libjpeg-turbo                     3.1.0         h86ecc28_0               conda-forge
+  libjpeg-turbo                     3.1.2         he30d5cf_0               conda-forge
   libjxl                            0.11.1        h55d7d70_5               conda-forge
   liblapack                         3.9.0         38_h88aeb00_openblas     conda-forge
   liblapacke                        3.9.0         38_hb558247_openblas     conda-forge
@@ -387,7 +387,7 @@ List of packages in environment: "/opt/conda"
   prometheus_client                 0.23.1        pyhd8ed1ab_0             conda-forge
   prompt-toolkit                    3.0.52        pyha770c72_0             conda-forge
   protobuf                          6.31.1        py313hcc7e830_2          conda-forge
-  psutil                            7.1.2         py313h62ef0ea_1          conda-forge
+  psutil                            7.1.3         py313h62ef0ea_0          conda-forge
   pthread-stubs                     0.4           h86ecc28_1002            conda-forge
   ptyprocess                        0.7.0         pyhd8ed1ab_1             conda-forge
   pure_eval                         0.2.3         pyhd8ed1ab_1             conda-forge
@@ -417,7 +417,7 @@ List of packages in environment: "/opt/conda"
   pyzmq                             27.1.0        py312h4552c38_0          conda-forge
   qhull                             2020.2        h70be974_5               conda-forge
   r-askpass                         1.2.1         r45h0557e7b_1            conda-forge
-  r-base                            4.5.1         h63885c9_3               conda-forge
+  r-base                            4.5.2         h63885c9_0               conda-forge
   r-base64enc                       0.1_3         r45h0557e7b_1008         conda-forge
   r-bitops                          1.0_9         r45h0557e7b_1            conda-forge
   r-blob                            1.2.4         r45hc72bb7e_3            conda-forge
@@ -538,7 +538,7 @@ List of packages in environment: "/opt/conda"
   webcolors                         25.10.0       pyhd8ed1ab_0             conda-forge
   webencodings                      0.5.1         pyhd8ed1ab_3             conda-forge
   websocket-client                  1.9.0         pyhd8ed1ab_0             conda-forge
-  widgetsnbextension                4.0.14        pyhd8ed1ab_0             conda-forge
+  widgetsnbextension                4.0.15        pyhd8ed1ab_0             conda-forge
   xlrd                              2.0.2         pyhd8ed1ab_0             conda-forge
   xorg-libice                       1.1.2         h86ecc28_0               conda-forge
   xorg-libsm                        1.2.6         h0808dbd_0               conda-forge
@@ -1061,7 +1061,7 @@ Type --help for more information.
 `R --version`:
 
 ```text
-R version 4.5.1 (2025-06-13) -- "Great Square Root"
+R version 4.5.2 (2025-10-31) -- "[Not] Part in a Rumble"
 Copyright (C) 2025 The R Foundation for Statistical Computing
 Platform: aarch64-conda-linux-gnu
 
@@ -1078,18 +1078,18 @@ https://www.gnu.org/licenses/.
 > installed.packages(.Library)[, c(1,3)]
              Package        Version
 askpass      "askpass"      "1.2.1"
-base         "base"         "4.5.1"
+base         "base"         "4.5.2"
 base64enc    "base64enc"    "0.1-3"
 bitops       "bitops"       "1.0-9"
 blob         "blob"         "1.2.4"
 cli          "cli"          "3.6.5"
 codetools    "codetools"    "0.2-20"
 colorspace   "colorspace"   "2.1-2"
-compiler     "compiler"     "4.5.1"
+compiler     "compiler"     "4.5.2"
 config       "config"       "0.3.2"
 crayon       "crayon"       "1.5.3"
 curl         "curl"         "7.0.0"
-datasets     "datasets"     "4.5.1"
+datasets     "datasets"     "4.5.2"
 DBI          "DBI"          "1.2.3"
 dbplyr       "dbplyr"       "2.5.1"
 digest       "digest"       "0.6.37"
@@ -1103,9 +1103,9 @@ generics     "generics"     "0.1.4"
 ggplot2      "ggplot2"      "4.0.0"
 globals      "globals"      "0.18.0"
 glue         "glue"         "1.8.0"
-graphics     "graphics"     "4.5.1"
-grDevices    "grDevices"    "4.5.1"
-grid         "grid"         "4.5.1"
+graphics     "graphics"     "4.5.2"
+grDevices    "grDevices"    "4.5.2"
+grid         "grid"         "4.5.2"
 gtable       "gtable"       "0.3.6"
 htmltools    "htmltools"    "0.5.8.1"
 httr         "httr"         "1.4.7"
@@ -1116,11 +1116,11 @@ jsonlite     "jsonlite"     "2.0.0"
 labeling     "labeling"     "0.4.3"
 lifecycle    "lifecycle"    "1.0.4"
 magrittr     "magrittr"     "2.0.4"
-methods      "methods"      "4.5.1"
+methods      "methods"      "4.5.2"
 mime         "mime"         "0.13"
 munsell      "munsell"      "0.5.1"
 openssl      "openssl"      "2.3.4"
-parallel     "parallel"     "4.5.1"
+parallel     "parallel"     "4.5.2"
 pbdZMQ       "pbdZMQ"       "0.3-14"
 pillar       "pillar"       "1.11.1"
 pkgconfig    "pkgconfig"    "2.0.3"
@@ -1134,19 +1134,19 @@ rstudioapi   "rstudioapi"   "0.17.1"
 S7           "S7"           "0.2.0"
 scales       "scales"       "1.4.0"
 sparklyr     "sparklyr"     "1.9.2"
-splines      "splines"      "4.5.1"
-stats        "stats"        "4.5.1"
-stats4       "stats4"       "4.5.1"
+splines      "splines"      "4.5.2"
+stats        "stats"        "4.5.2"
+stats4       "stats4"       "4.5.2"
 stringi      "stringi"      "1.8.7"
 stringr      "stringr"      "1.5.2"
 sys          "sys"          "3.4.3"
-tcltk        "tcltk"        "4.5.1"
+tcltk        "tcltk"        "4.5.2"
 tibble       "tibble"       "3.3.0"
 tidyr        "tidyr"        "1.3.1"
 tidyselect   "tidyselect"   "1.2.1"
-tools        "tools"        "4.5.1"
+tools        "tools"        "4.5.2"
 utf8         "utf8"         "1.2.6"
-utils        "utils"        "4.5.1"
+utils        "utils"        "4.5.2"
 uuid         "uuid"         "1.2-1"
 vctrs        "vctrs"        "0.6.5"
 viridisLite  "viridisLite"  "0.4.2"

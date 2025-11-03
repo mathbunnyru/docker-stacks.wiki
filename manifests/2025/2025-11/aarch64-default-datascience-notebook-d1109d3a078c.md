@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-01T01:40:08Z
+- Build timestamp: 2025-11-03T03:57:40Z
 - Docker image: `quay.io/mathbunnyru/datascience-notebook:d1109d3a078c`
-- Docker image size: 6.87GB
+- Docker image size: 6.89GB
 - Git commit SHA: [d1109d3a078c5502a20da8ad863bf84e8e032d2a](https://github.com/mathbunnyru/docker-stacks/commit/d1109d3a078c5502a20da8ad863bf84e8e032d2a)
 - Git commit message:
 
@@ -221,7 +221,7 @@ List of packages in environment: "/opt/conda"
   ipython                           9.6.0         pyhfa0c392_0             conda-forge
   ipython_genutils                  0.2.0         pyhd8ed1ab_2             conda-forge
   ipython_pygments_lexers           1.1.1         pyhd8ed1ab_0             conda-forge
-  ipywidgets                        8.1.7         pyhd8ed1ab_0             conda-forge
+  ipywidgets                        8.1.8         pyhd8ed1ab_0             conda-forge
   isoduration                       20.11.0       pyhd8ed1ab_1             conda-forge
   jedi                              0.19.2        pyhd8ed1ab_1             conda-forge
   jinja2                            3.1.6         pyhd8ed1ab_0             conda-forge
@@ -247,7 +247,7 @@ List of packages in environment: "/opt/conda"
   jupyterlab-git                    0.51.2        pyhd8ed1ab_0             conda-forge
   jupyterlab_pygments               0.3.0         pyhd8ed1ab_2             conda-forge
   jupyterlab_server                 2.28.0        pyhcf101f3_0             conda-forge
-  jupyterlab_widgets                3.0.15        pyhd8ed1ab_0             conda-forge
+  jupyterlab_widgets                3.0.16        pyhd8ed1ab_0             conda-forge
   jxrlib                            1.1           h31becfc_3               conda-forge
   kernel-headers_linux-aarch64      5.14.0        h05a177a_2               conda-forge
   keyutils                          1.6.3         h86ecc28_0               conda-forge
@@ -296,7 +296,7 @@ List of packages in environment: "/opt/conda"
   libgrpc                           1.73.1        h002f8c2_1               conda-forge
   libhwy                            1.3.0         h81d0cf9_1               conda-forge
   libiconv                          1.18          h90929bb_2               conda-forge
-  libjpeg-turbo                     3.1.0         h86ecc28_0               conda-forge
+  libjpeg-turbo                     3.1.2         he30d5cf_0               conda-forge
   libjxl                            0.11.1        h55d7d70_5               conda-forge
   liblapack                         3.9.0         38_h88aeb00_openblas     conda-forge
   liblapacke                        3.9.0         38_hb558247_openblas     conda-forge
@@ -395,7 +395,7 @@ List of packages in environment: "/opt/conda"
   prompt-toolkit                    3.0.52        pyha770c72_0             conda-forge
   propcache                         0.3.1         py313h857f82b_0          conda-forge
   protobuf                          6.31.1        py313hcc7e830_2          conda-forge
-  psutil                            7.1.2         py313h62ef0ea_1          conda-forge
+  psutil                            7.1.3         py313h62ef0ea_0          conda-forge
   pthread-stubs                     0.4           h86ecc28_1002            conda-forge
   ptyprocess                        0.7.0         pyhd8ed1ab_1             conda-forge
   pure_eval                         0.2.3         pyhd8ed1ab_1             conda-forge
@@ -522,7 +522,7 @@ List of packages in environment: "/opt/conda"
   r-lava                            1.8.2         r44hc72bb7e_0            conda-forge
   r-lhs                             1.2.0         r44h08b74da_1            conda-forge
   r-lifecycle                       1.0.4         r44hc72bb7e_2            conda-forge
-  r-listenv                         0.9.1         r44hc72bb7e_2            conda-forge
+  r-listenv                         0.10.0        r44hc72bb7e_0            conda-forge
   r-lmtest                          0.9_40        r44h6df9e4a_4            conda-forge
   r-lubridate                       1.9.4         r44h0557e7b_1            conda-forge
   r-magrittr                        2.0.4         r44h0557e7b_0            conda-forge
@@ -561,7 +561,7 @@ List of packages in environment: "/opt/conda"
   r-profvis                         0.4.0         r44h0557e7b_1            conda-forge
   r-progress                        1.2.3         r44hc72bb7e_2            conda-forge
   r-progressr                       0.17.0        r44hc72bb7e_0            conda-forge
-  r-promises                        1.4.0         r44h08b74da_0            conda-forge
+  r-promises                        1.5.0         r44h08b74da_0            conda-forge
   r-proxy                           0.4_27        r44h0557e7b_4            conda-forge
   r-ps                              1.9.1         r44h0557e7b_1            conda-forge
   r-purrr                           1.1.0         r44h0557e7b_1            conda-forge
@@ -714,7 +714,7 @@ List of packages in environment: "/opt/conda"
   webcolors                         25.10.0       pyhd8ed1ab_0             conda-forge
   webencodings                      0.5.1         pyhd8ed1ab_3             conda-forge
   websocket-client                  1.9.0         pyhd8ed1ab_0             conda-forge
-  widgetsnbextension                4.0.14        pyhd8ed1ab_0             conda-forge
+  widgetsnbextension                4.0.15        pyhd8ed1ab_0             conda-forge
   xlrd                              2.0.2         pyhd8ed1ab_0             conda-forge
   xorg-libice                       1.1.2         h86ecc28_0               conda-forge
   xorg-libsm                        1.2.6         h0808dbd_0               conda-forge
@@ -1330,7 +1330,7 @@ lattice       "lattice"       "0.22-7"
 lava          "lava"          "1.8.2"
 lhs           "lhs"           "1.2.0"
 lifecycle     "lifecycle"     "1.0.4"
-listenv       "listenv"       "0.9.1"
+listenv       "listenv"       "0.10.0"
 lmtest        "lmtest"        "0.9-40"
 lubridate     "lubridate"     "1.9.4"
 magrittr      "magrittr"      "2.0.4"
@@ -1371,7 +1371,7 @@ prodlim       "prodlim"       "2025.04.28"
 profvis       "profvis"       "0.4.0"
 progress      "progress"      "1.2.3"
 progressr     "progressr"     "0.17.0"
-promises      "promises"      "1.4.0"
+promises      "promises"      "1.5.0"
 proxy         "proxy"         "0.4-27"
 ps            "ps"            "1.9.1"
 purrr         "purrr"         "1.1.0"

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-01T01:36:12Z
+- Build timestamp: 2025-11-03T03:51:06Z
 - Docker image: `quay.io/mathbunnyru/julia-notebook:d1109d3a078c`
 - Docker image size: 3GB
 - Git commit SHA: [d1109d3a078c5502a20da8ad863bf84e8e032d2a](https://github.com/mathbunnyru/docker-stacks/commit/d1109d3a078c5502a20da8ad863bf84e8e032d2a)
@@ -229,7 +229,7 @@ List of packages in environment: "/opt/conda"
   prometheus_client              0.23.1        pyhd8ed1ab_0        conda-forge
   prompt-toolkit                 3.0.52        pyha770c72_0        conda-forge
   propcache                      0.3.1         py313h8060acc_0     conda-forge
-  psutil                         7.1.2         py313h54dd161_1     conda-forge
+  psutil                         7.1.3         py313h54dd161_0     conda-forge
   ptyprocess                     0.7.0         pyhd8ed1ab_1        conda-forge
   pure_eval                      0.2.3         pyhd8ed1ab_1        conda-forge
   pybind11-abi                   4             hd8ed1ab_3          conda-forge

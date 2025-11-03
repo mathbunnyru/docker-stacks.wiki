@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-01T01:19:49Z
+- Build timestamp: 2025-11-03T03:36:51Z
 - Docker image: `quay.io/mathbunnyru/minimal-notebook:d1109d3a078c`
 - Docker image size: 1.63GB
 - Git commit SHA: [d1109d3a078c5502a20da8ad863bf84e8e032d2a](https://github.com/mathbunnyru/docker-stacks/commit/d1109d3a078c5502a20da8ad863bf84e8e032d2a)
@@ -221,7 +221,7 @@ List of packages in environment: "/opt/conda"
   pluggy                         1.6.0         pyhd8ed1ab_0        conda-forge
   prometheus_client              0.23.1        pyhd8ed1ab_0        conda-forge
   prompt-toolkit                 3.0.52        pyha770c72_0        conda-forge
-  psutil                         7.1.2         py313h62ef0ea_1     conda-forge
+  psutil                         7.1.3         py313h62ef0ea_0     conda-forge
   ptyprocess                     0.7.0         pyhd8ed1ab_1        conda-forge
   pure_eval                      0.2.3         pyhd8ed1ab_1        conda-forge
   pybind11-abi                   11            hc364b38_1          conda-forge
