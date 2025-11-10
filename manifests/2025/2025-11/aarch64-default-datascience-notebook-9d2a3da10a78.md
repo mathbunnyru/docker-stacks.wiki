@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-07T16:43:35Z
+- Build timestamp: 2025-11-10T04:01:27Z
 - Docker image: `quay.io/mathbunnyru/datascience-notebook:9d2a3da10a78`
 - Docker image size: 6.86GB
 - Git commit SHA: [9d2a3da10a7882e91c7f09b52dd2cea929867fa6](https://github.com/mathbunnyru/docker-stacks/commit/9d2a3da10a7882e91c7f09b52dd2cea929867fa6)
@@ -116,16 +116,16 @@ List of packages in environment: "/opt/conda"
   azure-storage-files-datalake-cpp  12.13.0       h48ee4ef_1               conda-forge
   babel                             2.17.0        pyhd8ed1ab_0             conda-forge
   beautifulsoup4                    4.14.2        pyha770c72_0             conda-forge
-  binutils_impl_linux-aarch64       2.44          ha36da51_4               conda-forge
+  binutils_impl_linux-aarch64       2.44          ha36da51_5               conda-forge
   blas                              2.138         openblas                 conda-forge
   blas-devel                        3.9.0         38_h9678261_openblas     conda-forge
   bleach                            6.2.0         pyh29332c3_4             conda-forge
   bleach-with-css                   6.2.0         h82add2a_4               conda-forge
   blinker                           1.9.0         pyhff2d567_0             conda-forge
   blosc                             1.21.6        hb4dfabd_1               conda-forge
-  bokeh                             3.8.0         pyhd8ed1ab_0             conda-forge
+  bokeh                             3.8.1         pyhd8ed1ab_0             conda-forge
   boltons                           25.0.0        pyhd8ed1ab_0             conda-forge
-  bottleneck                        1.6.0         py313hcc1970c_1          conda-forge
+  bottleneck                        1.6.0         py313hcc1970c_2          conda-forge
   brotli                            1.2.0         hec30622_0               conda-forge
   brotli-bin                        1.2.0         hf3d421d_0               conda-forge
   brotli-python                     1.2.0         py313h41095e9_0          conda-forge
@@ -253,7 +253,7 @@ List of packages in environment: "/opt/conda"
   lark                              1.3.1         pyhd8ed1ab_0             conda-forge
   lazy-loader                       0.4           pyhd8ed1ab_2             conda-forge
   lcms2                             2.17          hc88f144_0               conda-forge
-  ld_impl_linux-aarch64             2.44          hd32f0e1_4               conda-forge
+  ld_impl_linux-aarch64             2.44          hd32f0e1_5               conda-forge
   lerc                              4.0.0         hfdc4d58_1               conda-forge
   libabseil                         20250512.1    cxx17_h201e9ed_0         conda-forge
   libaec                            1.1.4         h1e66f74_0               conda-forge
@@ -361,7 +361,7 @@ List of packages in environment: "/opt/conda"
   notebook                          7.4.7         pyhd8ed1ab_0             conda-forge
   notebook-shim                     0.2.4         pyhd8ed1ab_1             conda-forge
   numba                             0.62.1        py313h9b7fcb1_0          conda-forge
-  numexpr                           2.14.1        py313hc98aa87_0          conda-forge
+  numexpr                           2.14.1        py313hc98aa87_1          conda-forge
   numpy                             2.3.4         py313h11e5ff7_0          conda-forge
   oauthlib                          3.3.1         pyhd8ed1ab_0             conda-forge
   openblas                          0.3.30        pthreads_h3a8cbd8_3      conda-forge
@@ -416,7 +416,7 @@ List of packages in environment: "/opt/conda"
   python-tzdata                     2025.2        pyhd8ed1ab_0             conda-forge
   python_abi                        3.13          8_cp313                  conda-forge
   pytz                              2025.2        pyhd8ed1ab_0             conda-forge
-  pywavelets                        1.9.0         py313hcc1970c_1          conda-forge
+  pywavelets                        1.9.0         py313hcc1970c_2          conda-forge
   pyyaml                            6.0.3         py313hd3a54cf_0          conda-forge
   pyzmq                             27.1.0        py312h4552c38_0          conda-forge
   qhull                             2020.2        h70be974_5               conda-forge

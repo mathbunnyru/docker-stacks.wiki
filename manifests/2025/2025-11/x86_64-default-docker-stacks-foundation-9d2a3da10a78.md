@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-07T16:15:17Z
+- Build timestamp: 2025-11-10T03:30:21Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:9d2a3da10a78`
 - Docker image size: 428MB
 - Git commit SHA: [9d2a3da10a7882e91c7f09b52dd2cea929867fa6](https://github.com/mathbunnyru/docker-stacks/commit/9d2a3da10a7882e91c7f09b52dd2cea929867fa6)
@@ -108,7 +108,7 @@ List of packages in environment: "/opt/conda"
   jupyter_core             5.9.1         pyhc90fa1f_0        conda-forge
   keyutils                 1.6.3         hb9d3cd8_0          conda-forge
   krb5                     1.21.3        h659f571_0          conda-forge
-  ld_impl_linux-64         2.44          h1aa0949_4          conda-forge
+  ld_impl_linux-64         2.44          h1aa0949_5          conda-forge
   libarchive               3.8.2         gpl_h7be2006_100    conda-forge
   libcurl                  8.17.0        h4e3cde8_0          conda-forge
   libedit                  3.1.20250104  pl5321h7949ede_0    conda-forge

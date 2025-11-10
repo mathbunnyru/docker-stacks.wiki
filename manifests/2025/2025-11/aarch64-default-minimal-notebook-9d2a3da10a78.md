@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-07T16:22:02Z
+- Build timestamp: 2025-11-10T03:38:18Z
 - Docker image: `quay.io/mathbunnyru/minimal-notebook:9d2a3da10a78`
 - Docker image size: 1.63GB
 - Git commit SHA: [9d2a3da10a7882e91c7f09b52dd2cea929867fa6](https://github.com/mathbunnyru/docker-stacks/commit/9d2a3da10a7882e91c7f09b52dd2cea929867fa6)
@@ -29,7 +29,7 @@ Python 3.13.9
        virtual packages : __archspec=1=neoverse_n2
                           __conda=25.9.1=0
                           __glibc=2.39=0
-                          __linux=6.11.0=0
+                          __linux=6.14.0=0
                           __unix=0=0
        base environment : /opt/conda  (writable)
       conda av data dir : /opt/conda/etc/conda
@@ -41,7 +41,7 @@ Python 3.13.9
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/25.9.1 requests/2.32.5 CPython/3.13.9 Linux/6.11.0-1018-azure ubuntu/24.04.3 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.3
+             user-agent : conda/25.9.1 requests/2.32.5 CPython/3.13.9 Linux/6.14.0-1012-azure ubuntu/24.04.3 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.3
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -62,7 +62,7 @@ Python 3.13.9
       user config files : /home/jovyan/.mambarc
  populated config files : /opt/conda/.condarc
        virtual packages : __unix=0=0
-                          __linux=6.11.0=0
+                          __linux=6.14.0=0
                           __glibc=2.39=0
                           __archspec=1=aarch64
                channels : https://conda.anaconda.org/conda-forge/linux-aarch64
@@ -161,7 +161,7 @@ List of packages in environment: "/opt/conda"
   keyutils                       1.6.3         h86ecc28_0          conda-forge
   krb5                           1.21.3        h50a48e9_0          conda-forge
   lark                           1.3.1         pyhd8ed1ab_0        conda-forge
-  ld_impl_linux-aarch64          2.44          hd32f0e1_4          conda-forge
+  ld_impl_linux-aarch64          2.44          hd32f0e1_5          conda-forge
   libarchive                     3.8.2         gpl_hd746d8a_100    conda-forge
   libcurl                        8.17.0        h7bfdcfb_0          conda-forge
   libedit                        3.1.20250104  pl5321h976ea20_0    conda-forge

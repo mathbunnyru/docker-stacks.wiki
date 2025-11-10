@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-07T16:27:42Z
+- Build timestamp: 2025-11-10T03:43:54Z
 - Docker image: `quay.io/mathbunnyru/r-notebook:9d2a3da10a78`
 - Docker image size: 3.59GB
 - Git commit SHA: [9d2a3da10a7882e91c7f09b52dd2cea929867fa6](https://github.com/mathbunnyru/docker-stacks/commit/9d2a3da10a7882e91c7f09b52dd2cea929867fa6)
@@ -93,7 +93,7 @@ List of packages in environment: "/opt/conda"
   attrs                          25.4.0        pyh71513ae_0          conda-forge
   babel                          2.17.0        pyhd8ed1ab_0          conda-forge
   beautifulsoup4                 4.14.2        pyha770c72_0          conda-forge
-  binutils_impl_linux-aarch64    2.44          ha36da51_4            conda-forge
+  binutils_impl_linux-aarch64    2.44          ha36da51_5            conda-forge
   bleach                         6.2.0         pyh29332c3_4          conda-forge
   bleach-with-css                6.2.0         h82add2a_4            conda-forge
   blinker                        1.9.0         pyhff2d567_0          conda-forge
@@ -182,7 +182,7 @@ List of packages in environment: "/opt/conda"
   keyutils                       1.6.3         h86ecc28_0            conda-forge
   krb5                           1.21.3        h50a48e9_0            conda-forge
   lark                           1.3.1         pyhd8ed1ab_0          conda-forge
-  ld_impl_linux-aarch64          2.44          hd32f0e1_4            conda-forge
+  ld_impl_linux-aarch64          2.44          hd32f0e1_5            conda-forge
   lerc                           4.0.0         hfdc4d58_1            conda-forge
   libarchive                     3.8.2         gpl_hd746d8a_100      conda-forge
   libblas                        3.9.0         38_haddc8a3_openblas  conda-forge

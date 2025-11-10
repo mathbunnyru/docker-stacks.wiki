@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-07T16:39:33Z
+- Build timestamp: 2025-11-10T03:54:50Z
 - Docker image: `quay.io/mathbunnyru/tensorflow-notebook:9d2a3da10a78`
 - Docker image size: 9.82GB
 - Git commit SHA: [9d2a3da10a7882e91c7f09b52dd2cea929867fa6](https://github.com/mathbunnyru/docker-stacks/commit/9d2a3da10a7882e91c7f09b52dd2cea929867fa6)
@@ -126,9 +126,9 @@ List of packages in environment: "/opt/conda"
   bleach-with-css                   6.2.0         h82add2a_4               conda-forge
   blinker                           1.9.0         pyhff2d567_0             conda-forge
   blosc                             1.21.6        he440d0b_1               conda-forge
-  bokeh                             3.8.0         pyhd8ed1ab_0             conda-forge
+  bokeh                             3.8.1         pyhd8ed1ab_0             conda-forge
   boltons                           25.0.0        pyhd8ed1ab_0             conda-forge
-  bottleneck                        1.6.0         py313h29aa505_1          conda-forge
+  bottleneck                        1.6.0         py313h29aa505_2          conda-forge
   brotli                            1.2.0         h41a2e66_0               conda-forge
   brotli-bin                        1.2.0         hf2c8021_0               conda-forge
   brotli-python                     1.2.0         py313h09d1b84_0          conda-forge
@@ -242,7 +242,7 @@ List of packages in environment: "/opt/conda"
   lark                              1.3.1         pyhd8ed1ab_0             conda-forge
   lazy-loader                       0.4           pyhd8ed1ab_2             conda-forge
   lcms2                             2.17          h717163a_0               conda-forge
-  ld_impl_linux-64                  2.44          h1aa0949_4               conda-forge
+  ld_impl_linux-64                  2.44          h1aa0949_5               conda-forge
   lerc                              4.0.0         h0aef613_1               conda-forge
   libabseil                         20250512.1    cxx17_hba17884_0         conda-forge
   libaec                            1.1.4         h3f801dc_0               conda-forge
@@ -348,7 +348,7 @@ List of packages in environment: "/opt/conda"
   notebook                          7.4.7         pyhd8ed1ab_0             conda-forge
   notebook-shim                     0.2.4         pyhd8ed1ab_1             conda-forge
   numba                             0.62.1        py313hd8e3f9f_0          conda-forge
-  numexpr                           2.14.1        py313h24ae7f9_100        conda-forge
+  numexpr                           2.14.1        py313h24ae7f9_101        conda-forge
   numpy                             2.3.4         py313hf6604e3_0          conda-forge
   nvidia-cublas-cu12                12.9.1.4      pypi_0                   pypi
   nvidia-cuda-cupti-cu12            12.9.79       pypi_0                   pypi
@@ -413,7 +413,7 @@ List of packages in environment: "/opt/conda"
   python-tzdata                     2025.2        pyhd8ed1ab_0             conda-forge
   python_abi                        3.13          8_cp313                  conda-forge
   pytz                              2025.2        pyhd8ed1ab_0             conda-forge
-  pywavelets                        1.9.0         py313h29aa505_1          conda-forge
+  pywavelets                        1.9.0         py313h29aa505_2          conda-forge
   pyyaml                            6.0.3         py313h3dea7bd_0          conda-forge
   pyzmq                             27.1.0        py312hfb55c3c_0          conda-forge
   qhull                             2020.2        h434a139_5               conda-forge

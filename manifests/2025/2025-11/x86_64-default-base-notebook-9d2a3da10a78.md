@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-07T16:19:21Z
+- Build timestamp: 2025-11-10T03:33:54Z
 - Docker image: `quay.io/mathbunnyru/base-notebook:9d2a3da10a78`
 - Docker image size: 977MB
 - Git commit SHA: [9d2a3da10a7882e91c7f09b52dd2cea929867fa6](https://github.com/mathbunnyru/docker-stacks/commit/9d2a3da10a7882e91c7f09b52dd2cea929867fa6)
@@ -26,7 +26,7 @@ Python 3.13.9
     conda-build version : not installed
          python version : 3.13.9.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=icelake
+       virtual packages : __archspec=1=zen2
                           __conda=25.9.1=0
                           __glibc=2.39=0
                           __linux=6.11.0=0
@@ -64,7 +64,7 @@ Python 3.13.9
        virtual packages : __unix=0=0
                           __linux=6.11.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -162,7 +162,7 @@ List of packages in environment: "/opt/conda"
   keyutils                       1.6.3         hb9d3cd8_0          conda-forge
   krb5                           1.21.3        h659f571_0          conda-forge
   lark                           1.3.1         pyhd8ed1ab_0        conda-forge
-  ld_impl_linux-64               2.44          h1aa0949_4          conda-forge
+  ld_impl_linux-64               2.44          h1aa0949_5          conda-forge
   libarchive                     3.8.2         gpl_h7be2006_100    conda-forge
   libcurl                        8.17.0        h4e3cde8_0          conda-forge
   libedit                        3.1.20250104  pl5321h7949ede_0    conda-forge
