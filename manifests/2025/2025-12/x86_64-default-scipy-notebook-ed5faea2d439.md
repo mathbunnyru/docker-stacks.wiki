@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-12-01T00:25:07Z
+- Build timestamp: 2025-12-01T03:52:57Z
 - Docker image: `quay.io/mathbunnyru/scipy-notebook:ed5faea2d439`
 - Docker image size: 5.16GB
 - Git commit SHA: [ed5faea2d439e01257a7397438de7aa1748a1ed3](https://github.com/mathbunnyru/docker-stacks/commit/ed5faea2d439e01257a7397438de7aa1748a1ed3)
@@ -26,7 +26,7 @@ Python 3.13.9
     conda-build version : not installed
          python version : 3.13.9.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=icelake
+       virtual packages : __archspec=1=zen2
                           __conda=25.11.0=0
                           __cuda=0=0
                           __glibc=2.39=0
@@ -65,7 +65,7 @@ Python 3.13.9
        virtual packages : __unix=0=0
                           __linux=6.11.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
