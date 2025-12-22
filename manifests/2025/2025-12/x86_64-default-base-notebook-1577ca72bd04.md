@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-12-15T19:53:37Z
+- Build timestamp: 2025-12-22T03:37:22Z
 - Docker image: `quay.io/mathbunnyru/base-notebook:1577ca72bd04`
-- Docker image size: 1.34GB
+- Docker image size: 1.41GB
 - Git commit SHA: [1577ca72bd048cc262f984a15ceba407ce87f9de](https://github.com/mathbunnyru/docker-stacks/commit/1577ca72bd048cc262f984a15ceba407ce87f9de)
 - Git commit message:
 
@@ -119,7 +119,7 @@ List of packages in environment: "/opt/conda"
   cpp-expected                   1.3.1         h171cf75_0            conda-forge
   cpython                        3.13.11       py313hd8ed1ab_100     conda-forge
   cryptography                   46.0.3        py313heb322e3_1       conda-forge
-  debugpy                        1.8.18        py313h5d5ffb9_0       conda-forge
+  debugpy                        1.8.19        py313hb7f33ac_0       conda-forge
   decorator                      5.2.1         pyhd8ed1ab_0          conda-forge
   defusedxml                     0.7.1         pyhd8ed1ab_0          conda-forge
   distro                         1.9.0         pyhd8ed1ab_1          conda-forge
@@ -135,6 +135,7 @@ List of packages in environment: "/opt/conda"
   httpcore                       1.0.9         pyh29332c3_0          conda-forge
   httpx                          0.28.1        pyhd8ed1ab_0          conda-forge
   hyperframe                     6.1.0         pyhd8ed1ab_0          conda-forge
+  icu                            78.1          h33c6efd_0            conda-forge
   idna                           3.11          pyhd8ed1ab_0          conda-forge
   importlib-metadata             8.7.0         pyhe01879c_1          conda-forge
   importlib_resources            6.5.2         pyhd8ed1ab_0          conda-forge
@@ -183,13 +184,13 @@ List of packages in environment: "/opt/conda"
   libnghttp2                     1.67.0        had1ee68_0            conda-forge
   libsodium                      1.0.20        h4ab18f5_0            conda-forge
   libsolv                        0.7.35        h9463b59_0            conda-forge
-  libsqlite                      3.51.1        h0c1763c_0            conda-forge
+  libsqlite                      3.51.1        hf4e2dac_1            conda-forge
   libssh2                        1.11.1        hcf80075_0            conda-forge
   libstdcxx                      15.2.0        h934c35e_16           conda-forge
   libstdcxx-ng                   15.2.0        hdf11a46_16           conda-forge
-  libuuid                        2.41.2        h5347b49_1            conda-forge
-  libxml2                        2.15.1        h031cc0b_0            conda-forge
-  libxml2-16                     2.15.1        hf2a90c1_0            conda-forge
+  libuuid                        2.41.3        h5347b49_0            conda-forge
+  libxml2                        2.15.1        he237659_1            conda-forge
+  libxml2-16                     2.15.1        hca6bf5a_1            conda-forge
   libzlib                        1.3.1         hb9d3cd8_2            conda-forge
   lz4-c                          1.10.0        h5888daf_1            conda-forge
   lzo                            2.10          h280c20c_1002         conda-forge
@@ -207,7 +208,7 @@ List of packages in environment: "/opt/conda"
   ncurses                        6.5           h2d0b736_3            conda-forge
   nest-asyncio                   1.6.0         pyhd8ed1ab_1          conda-forge
   nlohmann_json-abi              3.12.0        h0f90c79_1            conda-forge
-  notebook                       7.5.0         pyhcf101f3_0          conda-forge
+  notebook                       7.5.1         pyhcf101f3_0          conda-forge
   notebook-shim                  0.2.4         pyhd8ed1ab_1          conda-forge
   oauthlib                       3.3.1         pyhd8ed1ab_0          conda-forge
   openssl                        3.6.0         h26f9b46_0            conda-forge
@@ -252,21 +253,21 @@ List of packages in environment: "/opt/conda"
   rfc3986-validator              0.1.1         pyh9f0ad1d_0          conda-forge
   rfc3987-syntax                 1.1.0         pyhe01879c_1          conda-forge
   rpds-py                        0.30.0        py313h843e2db_0       conda-forge
-  ruamel.yaml                    0.18.16       py313h07c4f96_0       conda-forge
-  ruamel.yaml.clib               0.2.14        py313h07c4f96_0       conda-forge
+  ruamel.yaml                    0.18.17       py313h54dd161_2       conda-forge
+  ruamel.yaml.clib               0.2.15        py313h54dd161_1       conda-forge
   send2trash                     1.8.3         pyh0d859eb_1          conda-forge
   setuptools                     80.9.0        pyhff2d567_0          conda-forge
-  simdjson                       4.2.3         hb700be7_0            conda-forge
+  simdjson                       4.2.4         hb700be7_0            conda-forge
   six                            1.17.0        pyhe01879c_1          conda-forge
   sniffio                        1.3.1         pyhd8ed1ab_2          conda-forge
-  soupsieve                      2.8           pyhd8ed1ab_0          conda-forge
+  soupsieve                      2.8.1         pyhd8ed1ab_0          conda-forge
   sqlalchemy                     2.0.45        py313h07c4f96_0       conda-forge
   stack_data                     0.6.3         pyhd8ed1ab_1          conda-forge
   terminado                      0.18.1        pyh0d859eb_0          conda-forge
   tinycss2                       1.5.1         pyhcf101f3_0          conda-forge
   tk                             8.6.13        noxft_ha0e22de_103    conda-forge
   tomli                          2.3.0         pyhcf101f3_0          conda-forge
-  tornado                        6.5.3         py313h07c4f96_0       conda-forge
+  tornado                        6.5.4         py313hd02dea0_0       conda-forge
   tqdm                           4.67.1        pyhd8ed1ab_1          conda-forge
   traitlets                      5.14.3        pyhd8ed1ab_1          conda-forge
   truststore                     0.10.3        pyhe01879c_0          conda-forge
@@ -301,7 +302,7 @@ apt/now 2.8.3 amd64 [installed,local]
 base-files/now 13ubuntu10.3 amd64 [installed,local]
 base-passwd/now 3.6.3build1 amd64 [installed,local]
 bash/now 5.2.21-2ubuntu4 amd64 [installed,local]
-bsdutils/now 1:2.39.3-9ubuntu6.3 amd64 [installed,local]
+bsdutils/now 1:2.39.3-9ubuntu6.4 amd64 [installed,local]
 bzip2/now 1.0.8-5.1build0.1 amd64 [installed,local]
 ca-certificates/now 20240203 all [installed,local]
 coreutils/now 9.4-3ubuntu6.1 amd64 [installed,local]
@@ -326,7 +327,7 @@ libassuan0/now 2.5.6-1build1 amd64 [installed,local]
 libattr1/now 1:2.5.2-1build1.1 amd64 [installed,local]
 libaudit-common/now 1:3.1.2-2.1build1.1 all [installed,local]
 libaudit1/now 1:3.1.2-2.1build1.1 amd64 [installed,local]
-libblkid1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
+libblkid1/now 2.39.3-9ubuntu6.4 amd64 [installed,local]
 libbz2-1.0/now 1.0.8-5.1build0.1 amd64 [installed,local]
 libc-bin/now 2.39-0ubuntu8.6 amd64 [installed,local]
 libc6/now 2.39-0ubuntu8.6 amd64 [installed,local]
@@ -349,7 +350,7 @@ liblua5.4-0/now 5.4.6-3build2 amd64 [installed,local]
 liblz4-1/now 1.9.4-1build1.1 amd64 [installed,local]
 liblzma5/now 5.6.1+really5.4.5-1ubuntu0.2 amd64 [installed,local]
 libmd0/now 1.1.0-2build1.1 amd64 [installed,local]
-libmount1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
+libmount1/now 2.39.3-9ubuntu6.4 amd64 [installed,local]
 libncursesw6/now 6.4+20240113-1ubuntu2 amd64 [installed,local]
 libnettle8t64/now 3.9.1-2.2build1.1 amd64 [installed,local]
 libnpth0t64/now 1.6-3.1build1 amd64 [installed,local]
@@ -366,16 +367,16 @@ libselinux1/now 3.5-2ubuntu2.1 amd64 [installed,local]
 libsemanage-common/now 3.5-1build5 all [installed,local]
 libsemanage2/now 3.5-1build5 amd64 [installed,local]
 libsepol2/now 3.5-2build1 amd64 [installed,local]
-libsmartcols1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
+libsmartcols1/now 2.39.3-9ubuntu6.4 amd64 [installed,local]
 libss2/now 1.47.0-2.4~exp1ubuntu4.1 amd64 [installed,local]
 libssl3t64/now 3.0.13-0ubuntu3.6 amd64 [installed,local]
 libstdc++6/now 14.2.0-4ubuntu2~24.04 amd64 [installed,local]
-libsystemd0/now 255.4-1ubuntu8.11 amd64 [installed,local]
+libsystemd0/now 255.4-1ubuntu8.12 amd64 [installed,local]
 libtasn1-6/now 4.19.0-3ubuntu0.24.04.1 amd64 [installed,local]
 libtinfo6/now 6.4+20240113-1ubuntu2 amd64 [installed,local]
-libudev1/now 255.4-1ubuntu8.11 amd64 [installed,local]
+libudev1/now 255.4-1ubuntu8.12 amd64 [installed,local]
 libunistring5/now 1.1-2build1.1 amd64 [installed,local]
-libuuid1/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
+libuuid1/now 2.39.3-9ubuntu6.4 amd64 [installed,local]
 libxxhash0/now 0.8.2-2build1 amd64 [installed,local]
 libyaml-0-2/now 0.2.5-1build1 amd64 [installed,local]
 libzstd1/now 1.5.5+dfsg2-2build1.1 amd64 [installed,local]
@@ -383,7 +384,7 @@ locales/now 2.39-0ubuntu8.6 all [installed,local]
 login/now 1:4.13+dfsg1-4ubuntu3.2 amd64 [installed,local]
 logsave/now 1.47.0-2.4~exp1ubuntu4.1 amd64 [installed,local]
 mawk/now 1.3.4.20240123-1build1 amd64 [installed,local]
-mount/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
+mount/now 2.39.3-9ubuntu6.4 amd64 [installed,local]
 ncurses-base/now 6.4+20240113-1ubuntu2 all [installed,local]
 ncurses-bin/now 6.4+20240113-1ubuntu2 amd64 [installed,local]
 netbase/now 6.4 all [installed,local]
@@ -402,7 +403,7 @@ tar/now 1.35+dfsg-3build1 amd64 [installed,local]
 tini/now 0.19.0-1 amd64 [installed,local]
 ubuntu-keyring/now 2023.11.28.1 all [installed,local]
 unminimize/now 0.2.1 amd64 [installed,local]
-util-linux/now 2.39.3-9ubuntu6.3 amd64 [installed,local]
+util-linux/now 2.39.3-9ubuntu6.4 amd64 [installed,local]
 wget/now 1.21.4-1ubuntu4.1 amd64 [installed,local]
 zlib1g/now 1:1.3.dfsg-3.1ubuntu2.1 amd64 [installed,local]
 ```
