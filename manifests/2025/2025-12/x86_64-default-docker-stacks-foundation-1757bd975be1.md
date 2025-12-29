@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-12-22T18:42:06Z
+- Build timestamp: 2025-12-29T03:36:54Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:1757bd975be1`
 - Docker image size: 656MB
 - Git commit SHA: [1757bd975be1c16398ff47b6867f365252c634ce](https://github.com/mathbunnyru/docker-stacks/commit/1757bd975be1c16398ff47b6867f365252c634ce)
@@ -26,7 +26,7 @@ Python 3.13.11
     conda-build version : not installed
          python version : 3.13.11.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=zen2
+       virtual packages : __archspec=1=icelake
                           __conda=25.11.1=0
                           __glibc=2.39=0
                           __linux=6.11.0=0
@@ -64,7 +64,7 @@ Python 3.13.11
        virtual packages : __unix=0=0
                           __linux=6.11.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v3
+                          __archspec=1=x86_64_v4
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -109,7 +109,7 @@ List of packages in environment: "/opt/conda"
   jupyter_core             5.9.1         pyhc90fa1f_0          conda-forge
   keyutils                 1.6.3         hb9d3cd8_0            conda-forge
   krb5                     1.21.3        h659f571_0            conda-forge
-  ld_impl_linux-64         2.45          default_hbd61a6d_104  conda-forge
+  ld_impl_linux-64         2.45          default_hbd61a6d_105  conda-forge
   libarchive               3.8.2         gpl_h7be2006_100      conda-forge
   libcurl                  8.17.0        h4e3cde8_1            conda-forge
   libedit                  3.1.20250104  pl5321h7949ede_0      conda-forge
@@ -155,7 +155,7 @@ List of packages in environment: "/opt/conda"
   readline                 8.3           h853b02a_0            conda-forge
   reproc                   14.2.5.post0  hb9d3cd8_0            conda-forge
   reproc-cpp               14.2.5.post0  h5888daf_0            conda-forge
-  requests                 2.32.5        pyhd8ed1ab_0          conda-forge
+  requests                 2.32.5        pyhcf101f3_1          conda-forge
   ruamel.yaml              0.18.17       py313h54dd161_2       conda-forge
   ruamel.yaml.clib         0.2.15        py313h54dd161_1       conda-forge
   setuptools               80.9.0        pyhff2d567_0          conda-forge
@@ -163,7 +163,7 @@ List of packages in environment: "/opt/conda"
   tk                       8.6.13        noxft_ha0e22de_103    conda-forge
   tqdm                     4.67.1        pyhd8ed1ab_1          conda-forge
   traitlets                5.14.3        pyhd8ed1ab_1          conda-forge
-  truststore               0.10.3        pyhe01879c_0          conda-forge
+  truststore               0.10.4        pyhcf101f3_0          conda-forge
   tzdata                   2025c         h8577fbf_0            conda-forge
   urllib3                  2.6.2         pyhd8ed1ab_0          conda-forge
   yaml-cpp                 0.8.0         h3f2d84a_0            conda-forge

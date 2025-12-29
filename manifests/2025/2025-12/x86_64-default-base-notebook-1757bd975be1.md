@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-12-22T18:44:19Z
+- Build timestamp: 2025-12-29T03:39:01Z
 - Docker image: `quay.io/mathbunnyru/base-notebook:1757bd975be1`
 - Docker image size: 1.41GB
 - Git commit SHA: [1757bd975be1c16398ff47b6867f365252c634ce](https://github.com/mathbunnyru/docker-stacks/commit/1757bd975be1c16398ff47b6867f365252c634ce)
@@ -164,7 +164,7 @@ List of packages in environment: "/opt/conda"
   keyutils                       1.6.3         hb9d3cd8_0            conda-forge
   krb5                           1.21.3        h659f571_0            conda-forge
   lark                           1.3.1         pyhd8ed1ab_0          conda-forge
-  ld_impl_linux-64               2.45          default_hbd61a6d_104  conda-forge
+  ld_impl_linux-64               2.45          default_hbd61a6d_105  conda-forge
   libarchive                     3.8.2         gpl_h7be2006_100      conda-forge
   libcurl                        8.17.0        h4e3cde8_1            conda-forge
   libedit                        3.1.20250104  pl5321h7949ede_0      conda-forge
@@ -197,10 +197,10 @@ List of packages in environment: "/opt/conda"
   markupsafe                     3.0.3         py313h3dea7bd_0       conda-forge
   matplotlib-inline              0.2.1         pyhd8ed1ab_0          conda-forge
   menuinst                       2.4.2         py313h78bf25f_0       conda-forge
-  mistune                        3.1.4         pyhcf101f3_0          conda-forge
+  mistune                        3.2.0         pyhcf101f3_0          conda-forge
   msgpack-python                 1.1.2         py313h7037e92_1       conda-forge
   nbclassic                      1.3.3         pyhcf101f3_0          conda-forge
-  nbclient                       0.10.2        pyhd8ed1ab_0          conda-forge
+  nbclient                       0.10.4        pyhd8ed1ab_0          conda-forge
   nbconvert-core                 7.16.6        pyhcf101f3_1          conda-forge
   nbformat                       5.10.4        pyhd8ed1ab_1          conda-forge
   ncurses                        6.5           h2d0b736_3            conda-forge
@@ -221,7 +221,7 @@ List of packages in environment: "/opt/conda"
   pluggy                         1.6.0         pyhf9edf01_1          conda-forge
   prometheus_client              0.23.1        pyhd8ed1ab_0          conda-forge
   prompt-toolkit                 3.0.52        pyha770c72_0          conda-forge
-  psutil                         7.1.3         py313h54dd161_0       conda-forge
+  psutil                         7.2.0         py313h54dd161_0       conda-forge
   ptyprocess                     0.7.0         pyhd8ed1ab_1          conda-forge
   pure_eval                      0.2.3         pyhd8ed1ab_1          conda-forge
   pybind11-abi                   11            hc364b38_1            conda-forge
@@ -246,7 +246,7 @@ List of packages in environment: "/opt/conda"
   referencing                    0.37.0        pyhcf101f3_0          conda-forge
   reproc                         14.2.5.post0  hb9d3cd8_0            conda-forge
   reproc-cpp                     14.2.5.post0  h5888daf_0            conda-forge
-  requests                       2.32.5        pyhd8ed1ab_0          conda-forge
+  requests                       2.32.5        pyhcf101f3_1          conda-forge
   rfc3339-validator              0.1.4         pyhd8ed1ab_1          conda-forge
   rfc3986-validator              0.1.1         pyh9f0ad1d_0          conda-forge
   rfc3987-syntax                 1.1.0         pyhe01879c_1          conda-forge
@@ -261,14 +261,14 @@ List of packages in environment: "/opt/conda"
   soupsieve                      2.8.1         pyhd8ed1ab_0          conda-forge
   sqlalchemy                     2.0.45        py313h07c4f96_0       conda-forge
   stack_data                     0.6.3         pyhd8ed1ab_1          conda-forge
-  terminado                      0.18.1        pyh0d859eb_0          conda-forge
+  terminado                      0.18.1        pyhc90fa1f_1          conda-forge
   tinycss2                       1.5.1         pyhcf101f3_0          conda-forge
   tk                             8.6.13        noxft_ha0e22de_103    conda-forge
   tomli                          2.3.0         pyhcf101f3_0          conda-forge
   tornado                        6.5.4         py313hd02dea0_0       conda-forge
   tqdm                           4.67.1        pyhd8ed1ab_1          conda-forge
   traitlets                      5.14.3        pyhd8ed1ab_1          conda-forge
-  truststore                     0.10.3        pyhe01879c_0          conda-forge
+  truststore                     0.10.4        pyhcf101f3_0          conda-forge
   typing-extensions              4.15.0        h396c80c_0            conda-forge
   typing-inspection              0.4.2         pyhd8ed1ab_1          conda-forge
   typing_extensions              4.15.0        pyhcf101f3_0          conda-forge
