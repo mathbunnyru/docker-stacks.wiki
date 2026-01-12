@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-01-12T02:18:08Z
+- Build timestamp: 2026-01-12T03:56:55Z
 - Docker image: `quay.io/mathbunnyru/julia-notebook:4440193fa5b3`
 - Docker image size: 4.29GB
 - Git commit SHA: [4440193fa5b332645e6adcf10a824cae5405521a](https://github.com/mathbunnyru/docker-stacks/commit/4440193fa5b332645e6adcf10a824cae5405521a)
@@ -26,7 +26,7 @@ Python 3.13.11
     conda-build version : not installed
          python version : 3.13.11.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=icelake
+       virtual packages : __archspec=1=zen2
                           __conda=25.11.1=0
                           __glibc=2.39=0
                           __linux=6.11.0=0
@@ -64,7 +64,7 @@ Python 3.13.11
        virtual packages : __unix=0=0
                           __linux=6.11.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -536,9 +536,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 4 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+  CPU: 4 × AMD EPYC 7763 64-Core Processor
   WORD_SIZE: 64
-  LLVM: libLLVM-18.1.7 (ORCJIT, icelake-server)
+  LLVM: libLLVM-18.1.7 (ORCJIT, znver3)
   GC: Built with stock GC
 Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
 Environment:

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-01-12T02:25:05Z
+- Build timestamp: 2026-01-12T04:05:18Z
 - Docker image: `quay.io/mathbunnyru/all-spark-notebook:4440193fa5b3`
 - Docker image size: 8.71GB
 - Git commit SHA: [4440193fa5b332645e6adcf10a824cae5405521a](https://github.com/mathbunnyru/docker-stacks/commit/4440193fa5b332645e6adcf10a824cae5405521a)
@@ -252,7 +252,7 @@ List of packages in environment: "/opt/conda"
   krb5                              1.21.3        h659f571_0               conda-forge
   lark                              1.3.1         pyhd8ed1ab_0             conda-forge
   lazy-loader                       0.4           pyhd8ed1ab_2             conda-forge
-  lcms2                             2.17          h717163a_0               conda-forge
+  lcms2                             2.18          h0c24ade_0               conda-forge
   ld_impl_linux-64                  2.45          default_hbd61a6d_105     conda-forge
   lerc                              4.0.0         h0aef613_1               conda-forge
   libabseil                         20250512.1    cxx17_hba17884_0         conda-forge
@@ -754,9 +754,9 @@ libgs10/now 10.02.1~dfsg1-0ubuntu7.8 amd64 [installed,local]
 libgsm1/now 1.0.22-1build1 amd64 [installed,local]
 libgssapi-krb5-2/now 1.20.1-6ubuntu2.6 amd64 [installed,local]
 libharfbuzz0b/now 8.3.0-2build2 amd64 [installed,local]
-libheif-plugin-aomdec/now 1.17.6-1ubuntu4.1 amd64 [installed,local]
-libheif-plugin-libde265/now 1.17.6-1ubuntu4.1 amd64 [installed,local]
-libheif1/now 1.17.6-1ubuntu4.1 amd64 [installed,local]
+libheif-plugin-aomdec/now 1.17.6-1ubuntu4.2 amd64 [installed,local]
+libheif-plugin-libde265/now 1.17.6-1ubuntu4.2 amd64 [installed,local]
+libheif1/now 1.17.6-1ubuntu4.2 amd64 [installed,local]
 libhogweed6t64/now 3.9.1-2.2build1.1 amd64 [installed,local]
 libhwasan0/now 14.2.0-4ubuntu2~24.04 amd64 [installed,local]
 libhwy1t64/now 1.0.7-8.1build1 amd64 [installed,local]

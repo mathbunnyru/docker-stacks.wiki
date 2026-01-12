@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-01-12T02:29:03Z
+- Build timestamp: 2026-01-12T04:07:05Z
 - Docker image: `quay.io/mathbunnyru/datascience-notebook:4440193fa5b3`
 - Docker image size: 9.79GB
 - Git commit SHA: [4440193fa5b332645e6adcf10a824cae5405521a](https://github.com/mathbunnyru/docker-stacks/commit/4440193fa5b332645e6adcf10a824cae5405521a)
@@ -254,7 +254,7 @@ List of packages in environment: "/opt/conda"
   krb5                              1.21.3        h50a48e9_0               conda-forge
   lark                              1.3.1         pyhd8ed1ab_0             conda-forge
   lazy-loader                       0.4           pyhd8ed1ab_2             conda-forge
-  lcms2                             2.17          hc88f144_0               conda-forge
+  lcms2                             2.18          h9d5b58d_0               conda-forge
   ld_impl_linux-aarch64             2.45          default_h1979696_105     conda-forge
   lerc                              4.0.0         hfdc4d58_1               conda-forge
   libabseil                         20250512.1    cxx17_h201e9ed_0         conda-forge
