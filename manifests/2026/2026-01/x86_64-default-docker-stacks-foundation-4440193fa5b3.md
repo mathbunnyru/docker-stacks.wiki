@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-01-12T03:37:05Z
+- Build timestamp: 2026-01-19T03:37:24Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:4440193fa5b3`
-- Docker image size: 658MB
+- Docker image size: 649MB
 - Git commit SHA: [4440193fa5b332645e6adcf10a824cae5405521a](https://github.com/mathbunnyru/docker-stacks/commit/4440193fa5b332645e6adcf10a824cae5405521a)
 - Git commit message:
 
@@ -53,7 +53,7 @@ Python 3.13.11
        libmamba version : 2.5.0
           mamba version : 2.5.0
            curl version : libcurl/8.18.0 OpenSSL/3.6.0 zlib/1.3.1 zstd/1.5.7 libssh2/1.11.1 nghttp2/1.67.0 mit-krb5/1.21.3
-     libarchive version : libarchive 3.8.5 zlib/1.3.1 liblzma/5.8.1 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.4 libb2/bundled
+     libarchive version : libarchive 3.8.5 zlib/1.3.1 liblzma/5.8.2 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.4 libb2/bundled
        envs directories : /opt/conda/envs
           package cache : /opt/conda/pkgs
                           /home/jovyan/.mamba/pkgs
@@ -120,7 +120,7 @@ List of packages in environment: "/opt/conda"
   libgcc-ng                15.2.0        h69a702a_16           conda-forge
   libgomp                  15.2.0        he0feb66_16           conda-forge
   libiconv                 1.18          h3b78370_2            conda-forge
-  liblzma                  5.8.1         hb9d3cd8_2            conda-forge
+  liblzma                  5.8.2         hb03c661_0            conda-forge
   libmamba                 2.5.0         hd28c85e_0            conda-forge
   libmamba-spdlog          2.5.0         h12fcf84_0            conda-forge
   libmambapy               2.5.0         py313h4616538_0       conda-forge
@@ -253,7 +253,7 @@ libss2/now 1.47.0-2.4~exp1ubuntu4.1 amd64 [installed,local]
 libssl3t64/now 3.0.13-0ubuntu3.6 amd64 [installed,local]
 libstdc++6/now 14.2.0-4ubuntu2~24.04 amd64 [installed,local]
 libsystemd0/now 255.4-1ubuntu8.12 amd64 [installed,local]
-libtasn1-6/now 4.19.0-3ubuntu0.24.04.1 amd64 [installed,local]
+libtasn1-6/now 4.19.0-3ubuntu0.24.04.2 amd64 [installed,local]
 libtinfo6/now 6.4+20240113-1ubuntu2 amd64 [installed,local]
 libudev1/now 255.4-1ubuntu8.12 amd64 [installed,local]
 libunistring5/now 1.1-2build1.1 amd64 [installed,local]
