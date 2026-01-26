@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-01-19T03:49:34Z
+- Build timestamp: 2026-01-26T03:52:28Z
 - Docker image: `quay.io/mathbunnyru/r-notebook:4440193fa5b3`
 - Docker image size: 5.29GB
 - Git commit SHA: [4440193fa5b332645e6adcf10a824cae5405521a](https://github.com/mathbunnyru/docker-stacks/commit/4440193fa5b332645e6adcf10a824cae5405521a)
@@ -26,7 +26,7 @@ Python 3.13.11
     conda-build version : not installed
          python version : 3.13.11.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=zen2
+       virtual packages : __archspec=1=icelake
                           __conda=25.11.1=0
                           __glibc=2.39=0
                           __linux=6.11.0=0
@@ -64,7 +64,7 @@ Python 3.13.11
        virtual packages : __unix=0=0
                           __linux=6.11.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v3
+                          __archspec=1=x86_64_v4
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -143,7 +143,7 @@ List of packages in environment: "/opt/conda"
   gcc_impl_linux-64              15.2.0        hc5723f1_16           conda-forge
   gfortran_impl_linux-64         15.2.0        h281d09f_16           conda-forge
   graphite2                      1.3.14        hecca717_2            conda-forge
-  greenlet                       3.3.0         py313h7033f15_0       conda-forge
+  greenlet                       3.3.1         py313h7033f15_0       conda-forge
   gsl                            2.7           he838d99_0            conda-forge
   gxx_impl_linux-64              15.2.0        hda75c37_16           conda-forge
   h11                            0.16.0        pyhcf101f3_1          conda-forge
@@ -178,7 +178,7 @@ List of packages in environment: "/opt/conda"
   jupyter_server_terminals       0.5.4         pyhcf101f3_0          conda-forge
   jupyterhub-base                5.4.3         pyhc90fa1f_0          conda-forge
   jupyterhub-singleuser          5.4.3         h22fd4b0_0            conda-forge
-  jupyterlab                     4.5.2         pyhd8ed1ab_0          conda-forge
+  jupyterlab                     4.5.3         pyhd8ed1ab_0          conda-forge
   jupyterlab_pygments            0.3.0         pyhd8ed1ab_2          conda-forge
   jupyterlab_server              2.28.0        pyhcf101f3_0          conda-forge
   kernel-headers_linux-64        6.12.0        he073ed8_5            conda-forge
@@ -256,7 +256,7 @@ List of packages in environment: "/opt/conda"
   oauthlib                       3.3.1         pyhd8ed1ab_0          conda-forge
   openssl                        3.6.0         h26f9b46_0            conda-forge
   overrides                      7.7.0         pyhd8ed1ab_1          conda-forge
-  packaging                      25.0          pyh29332c3_1          conda-forge
+  packaging                      26.0          pyhcf101f3_0          conda-forge
   pamela                         1.2.0         pyhd8ed1ab_1          conda-forge
   pandoc                         3.8.3         ha770c72_0            conda-forge
   pandocfilters                  1.5.0         pyhd8ed1ab_0          conda-forge
@@ -317,7 +317,7 @@ List of packages in environment: "/opt/conda"
   r-colorspace                   2.1_2         r45h54b55ab_0         conda-forge
   r-commonmark                   2.0.0         r45h54b55ab_1         conda-forge
   r-conflicted                   1.2.0         r45h785f33e_3         conda-forge
-  r-cpp11                        0.5.2         r45h785f33e_2         conda-forge
+  r-cpp11                        0.5.3         r45h785f33e_0         conda-forge
   r-crayon                       1.5.3         r45hc72bb7e_2         conda-forge
   r-credentials                  2.0.3         r45hc72bb7e_1         conda-forge
   r-curl                         7.0.0         r45h10955f1_1         conda-forge
@@ -500,8 +500,8 @@ List of packages in environment: "/opt/conda"
   r-urlchecker                   1.0.1         r45hc72bb7e_4         conda-forge
   r-usethis                      3.2.1         r45hc72bb7e_1         conda-forge
   r-utf8                         1.2.6         r45h54b55ab_1         conda-forge
-  r-uuid                         1.2_1         r45h54b55ab_1         conda-forge
-  r-vctrs                        0.6.5         r45h3697838_2         conda-forge
+  r-uuid                         1.2_2         r45h54b55ab_0         conda-forge
+  r-vctrs                        0.7.1         r45h3697838_0         conda-forge
   r-viridislite                  0.4.2         r45hc72bb7e_3         conda-forge
   r-vroom                        1.6.7         r45h3697838_0         conda-forge
   r-waldo                        0.6.2         r45hc72bb7e_1         conda-forge
@@ -510,7 +510,7 @@ List of packages in environment: "/opt/conda"
   r-withr                        3.0.2         r45hc72bb7e_1         conda-forge
   r-workflows                    1.3.0         r45hc72bb7e_1         conda-forge
   r-workflowsets                 1.1.1         r45h785f33e_1         conda-forge
-  r-xfun                         0.55          r45h3697838_0         conda-forge
+  r-xfun                         0.56          r45h3697838_0         conda-forge
   r-xml2                         1.5.2         r45he78afff_0         conda-forge
   r-xopen                        1.0.1         r45hc72bb7e_2         conda-forge
   r-xtable                       1.8_4         r45hc72bb7e_7         conda-forge
@@ -532,13 +532,13 @@ List of packages in environment: "/opt/conda"
   ruamel.yaml.clib               0.2.15        py313h54dd161_1       conda-forge
   sed                            4.9           h6688a6e_0            conda-forge
   send2trash                     2.1.0         pyha191276_0          conda-forge
-  setuptools                     80.9.0        pyhff2d567_0          conda-forge
+  setuptools                     80.10.1       pyh332efcf_0          conda-forge
   simdjson                       4.2.4         hb700be7_0            conda-forge
   six                            1.17.0        pyhe01879c_1          conda-forge
   sniffio                        1.3.1         pyhd8ed1ab_2          conda-forge
-  soupsieve                      2.8.2         pyhd8ed1ab_0          conda-forge
+  soupsieve                      2.8.3         pyhd8ed1ab_0          conda-forge
   spdlog                         1.17.0        hab81395_1            conda-forge
-  sqlalchemy                     2.0.45        py313h07c4f96_0       conda-forge
+  sqlalchemy                     2.0.46        py313h54dd161_1       conda-forge
   stack_data                     0.6.3         pyhd8ed1ab_1          conda-forge
   sysroot_linux-64               2.39          hc4b9eeb_5            conda-forge
   terminado                      0.18.1        pyhc90fa1f_1          conda-forge
@@ -691,7 +691,7 @@ libgdbm-compat4t64/now 1.23-5.1build1 amd64 [installed,local]
 libgdbm6t64/now 1.23-5.1build1 amd64 [installed,local]
 libgfortran-13-dev/now 13.3.0-6ubuntu2~24.04 amd64 [installed,local]
 libgfortran5/now 14.2.0-4ubuntu2~24.04 amd64 [installed,local]
-libglib2.0-0t64/now 2.80.0-6ubuntu3.6 amd64 [installed,local]
+libglib2.0-0t64/now 2.80.0-6ubuntu3.7 amd64 [installed,local]
 libgmp10/now 2:6.3.0+dfsg-2ubuntu6.1 amd64 [installed,local]
 libgnutls30t64/now 3.8.3-1.1ubuntu3.4 amd64 [installed,local]
 libgomp1/now 14.2.0-4ubuntu2~24.04 amd64 [installed,local]
@@ -930,7 +930,7 @@ colorspace    "colorspace"    "2.1-2"
 commonmark    "commonmark"    "2.0.0"
 compiler      "compiler"      "4.5.2"
 conflicted    "conflicted"    "1.2.0"
-cpp11         "cpp11"         "0.5.2"
+cpp11         "cpp11"         "0.5.3"
 crayon        "crayon"        "1.5.3"
 credentials   "credentials"   "2.0.3"
 curl          "curl"          "7.0.0"
@@ -1125,8 +1125,8 @@ urlchecker    "urlchecker"    "1.0.1"
 usethis       "usethis"       "3.2.1"
 utf8          "utf8"          "1.2.6"
 utils         "utils"         "4.5.2"
-uuid          "uuid"          "1.2-1"
-vctrs         "vctrs"         "0.6.5"
+uuid          "uuid"          "1.2-2"
+vctrs         "vctrs"         "0.7.1"
 viridisLite   "viridisLite"   "0.4.2"
 vroom         "vroom"         "1.6.7"
 waldo         "waldo"         "0.6.2"
@@ -1135,7 +1135,7 @@ whisker       "whisker"       "0.4.1"
 withr         "withr"         "3.0.2"
 workflows     "workflows"     "1.3.0"
 workflowsets  "workflowsets"  "1.1.1"
-xfun          "xfun"          "0.55"
+xfun          "xfun"          "0.56"
 xml2          "xml2"          "1.5.2"
 xopen         "xopen"         "1.0.1"
 xtable        "xtable"        "1.8-4"

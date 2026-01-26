@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-01-19T03:37:38Z
+- Build timestamp: 2026-01-26T03:41:13Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:4440193fa5b3`
-- Docker image size: 670MB
+- Docker image size: 669MB
 - Git commit SHA: [4440193fa5b332645e6adcf10a824cae5405521a](https://github.com/mathbunnyru/docker-stacks/commit/4440193fa5b332645e6adcf10a824cae5405521a)
 - Git commit message:
 
@@ -142,7 +142,7 @@ List of packages in environment: "/opt/conda"
   ncurses                  6.5           ha32ae93_3            conda-forge
   nlohmann_json-abi        3.12.0        h0f90c79_1            conda-forge
   openssl                  3.6.0         h8e36d6e_0            conda-forge
-  packaging                25.0          pyh29332c3_1          conda-forge
+  packaging                26.0          pyhcf101f3_0          conda-forge
   pip                      25.3          pyh145f28c_0          conda-forge
   platformdirs             4.5.1         pyhcf101f3_0          conda-forge
   pluggy                   1.6.0         pyhf9edf01_1          conda-forge
@@ -158,7 +158,7 @@ List of packages in environment: "/opt/conda"
   requests                 2.32.5        pyhcf101f3_1          conda-forge
   ruamel.yaml              0.18.17       py313h62ef0ea_2       conda-forge
   ruamel.yaml.clib         0.2.15        py313h62ef0ea_1       conda-forge
-  setuptools               80.9.0        pyhff2d567_0          conda-forge
+  setuptools               80.10.1       pyh332efcf_0          conda-forge
   simdjson                 4.2.4         hfefdfc9_0            conda-forge
   spdlog                   1.17.0        h9f97df7_1            conda-forge
   tk                       8.6.13        noxft_h561c983_103    conda-forge

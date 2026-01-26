@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-01-19T03:39:31Z
+- Build timestamp: 2026-01-26T03:42:58Z
 - Docker image: `quay.io/mathbunnyru/base-notebook:4440193fa5b3`
 - Docker image size: 1.4GB
 - Git commit SHA: [4440193fa5b332645e6adcf10a824cae5405521a](https://github.com/mathbunnyru/docker-stacks/commit/4440193fa5b332645e6adcf10a824cae5405521a)
@@ -126,7 +126,7 @@ List of packages in environment: "/opt/conda"
   fmt                            12.1.0        hff5e90c_0            conda-forge
   fqdn                           1.5.1         pyhd8ed1ab_1          conda-forge
   frozendict                     2.4.7         py313h07c4f96_0       conda-forge
-  greenlet                       3.3.0         py313h7033f15_0       conda-forge
+  greenlet                       3.3.1         py313h7033f15_0       conda-forge
   h11                            0.16.0        pyhcf101f3_1          conda-forge
   h2                             4.3.0         pyhcf101f3_0          conda-forge
   hpack                          4.1.0         pyhd8ed1ab_0          conda-forge
@@ -158,7 +158,7 @@ List of packages in environment: "/opt/conda"
   jupyter_server_terminals       0.5.4         pyhcf101f3_0          conda-forge
   jupyterhub-base                5.4.3         pyhc90fa1f_0          conda-forge
   jupyterhub-singleuser          5.4.3         h22fd4b0_0            conda-forge
-  jupyterlab                     4.5.2         pyhd8ed1ab_0          conda-forge
+  jupyterlab                     4.5.3         pyhd8ed1ab_0          conda-forge
   jupyterlab_pygments            0.3.0         pyhd8ed1ab_2          conda-forge
   jupyterlab_server              2.28.0        pyhcf101f3_0          conda-forge
   keyutils                       1.6.3         hb9d3cd8_0            conda-forge
@@ -212,7 +212,7 @@ List of packages in environment: "/opt/conda"
   oauthlib                       3.3.1         pyhd8ed1ab_0          conda-forge
   openssl                        3.6.0         h26f9b46_0            conda-forge
   overrides                      7.7.0         pyhd8ed1ab_1          conda-forge
-  packaging                      25.0          pyh29332c3_1          conda-forge
+  packaging                      26.0          pyhcf101f3_0          conda-forge
   pamela                         1.2.0         pyhd8ed1ab_1          conda-forge
   pandocfilters                  1.5.0         pyhd8ed1ab_0          conda-forge
   parso                          0.8.5         pyhcf101f3_0          conda-forge
@@ -255,13 +255,13 @@ List of packages in environment: "/opt/conda"
   ruamel.yaml                    0.18.17       py313h54dd161_2       conda-forge
   ruamel.yaml.clib               0.2.15        py313h54dd161_1       conda-forge
   send2trash                     2.1.0         pyha191276_0          conda-forge
-  setuptools                     80.9.0        pyhff2d567_0          conda-forge
+  setuptools                     80.10.1       pyh332efcf_0          conda-forge
   simdjson                       4.2.4         hb700be7_0            conda-forge
   six                            1.17.0        pyhe01879c_1          conda-forge
   sniffio                        1.3.1         pyhd8ed1ab_2          conda-forge
-  soupsieve                      2.8.2         pyhd8ed1ab_0          conda-forge
+  soupsieve                      2.8.3         pyhd8ed1ab_0          conda-forge
   spdlog                         1.17.0        hab81395_1            conda-forge
-  sqlalchemy                     2.0.45        py313h07c4f96_0       conda-forge
+  sqlalchemy                     2.0.46        py313h54dd161_1       conda-forge
   stack_data                     0.6.3         pyhd8ed1ab_1          conda-forge
   terminado                      0.18.1        pyhc90fa1f_1          conda-forge
   tinycss2                       1.5.1         pyhcf101f3_0          conda-forge
