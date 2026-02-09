@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-06T17:18:43Z
+- Build timestamp: 2026-02-09T04:08:07Z
 - Docker image: `quay.io/mathbunnyru/r-notebook:317788e49268`
 - Docker image size: 5.32GB
 - Git commit SHA: [317788e492688b625f2446a8de0e4c2176880644](https://github.com/mathbunnyru/docker-stacks/commit/317788e492688b625f2446a8de0e4c2176880644)
@@ -157,7 +157,7 @@ List of packages in environment: "/opt/conda"
   idna                           3.11          pyhd8ed1ab_0          conda-forge
   importlib-metadata             8.7.0         pyhe01879c_1          conda-forge
   importlib_resources            6.5.2         pyhd8ed1ab_0          conda-forge
-  ipykernel                      7.1.0         pyha191276_0          conda-forge
+  ipykernel                      7.2.0         pyha191276_1          conda-forge
   ipython                        9.10.0        pyh53cf698_0          conda-forge
   ipython_genutils               0.2.0         pyhd8ed1ab_2          conda-forge
   ipython_pygments_lexers        1.1.1         pyhd8ed1ab_0          conda-forge
@@ -460,7 +460,7 @@ List of packages in environment: "/opt/conda"
   r-rpart                        4.1.24        r45h54b55ab_1         conda-forge
   r-rprojroot                    2.1.1         r45hc72bb7e_1         conda-forge
   r-rsample                      1.3.2         r45hc72bb7e_0         conda-forge
-  r-rsqlite                      2.4.5         r45h3697838_0         conda-forge
+  r-rsqlite                      2.4.6         r45h3697838_0         conda-forge
   r-rstudioapi                   0.18.0        r45hc72bb7e_0         conda-forge
   r-rversions                    3.0.0         r45hc72bb7e_0         conda-forge
   r-rvest                        1.0.5         r45hc72bb7e_1         conda-forge
@@ -532,7 +532,7 @@ List of packages in environment: "/opt/conda"
   ruamel.yaml.clib               0.2.15        py313h54dd161_1       conda-forge
   sed                            4.9           h6688a6e_0            conda-forge
   send2trash                     2.1.0         pyha191276_0          conda-forge
-  setuptools                     80.10.2       pyh332efcf_0          conda-forge
+  setuptools                     81.0.0        pyh332efcf_0          conda-forge
   simdjson                       4.2.4         hb700be7_0            conda-forge
   six                            1.17.0        pyhe01879c_1          conda-forge
   sniffio                        1.3.1         pyhd8ed1ab_2          conda-forge
@@ -1079,7 +1079,7 @@ roxygen2      "roxygen2"      "7.3.3"
 rpart         "rpart"         "4.1.24"
 rprojroot     "rprojroot"     "2.1.1"
 rsample       "rsample"       "1.3.2"
-RSQLite       "RSQLite"       "2.4.5"
+RSQLite       "RSQLite"       "2.4.6"
 rstudioapi    "rstudioapi"    "0.18.0"
 rversions     "rversions"     "3.0.0"
 rvest         "rvest"         "1.0.5"

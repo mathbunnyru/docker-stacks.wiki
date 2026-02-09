@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-06T17:06:16Z
+- Build timestamp: 2026-02-09T03:55:38Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:317788e49268`
 - Docker image size: 680MB
 - Git commit SHA: [317788e492688b625f2446a8de0e4c2176880644](https://github.com/mathbunnyru/docker-stacks/commit/317788e492688b625f2446a8de0e4c2176880644)
@@ -159,7 +159,7 @@ List of packages in environment: "/opt/conda"
   requests                 2.32.5        pyhcf101f3_1          conda-forge
   ruamel.yaml              0.18.17       py313h54dd161_2       conda-forge
   ruamel.yaml.clib         0.2.15        py313h54dd161_1       conda-forge
-  setuptools               80.10.2       pyh332efcf_0          conda-forge
+  setuptools               81.0.0        pyh332efcf_0          conda-forge
   simdjson                 4.2.4         hb700be7_0            conda-forge
   spdlog                   1.17.0        hab81395_1            conda-forge
   tk                       8.6.13        noxft_h366c992_103    conda-forge

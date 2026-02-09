@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-06T17:28:15Z
+- Build timestamp: 2026-02-09T04:16:57Z
 - Docker image: `quay.io/mathbunnyru/julia-notebook:317788e49268`
 - Docker image size: 4.51GB
 - Git commit SHA: [317788e492688b625f2446a8de0e4c2176880644](https://github.com/mathbunnyru/docker-stacks/commit/317788e492688b625f2446a8de0e4c2176880644)
@@ -140,7 +140,7 @@ List of packages in environment: "/opt/conda"
   idna                           3.11          pyhd8ed1ab_0          conda-forge
   importlib-metadata             8.7.0         pyhe01879c_1          conda-forge
   importlib_resources            6.5.2         pyhd8ed1ab_0          conda-forge
-  ipykernel                      7.1.0         pyha191276_0          conda-forge
+  ipykernel                      7.2.0         pyha191276_1          conda-forge
   ipython                        9.10.0        pyh53cf698_0          conda-forge
   ipython_genutils               0.2.0         pyhd8ed1ab_2          conda-forge
   ipython_pygments_lexers        1.1.1         pyhd8ed1ab_0          conda-forge
@@ -262,7 +262,7 @@ List of packages in environment: "/opt/conda"
   ruamel.yaml                    0.18.17       py313h62ef0ea_2       conda-forge
   ruamel.yaml.clib               0.2.15        py313h62ef0ea_1       conda-forge
   send2trash                     2.1.0         pyha191276_0          conda-forge
-  setuptools                     80.10.2       pyh332efcf_0          conda-forge
+  setuptools                     81.0.0        pyh332efcf_0          conda-forge
   simdjson                       4.2.4         hfefdfc9_0            conda-forge
   simpervisor                    1.0.0         pyhd8ed1ab_1          conda-forge
   six                            1.17.0        pyhe01879c_1          conda-forge
@@ -551,7 +551,7 @@ nothing
 ```text
 Status `/opt/julia/environments/v1.12/Project.toml`
   [f67ccb44] HDF5 v0.17.2
-  [7073ff75] IJulia v1.34.1
+  [7073ff75] IJulia v1.34.2
   [c3e4b0f8] Pluto v0.20.21
 nothing
 ```
