@@ -30,9 +30,9 @@ In the tables below, each line represents:
 
 | Month                  |   Builds |   Images | Commits                                                                                            |
 |------------------------|----------|----------|----------------------------------------------------------------------------------------------------|
-| [`2026-02`](./2026-02) |        4 |      112 | [3](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-02-01&until=2026-02-28)  |
+| [`2026-02`](./2026-02) |        5 |      140 | [4](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-02-01&until=2026-02-28)  |
 | [`2026-01`](./2026-01) |        5 |      140 | [10](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-01-01&until=2026-01-31) |
-| **Total**              |        9 |      252 | [13](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-01-01&until=2026-12-31) |
+| **Total**              |       10 |      280 | [14](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-01-01&until=2026-12-31) |
 
 ## 2025
 
