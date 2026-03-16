@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-03-11T12:35:06Z
+- Build timestamp: 2026-03-16T04:02:57Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:a97c4899af0e`
-- Docker image size: 676MB
+- Docker image size: 685MB
 - Git commit SHA: [a97c4899af0eff566e70f772b0cb34b066f8f5f5](https://github.com/mathbunnyru/docker-stacks/commit/a97c4899af0eff566e70f772b0cb34b066f8f5f5)
 - Git commit message:
 
@@ -54,7 +54,7 @@ Python 3.13.12
        libmamba version : 2.5.0
           mamba version : 2.5.0
            curl version : libcurl/8.19.0 OpenSSL/3.6.1 zlib/1.3.1 zstd/1.5.7 libssh2/1.11.1 nghttp2/1.67.0 mit-krb5/1.22.2
-     libarchive version : libarchive 3.8.5 zlib/1.3.1 liblzma/5.8.2 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.4 libb2/bundled
+     libarchive version : libarchive 3.8.6 zlib/1.3.1 liblzma/5.8.2 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.5 libb2/bundled
        envs directories : /opt/conda/envs
           package cache : /opt/conda/pkgs
                           /home/jovyan/.mamba/pkgs
@@ -109,7 +109,7 @@ List of packages in environment: "/opt/conda"
   keyutils                 1.6.3         h86ecc28_0            conda-forge
   krb5                     1.22.2        hfd895c2_0            conda-forge
   ld_impl_linux-aarch64    2.45.1        default_h1979696_101  conda-forge
-  libarchive               3.8.5         gpl_hbe7d12b_100      conda-forge
+  libarchive               3.8.6         gpl_hbe7d12b_100      conda-forge
   libcurl                  8.19.0        hc57f145_0            conda-forge
   libedit                  3.1.20250104  pl5321h976ea20_0      conda-forge
   libev                    4.33          h31becfc_2            conda-forge
@@ -125,7 +125,7 @@ List of packages in environment: "/opt/conda"
   libmambapy               2.5.0         py313h44afa9f_0       conda-forge
   libmpdec                 4.0.0         he30d5cf_1            conda-forge
   libnghttp2               1.67.0        ha888d0e_0            conda-forge
-  libsolv                  0.7.35        hdda61c4_0            conda-forge
+  libsolv                  0.7.36        hdda61c4_0            conda-forge
   libsqlite                3.52.0        h10b116e_0            conda-forge
   libssh2                  1.11.1        h18c354c_0            conda-forge
   libstdcxx                15.2.0        hef695bb_18           conda-forge
@@ -183,7 +183,7 @@ apt/now 2.8.3 arm64 [installed,local]
 base-files/now 13ubuntu10.4 arm64 [installed,local]
 base-passwd/now 3.6.3build1 arm64 [installed,local]
 bash/now 5.2.21-2ubuntu4 arm64 [installed,local]
-bsdutils/now 1:2.39.3-9ubuntu6.4 arm64 [installed,local]
+bsdutils/now 1:2.39.3-9ubuntu6.5 arm64 [installed,local]
 bzip2/now 1.0.8-5.1build0.1 arm64 [installed,local]
 ca-certificates/now 20240203 all [installed,local]
 coreutils/now 9.4-3ubuntu6.1 arm64 [installed,local]
@@ -207,7 +207,7 @@ libassuan0/now 2.5.6-1build1 arm64 [installed,local]
 libattr1/now 1:2.5.2-1build1.1 arm64 [installed,local]
 libaudit-common/now 1:3.1.2-2.1build1.1 all [installed,local]
 libaudit1/now 1:3.1.2-2.1build1.1 arm64 [installed,local]
-libblkid1/now 2.39.3-9ubuntu6.4 arm64 [installed,local]
+libblkid1/now 2.39.3-9ubuntu6.5 arm64 [installed,local]
 libbz2-1.0/now 1.0.8-5.1build0.1 arm64 [installed,local]
 libc-bin/now 2.39-0ubuntu8.7 arm64 [installed,local]
 libc6/now 2.39-0ubuntu8.7 arm64 [installed,local]
@@ -229,7 +229,7 @@ libidn2-0/now 2.3.7-2build1.1 arm64 [installed,local]
 liblz4-1/now 1.9.4-1build1.1 arm64 [installed,local]
 liblzma5/now 5.6.1+really5.4.5-1ubuntu0.2 arm64 [installed,local]
 libmd0/now 1.1.0-2build1.1 arm64 [installed,local]
-libmount1/now 2.39.3-9ubuntu6.4 arm64 [installed,local]
+libmount1/now 2.39.3-9ubuntu6.5 arm64 [installed,local]
 libncursesw6/now 6.4+20240113-1ubuntu2 arm64 [installed,local]
 libnettle8t64/now 3.9.1-2.2build1.1 arm64 [installed,local]
 libnpth0t64/now 1.6-3.1build1 arm64 [installed,local]
@@ -246,7 +246,7 @@ libselinux1/now 3.5-2ubuntu2.1 arm64 [installed,local]
 libsemanage-common/now 3.5-1build5 all [installed,local]
 libsemanage2/now 3.5-1build5 arm64 [installed,local]
 libsepol2/now 3.5-2build1 arm64 [installed,local]
-libsmartcols1/now 2.39.3-9ubuntu6.4 arm64 [installed,local]
+libsmartcols1/now 2.39.3-9ubuntu6.5 arm64 [installed,local]
 libss2/now 1.47.0-2.4~exp1ubuntu4.1 arm64 [installed,local]
 libssl3t64/now 3.0.13-0ubuntu3.7 arm64 [installed,local]
 libstdc++6/now 14.2.0-4ubuntu2~24.04.1 arm64 [installed,local]
@@ -255,14 +255,14 @@ libtasn1-6/now 4.19.0-3ubuntu0.24.04.2 arm64 [installed,local]
 libtinfo6/now 6.4+20240113-1ubuntu2 arm64 [installed,local]
 libudev1/now 255.4-1ubuntu8.12 arm64 [installed,local]
 libunistring5/now 1.1-2build1.1 arm64 [installed,local]
-libuuid1/now 2.39.3-9ubuntu6.4 arm64 [installed,local]
+libuuid1/now 2.39.3-9ubuntu6.5 arm64 [installed,local]
 libxxhash0/now 0.8.2-2build1 arm64 [installed,local]
 libzstd1/now 1.5.5+dfsg2-2build1.1 arm64 [installed,local]
 locales/now 2.39-0ubuntu8.7 all [installed,local]
 login/now 1:4.13+dfsg1-4ubuntu3.2 arm64 [installed,local]
 logsave/now 1.47.0-2.4~exp1ubuntu4.1 arm64 [installed,local]
 mawk/now 1.3.4.20240123-1build1 arm64 [installed,local]
-mount/now 2.39.3-9ubuntu6.4 arm64 [installed,local]
+mount/now 2.39.3-9ubuntu6.5 arm64 [installed,local]
 ncurses-base/now 6.4+20240113-1ubuntu2 all [installed,local]
 ncurses-bin/now 6.4+20240113-1ubuntu2 arm64 [installed,local]
 netbase/now 6.4 all [installed,local]
@@ -272,13 +272,13 @@ perl-base/now 5.38.2-3.2ubuntu0.2 arm64 [installed,local]
 procps/now 2:4.0.4-4ubuntu3.2 arm64 [installed,local]
 sed/now 4.9-2build1 arm64 [installed,local]
 sensible-utils/now 0.0.22 all [installed,local]
-sudo/now 1.9.15p5-3ubuntu5.24.04.1 arm64 [installed,local]
+sudo/now 1.9.15p5-3ubuntu5.24.04.2 arm64 [installed,local]
 sysvinit-utils/now 3.08-6ubuntu3 arm64 [installed,local]
 tar/now 1.35+dfsg-3build1 arm64 [installed,local]
 tini/now 0.19.0-1 arm64 [installed,local]
 ubuntu-keyring/now 2023.11.28.1 all [installed,local]
 unminimize/now 0.2.1 arm64 [installed,local]
-util-linux/now 2.39.3-9ubuntu6.4 arm64 [installed,local]
+util-linux/now 2.39.3-9ubuntu6.5 arm64 [installed,local]
 wget/now 1.21.4-1ubuntu4.1 arm64 [installed,local]
 zlib1g/now 1:1.3.dfsg-3.1ubuntu2.1 arm64 [installed,local]
 ```

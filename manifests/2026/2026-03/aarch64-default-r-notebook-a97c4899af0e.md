@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-03-11T12:48:09Z
+- Build timestamp: 2026-03-16T04:15:48Z
 - Docker image: `quay.io/mathbunnyru/r-notebook:a97c4899af0e`
-- Docker image size: 5.3GB
+- Docker image size: 5.31GB
 - Git commit SHA: [a97c4899af0eff566e70f772b0cb34b066f8f5f5](https://github.com/mathbunnyru/docker-stacks/commit/a97c4899af0eff566e70f772b0cb34b066f8f5f5)
 - Git commit message:
 
@@ -54,7 +54,7 @@ Python 3.13.12
        libmamba version : 2.5.0
           mamba version : 2.5.0
            curl version : libcurl/8.19.0 OpenSSL/3.6.1 zlib/1.3.1 zstd/1.5.7 libssh2/1.11.1 nghttp2/1.67.0 mit-krb5/1.22.2
-     libarchive version : libarchive 3.8.5 zlib/1.3.1 liblzma/5.8.2 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.4 libb2/bundled
+     libarchive version : libarchive 3.8.6 zlib/1.3.1 liblzma/5.8.2 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.5 libb2/bundled
        envs directories : /opt/conda/envs
           package cache : /opt/conda/pkgs
                           /home/jovyan/.mamba/pkgs
@@ -146,7 +146,7 @@ List of packages in environment: "/opt/conda"
   gxx_impl_linux-aarch64         15.2.0        h03e2352_18           conda-forge
   h11                            0.16.0        pyhcf101f3_1          conda-forge
   h2                             4.3.0         pyhcf101f3_0          conda-forge
-  harfbuzz                       13.1.0        h1134a53_0            conda-forge
+  harfbuzz                       13.1.1        h1134a53_0            conda-forge
   hpack                          4.1.0         pyhd8ed1ab_0          conda-forge
   httpcore                       1.0.9         pyh29332c3_0          conda-forge
   httpx                          0.28.1        pyhd8ed1ab_0          conda-forge
@@ -176,7 +176,7 @@ List of packages in environment: "/opt/conda"
   jupyter_server_terminals       0.5.4         pyhcf101f3_0          conda-forge
   jupyterhub-base                5.4.3         pyhc90fa1f_0          conda-forge
   jupyterhub-singleuser          5.4.3         h22fd4b0_0            conda-forge
-  jupyterlab                     4.5.5         pyhd8ed1ab_0          conda-forge
+  jupyterlab                     4.5.6         pyhd8ed1ab_0          conda-forge
   jupyterlab_pygments            0.3.0         pyhd8ed1ab_2          conda-forge
   jupyterlab_server              2.28.0        pyhcf101f3_0          conda-forge
   kernel-headers_linux-aarch64   6.12.0        h05a177a_6            conda-forge
@@ -185,7 +185,7 @@ List of packages in environment: "/opt/conda"
   lark                           1.3.1         pyhd8ed1ab_0          conda-forge
   ld_impl_linux-aarch64          2.45.1        default_h1979696_101  conda-forge
   lerc                           4.1.0         h52b7260_0            conda-forge
-  libarchive                     3.8.5         gpl_hbe7d12b_100      conda-forge
+  libarchive                     3.8.6         gpl_hbe7d12b_100      conda-forge
   libblas                        3.11.0        5_haddc8a3_openblas   conda-forge
   libcblas                       3.11.0        5_hd72aa62_openblas   conda-forge
   libcurl                        8.19.0        hc57f145_0            conda-forge
@@ -218,7 +218,7 @@ List of packages in environment: "/opt/conda"
   libpng                         1.6.55        h1abf092_0            conda-forge
   libsanitizer                   15.2.0        he19c465_18           conda-forge
   libsodium                      1.0.21        h80f16a2_3            conda-forge
-  libsolv                        0.7.35        hdda61c4_0            conda-forge
+  libsolv                        0.7.36        hdda61c4_0            conda-forge
   libsqlite                      3.52.0        h10b116e_0            conda-forge
   libssh2                        1.11.1        h18c354c_0            conda-forge
   libstdcxx                      15.2.0        hef695bb_18           conda-forge
@@ -249,7 +249,7 @@ List of packages in environment: "/opt/conda"
   ncurses                        6.5           ha32ae93_3            conda-forge
   nest-asyncio                   1.6.0         pyhd8ed1ab_1          conda-forge
   nlohmann_json-abi              3.12.0        h0f90c79_1            conda-forge
-  notebook                       7.5.4         pyhcf101f3_0          conda-forge
+  notebook                       7.5.5         pyhcf101f3_0          conda-forge
   notebook-shim                  0.2.4         pyhd8ed1ab_1          conda-forge
   oauthlib                       3.3.1         pyhd8ed1ab_0          conda-forge
   openssl                        3.6.1         h546c87b_1            conda-forge
@@ -278,7 +278,7 @@ List of packages in environment: "/opt/conda"
   pydantic                       2.12.5        pyhcf101f3_1          conda-forge
   pydantic-core                  2.41.5        py313h5e7b836_1       conda-forge
   pygments                       2.19.2        pyhd8ed1ab_0          conda-forge
-  pyjwt                          2.11.0        pyhd8ed1ab_0          conda-forge
+  pyjwt                          2.12.1        pyhcf101f3_0          conda-forge
   pysocks                        1.7.1         pyha55dd90_7          conda-forge
   python                         3.13.12       h4c0d347_100_cp313    conda-forge
   python-dateutil                2.9.0.post0   pyhe01879c_2          conda-forge
@@ -344,7 +344,7 @@ List of packages in environment: "/opt/conda"
   r-fracdiff                     1.5_3         r45hc8b466d_2         conda-forge
   r-fs                           1.6.6         r45h08b74da_1         conda-forge
   r-furrr                        0.3.1         r45hc72bb7e_4         conda-forge
-  r-future                       1.69.0        r45h785f33e_0         conda-forge
+  r-future                       1.70.0        r45hc72bb7e_0         conda-forge
   r-future.apply                 1.20.2        r45hc72bb7e_0         conda-forge
   r-gargle                       1.6.1         r45h785f33e_0         conda-forge
   r-generics                     0.1.4         r45hc72bb7e_1         conda-forge
@@ -352,7 +352,7 @@ List of packages in environment: "/opt/conda"
   r-ggplot2                      4.0.2         r45h785f33e_0         conda-forge
   r-gh                           1.5.0         r45hc72bb7e_1         conda-forge
   r-gitcreds                     0.1.2         r45hc72bb7e_4         conda-forge
-  r-globals                      0.19.0        r45hc72bb7e_0         conda-forge
+  r-globals                      0.19.1        r45hc72bb7e_0         conda-forge
   r-glue                         1.8.0         r45h0557e7b_1         conda-forge
   r-googledrive                  2.1.2         r45hc72bb7e_1         conda-forge
   r-googlesheets4                1.1.2         r45h785f33e_1         conda-forge
@@ -422,7 +422,7 @@ List of packages in environment: "/opt/conda"
   r-prettyunits                  1.2.0         r45hc72bb7e_2         conda-forge
   r-proc                         1.19.0.1      r45h08b74da_1         conda-forge
   r-processx                     3.8.6         r45h0557e7b_1         conda-forge
-  r-prodlim                      2025.04.28    r45h08b74da_1         conda-forge
+  r-prodlim                      2026.03.11    r45h08b74da_0         conda-forge
   r-profvis                      0.4.0         r45h0557e7b_1         conda-forge
   r-progress                     1.2.3         r45hc72bb7e_2         conda-forge
   r-progressr                    0.18.0        r45hc72bb7e_0         conda-forge
@@ -591,7 +591,7 @@ bash/now 5.2.21-2ubuntu4 arm64 [installed,local]
 binutils-aarch64-linux-gnu/now 2.42-4ubuntu2.8 arm64 [installed,local]
 binutils-common/now 2.42-4ubuntu2.8 arm64 [installed,local]
 binutils/now 2.42-4ubuntu2.8 arm64 [installed,local]
-bsdutils/now 1:2.39.3-9ubuntu6.4 arm64 [installed,local]
+bsdutils/now 1:2.39.3-9ubuntu6.5 arm64 [installed,local]
 bzip2/now 1.0.8-5.1build0.1 arm64 [installed,local]
 ca-certificates/now 20240203 all [installed,local]
 coreutils/now 9.4-3ubuntu6.1 arm64 [installed,local]
@@ -599,7 +599,7 @@ cpp-13-aarch64-linux-gnu/now 13.3.0-6ubuntu2~24.04.1 arm64 [installed,local]
 cpp-13/now 13.3.0-6ubuntu2~24.04.1 arm64 [installed,local]
 cpp-aarch64-linux-gnu/now 4:13.2.0-7ubuntu1 arm64 [installed,local]
 cpp/now 4:13.2.0-7ubuntu1 arm64 [installed,local]
-curl/now 8.5.0-2ubuntu10.7 arm64 [installed,local]
+curl/now 8.5.0-2ubuntu10.8 arm64 [installed,local]
 dash/now 0.5.12-6ubuntu5 arm64 [installed,local]
 debconf/now 1.5.86ubuntu1 all [installed,local]
 debianutils/now 5.17build1 arm64 [installed,local]
@@ -645,7 +645,7 @@ libaudit-common/now 1:3.1.2-2.1build1.1 all [installed,local]
 libaudit1/now 1:3.1.2-2.1build1.1 arm64 [installed,local]
 libbinutils/now 2.42-4ubuntu2.8 arm64 [installed,local]
 libblas3/now 3.12.0-3build1.1 arm64 [installed,local]
-libblkid1/now 2.39.3-9ubuntu6.4 arm64 [installed,local]
+libblkid1/now 2.39.3-9ubuntu6.5 arm64 [installed,local]
 libbrotli1/now 1.1.0-2build2 arm64 [installed,local]
 libbsd0/now 0.12.1-1build1.1 arm64 [installed,local]
 libbz2-1.0/now 1.0.8-5.1build0.1 arm64 [installed,local]
@@ -665,8 +665,8 @@ libcrypt-dev/now 1:4.4.36-4build1 arm64 [installed,local]
 libcrypt1/now 1:4.4.36-4build1 arm64 [installed,local]
 libctf-nobfd0/now 2.42-4ubuntu2.8 arm64 [installed,local]
 libctf0/now 2.42-4ubuntu2.8 arm64 [installed,local]
-libcurl3t64-gnutls/now 8.5.0-2ubuntu10.7 arm64 [installed,local]
-libcurl4t64/now 8.5.0-2ubuntu10.7 arm64 [installed,local]
+libcurl3t64-gnutls/now 8.5.0-2ubuntu10.8 arm64 [installed,local]
+libcurl4t64/now 8.5.0-2ubuntu10.8 arm64 [installed,local]
 libdatrie1/now 0.2.13-3build1 arm64 [installed,local]
 libdb5.3t64/now 5.3.28+dfsg2-7 arm64 [installed,local]
 libdebconfclient0/now 0.271ubuntu3 arm64 [installed,local]
@@ -679,7 +679,7 @@ libffi8/now 3.4.6-1build1 arm64 [installed,local]
 libfido2-1/now 1.14.0-1build3 arm64 [installed,local]
 libfontbox-java/now 1:1.8.16-5 all [installed,local]
 libfontconfig1/now 2.15.0-1.1ubuntu2 arm64 [installed,local]
-libfreetype6/now 2.13.2+dfsg-1build3 arm64 [installed,local]
+libfreetype6/now 2.13.2+dfsg-1ubuntu0.1 arm64 [installed,local]
 libfribidi0/now 1.0.13-3build1 arm64 [installed,local]
 libgcc-13-dev/now 13.3.0-6ubuntu2~24.04.1 arm64 [installed,local]
 libgcc-s1/now 14.2.0-4ubuntu2~24.04.1 arm64 [installed,local]
@@ -722,7 +722,7 @@ liblua5.4-0/now 5.4.6-3build2 arm64 [installed,local]
 liblz4-1/now 1.9.4-1build1.1 arm64 [installed,local]
 liblzma5/now 5.6.1+really5.4.5-1ubuntu0.2 arm64 [installed,local]
 libmd0/now 1.1.0-2build1.1 arm64 [installed,local]
-libmount1/now 2.39.3-9ubuntu6.4 arm64 [installed,local]
+libmount1/now 2.39.3-9ubuntu6.5 arm64 [installed,local]
 libmpc3/now 1.3.1-1build1.1 arm64 [installed,local]
 libmpfr6/now 4.2.1-1build1.1 arm64 [installed,local]
 libncursesw6/now 6.4+20240113-1ubuntu2 arm64 [installed,local]
@@ -766,7 +766,7 @@ libsepol2/now 3.5-2build1 arm64 [installed,local]
 libsframe1/now 2.42-4ubuntu2.8 arm64 [installed,local]
 libsharpyuv0/now 1.3.2-0.4build3 arm64 [installed,local]
 libsm6/now 2:1.2.3-1build3 arm64 [installed,local]
-libsmartcols1/now 2.39.3-9ubuntu6.4 arm64 [installed,local]
+libsmartcols1/now 2.39.3-9ubuntu6.5 arm64 [installed,local]
 libsqlite3-0/now 3.45.1-1ubuntu2.5 arm64 [installed,local]
 libss2/now 1.47.0-2.4~exp1ubuntu4.1 arm64 [installed,local]
 libssh-4/now 0.10.6-2ubuntu0.3 arm64 [installed,local]
@@ -789,7 +789,7 @@ libtsan2/now 14.2.0-4ubuntu2~24.04.1 arm64 [installed,local]
 libubsan1/now 14.2.0-4ubuntu2~24.04.1 arm64 [installed,local]
 libudev1/now 255.4-1ubuntu8.12 arm64 [installed,local]
 libunistring5/now 1.1-2build1.1 arm64 [installed,local]
-libuuid1/now 2.39.3-9ubuntu6.4 arm64 [installed,local]
+libuuid1/now 2.39.3-9ubuntu6.5 arm64 [installed,local]
 libwebp7/now 1.3.2-0.4build3 arm64 [installed,local]
 libx11-6/now 2:1.8.7-1build1 arm64 [installed,local]
 libx11-data/now 2:1.8.7-1build1 all [installed,local]
@@ -811,18 +811,18 @@ libxxhash0/now 0.8.2-2build1 arm64 [installed,local]
 libyaml-0-2/now 0.2.5-1build1 arm64 [installed,local]
 libzstd1/now 1.5.5+dfsg2-2build1.1 arm64 [installed,local]
 libzzip-0-13t64/now 0.13.72+dfsg.1-1.2build1 arm64 [installed,local]
-linux-libc-dev/now 6.8.0-101.101 arm64 [installed,local]
+linux-libc-dev/now 6.8.0-106.106 arm64 [installed,local]
 locales/now 2.39-0ubuntu8.7 all [installed,local]
 login/now 1:4.13+dfsg1-4ubuntu3.2 arm64 [installed,local]
 logsave/now 1.47.0-2.4~exp1ubuntu4.1 arm64 [installed,local]
 mawk/now 1.3.4.20240123-1build1 arm64 [installed,local]
 media-types/now 10.1.0 all [installed,local]
-mount/now 2.39.3-9ubuntu6.4 arm64 [installed,local]
+mount/now 2.39.3-9ubuntu6.5 arm64 [installed,local]
 nano-tiny/now 7.2-2ubuntu0.1 arm64 [installed,local]
 ncurses-base/now 6.4+20240113-1ubuntu2 all [installed,local]
 ncurses-bin/now 6.4+20240113-1ubuntu2 arm64 [installed,local]
 netbase/now 6.4 all [installed,local]
-openssh-client/now 1:9.6p1-3ubuntu13.14 arm64 [installed,local]
+openssh-client/now 1:9.6p1-3ubuntu13.15 arm64 [installed,local]
 openssl/now 3.0.13-0ubuntu3.7 arm64 [installed,local]
 pandoc-data/now 3.1.3-1 all [installed,local]
 pandoc/now 3.1.3+ds-2 arm64 [installed,local]
@@ -843,7 +843,7 @@ rpcsvc-proto/now 1.4.2-0ubuntu7 arm64 [installed,local]
 run-one/now 1.17-0ubuntu2 all [installed,local]
 sed/now 4.9-2build1 arm64 [installed,local]
 sensible-utils/now 0.0.22 all [installed,local]
-sudo/now 1.9.15p5-3ubuntu5.24.04.1 arm64 [installed,local]
+sudo/now 1.9.15p5-3ubuntu5.24.04.2 arm64 [installed,local]
 sysvinit-utils/now 3.08-6ubuntu3 arm64 [installed,local]
 t1utils/now 1.41-4build3 arm64 [installed,local]
 tar/now 1.35+dfsg-3build1 arm64 [installed,local]
@@ -868,7 +868,7 @@ unixodbc-dev/now 2.3.12-1ubuntu0.24.04.1 arm64 [installed,local]
 unixodbc/now 2.3.12-1ubuntu0.24.04.1 arm64 [installed,local]
 unminimize/now 0.2.1 arm64 [installed,local]
 unzip/now 6.0-28ubuntu4.1 arm64 [installed,local]
-util-linux/now 2.39.3-9ubuntu6.4 arm64 [installed,local]
+util-linux/now 2.39.3-9ubuntu6.5 arm64 [installed,local]
 vim-common/now 2:9.1.0016-1ubuntu7.9 all [installed,local]
 vim-tiny/now 2:9.1.0016-1ubuntu7.9 arm64 [installed,local]
 wget/now 1.21.4-1ubuntu4.1 arm64 [installed,local]
@@ -957,7 +957,7 @@ forecast      "forecast"      "9.0.1"
 fracdiff      "fracdiff"      "1.5-3"
 fs            "fs"            "1.6.6"
 furrr         "furrr"         "0.3.1"
-future        "future"        "1.69.0"
+future        "future"        "1.70.0"
 future.apply  "future.apply"  "1.20.2"
 gargle        "gargle"        "1.6.1"
 generics      "generics"      "0.1.4"
@@ -965,7 +965,7 @@ gert          "gert"          "2.3.1"
 ggplot2       "ggplot2"       "4.0.2"
 gh            "gh"            "1.5.0"
 gitcreds      "gitcreds"      "0.1.2"
-globals       "globals"       "0.19.0"
+globals       "globals"       "0.19.1"
 glue          "glue"          "1.8.0"
 googledrive   "googledrive"   "2.1.2"
 googlesheets4 "googlesheets4" "1.1.2"
@@ -1040,7 +1040,7 @@ praise        "praise"        "1.0.0"
 prettyunits   "prettyunits"   "1.2.0"
 pROC          "pROC"          "1.19.0.1"
 processx      "processx"      "3.8.6"
-prodlim       "prodlim"       "2025.04.28"
+prodlim       "prodlim"       "2026.03.11"
 profvis       "profvis"       "0.4.0"
 progress      "progress"      "1.2.3"
 progressr     "progressr"     "0.18.0"
