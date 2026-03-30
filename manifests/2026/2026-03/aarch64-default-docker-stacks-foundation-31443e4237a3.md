@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-03-25T01:26:31Z
+- Build timestamp: 2026-03-30T04:04:03Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:31443e4237a3`
 - Docker image size: 691MB
 - Git commit SHA: [31443e4237a3a52ed598f5ff05c43bcf834ac014](https://github.com/mathbunnyru/docker-stacks/commit/31443e4237a3a52ed598f5ff05c43bcf834ac014)
@@ -58,7 +58,7 @@ Python 3.13.12
                           /home/jovyan/.conda/envs
     temporary directory : /tmp
                platform : linux-aarch64
-             user-agent : conda/26.1.1 requests/2.32.5 CPython/3.13.12 Linux/6.14.0-1017-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
+             user-agent : conda/26.1.1 requests/2.33.0 CPython/3.13.12 Linux/6.14.0-1017-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -129,7 +129,7 @@ List of packages in environment: "/opt/conda"
   libcurl                  8.19.0        hc57f145_0            conda-forge
   libedit                  3.1.20250104  pl5321h976ea20_0      conda-forge
   libev                    4.33          h31becfc_2            conda-forge
-  libexpat                 2.7.4         hfae3067_0            conda-forge
+  libexpat                 2.7.5         hfae3067_0            conda-forge
   libffi                   3.5.2         h376a255_0            conda-forge
   libgcc                   15.2.0        h8acb6b2_18           conda-forge
   libgcc-ng                15.2.0        he9431aa_18           conda-forge
@@ -170,7 +170,7 @@ List of packages in environment: "/opt/conda"
   readline                 8.3           hb682ff5_0            conda-forge
   reproc                   14.2.5.post0  h86ecc28_0            conda-forge
   reproc-cpp               14.2.5.post0  h5ad3122_0            conda-forge
-  requests                 2.32.5        pyhcf101f3_1          conda-forge
+  requests                 2.33.0        pyhcf101f3_0          conda-forge
   ruamel.yaml              0.18.17       py313h62ef0ea_2       conda-forge
   ruamel.yaml.clib         0.2.15        py313h62ef0ea_1       conda-forge
   setuptools               82.0.1        pyh332efcf_0          conda-forge

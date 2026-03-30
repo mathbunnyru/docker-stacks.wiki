@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-03-25T01:38:02Z
+- Build timestamp: 2026-03-30T04:15:21Z
 - Docker image: `quay.io/mathbunnyru/r-notebook:31443e4237a3`
 - Docker image size: 5.27GB
 - Git commit SHA: [31443e4237a3a52ed598f5ff05c43bcf834ac014](https://github.com/mathbunnyru/docker-stacks/commit/31443e4237a3a52ed598f5ff05c43bcf834ac014)
@@ -45,7 +45,7 @@ Python 3.13.12
        virtual packages : __archspec=1=zen2
                           __conda=26.1.1=0
                           __glibc=2.39=0
-                          __linux=6.14.0=0
+                          __linux=6.17.0=0
                           __unix=0=0
        base environment : /opt/conda  (writable)
       conda av data dir : /opt/conda/etc/conda
@@ -58,7 +58,7 @@ Python 3.13.12
                           /home/jovyan/.conda/envs
     temporary directory : /tmp
                platform : linux-64
-             user-agent : conda/26.1.1 requests/2.32.5 CPython/3.13.12 Linux/6.14.0-1017-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
+             user-agent : conda/26.1.1 requests/2.33.0 CPython/3.13.12 Linux/6.17.0-1008-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -79,7 +79,7 @@ Python 3.13.12
       user config files : /home/jovyan/.mambarc
  populated config files : /opt/conda/.condarc
        virtual packages : __unix=0=0
-                          __linux=6.14.0=0
+                          __linux=6.17.0=0
                           __glibc=2.39=0
                           __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
@@ -172,13 +172,13 @@ List of packages in environment: "/opt/conda"
   importlib-metadata             8.8.0         pyhcf101f3_0          conda-forge
   importlib_resources            6.5.2         pyhd8ed1ab_0          conda-forge
   ipykernel                      7.2.0         pyha191276_1          conda-forge
-  ipython                        9.11.0        pyhecfbec7_0          conda-forge
+  ipython                        9.12.0        pyhecfbec7_0          conda-forge
   ipython_genutils               0.2.0         pyhd8ed1ab_2          conda-forge
   ipython_pygments_lexers        1.1.1         pyhd8ed1ab_0          conda-forge
   isoduration                    20.11.0       pyhd8ed1ab_1          conda-forge
   jedi                           0.19.2        pyhd8ed1ab_1          conda-forge
   jinja2                         3.1.6         pyhcf101f3_1          conda-forge
-  json5                          0.13.0        pyhd8ed1ab_0          conda-forge
+  json5                          0.14.0        pyhd8ed1ab_0          conda-forge
   jsonpatch                      1.33          pyhd8ed1ab_1          conda-forge
   jsonpointer                    3.1.1         pyhcf101f3_0          conda-forge
   jsonschema                     4.26.0        pyhcf101f3_0          conda-forge
@@ -190,8 +190,8 @@ List of packages in environment: "/opt/conda"
   jupyter_events                 0.12.0        pyhe01879c_0          conda-forge
   jupyter_server                 2.17.0        pyhcf101f3_0          conda-forge
   jupyter_server_terminals       0.5.4         pyhcf101f3_0          conda-forge
-  jupyterhub-base                5.4.3         pyhc90fa1f_0          conda-forge
-  jupyterhub-singleuser          5.4.3         h22fd4b0_0            conda-forge
+  jupyterhub-base                5.4.4         pyhc90fa1f_0          conda-forge
+  jupyterhub-singleuser          5.4.4         h942873f_0            conda-forge
   jupyterlab                     4.5.6         pyhd8ed1ab_0          conda-forge
   jupyterlab_pygments            0.3.0         pyhd8ed1ab_2          conda-forge
   jupyterlab_server              2.28.0        pyhcf101f3_0          conda-forge
@@ -202,13 +202,13 @@ List of packages in environment: "/opt/conda"
   ld_impl_linux-64               2.45.1        default_hbd61a6d_102  conda-forge
   lerc                           4.1.0         hdb68285_0            conda-forge
   libarchive                     3.8.6         gpl_hc2c16d8_100      conda-forge
-  libblas                        3.11.0        5_h4a7cf45_openblas   conda-forge
-  libcblas                       3.11.0        5_h0358290_openblas   conda-forge
+  libblas                        3.11.0        6_h4a7cf45_openblas   conda-forge
+  libcblas                       3.11.0        6_h0358290_openblas   conda-forge
   libcurl                        8.19.0        hcf29cc6_0            conda-forge
   libdeflate                     1.25          h17f619e_0            conda-forge
   libedit                        3.1.20250104  pl5321h7949ede_0      conda-forge
   libev                          4.33          hd590300_2            conda-forge
-  libexpat                       2.7.4         hecca717_0            conda-forge
+  libexpat                       2.7.5         hecca717_0            conda-forge
   libffi                         3.5.2         h3435931_0            conda-forge
   libfreetype                    2.14.3        ha770c72_0            conda-forge
   libfreetype6                   2.14.3        h73754d4_0            conda-forge
@@ -223,15 +223,15 @@ List of packages in environment: "/opt/conda"
   libgomp                        15.2.0        he0feb66_18           conda-forge
   libiconv                       1.18          h3b78370_2            conda-forge
   libjpeg-turbo                  3.1.2         hb03c661_0            conda-forge
-  liblapack                      3.11.0        5_h47877c9_openblas   conda-forge
+  liblapack                      3.11.0        6_h47877c9_openblas   conda-forge
   liblzma                        5.8.2         hb03c661_0            conda-forge
   libmamba                       2.5.0         hd28c85e_0            conda-forge
   libmamba-spdlog                2.5.0         h12fcf84_0            conda-forge
   libmambapy                     2.5.0         py313h4616538_0       conda-forge
   libmpdec                       4.0.0         hb03c661_1            conda-forge
   libnghttp2                     1.68.1        h877daf1_0            conda-forge
-  libopenblas                    0.3.30        pthreads_h94d23a6_4   conda-forge
-  libpng                         1.6.55        h421ea60_0            conda-forge
+  libopenblas                    0.3.32        pthreads_h94d23a6_0   conda-forge
+  libpng                         1.6.56        h421ea60_0            conda-forge
   libsanitizer                   15.2.0        h90f66d4_18           conda-forge
   libsodium                      1.0.21        h280c20c_3            conda-forge
   libsolv                        0.7.36        h9463b59_0            conda-forge
@@ -293,7 +293,7 @@ List of packages in environment: "/opt/conda"
   pycparser                      2.22          pyh29332c3_1          conda-forge
   pydantic                       2.12.5        pyhcf101f3_1          conda-forge
   pydantic-core                  2.41.5        py313h843e2db_1       conda-forge
-  pygments                       2.19.2        pyhd8ed1ab_0          conda-forge
+  pygments                       2.20.0        pyhd8ed1ab_0          conda-forge
   pyjwt                          2.12.1        pyhcf101f3_0          conda-forge
   pysocks                        1.7.1         pyha55dd90_7          conda-forge
   python                         3.13.12       hc97d973_100_cp313    conda-forge
@@ -411,7 +411,7 @@ List of packages in environment: "/opt/conda"
   r-lubridate                    1.9.5         r45h54b55ab_0         conda-forge
   r-magrittr                     2.0.4         r45h54b55ab_0         conda-forge
   r-mass                         7.3_65        r45h54b55ab_0         conda-forge
-  r-matrix                       1.7_4         r45h0e4624f_1         conda-forge
+  r-matrix                       1.7_5         r45h0e4624f_0         conda-forge
   r-memoise                      2.0.1         r45hc72bb7e_4         conda-forge
   r-mime                         0.13          r45h54b55ab_1         conda-forge
   r-miniui                       0.1.2         r45hc72bb7e_1         conda-forge
@@ -420,7 +420,7 @@ List of packages in environment: "/opt/conda"
   r-modelmetrics                 1.2.2.2       r45h3697838_5         conda-forge
   r-modelr                       0.1.11        r45hc72bb7e_3         conda-forge
   r-munsell                      0.5.1         r45hc72bb7e_2         conda-forge
-  r-nlme                         3.1_168       r45heaba542_1         conda-forge
+  r-nlme                         3.1_169       r45heaba542_0         conda-forge
   r-nnet                         7.3_20        r45h54b55ab_1         conda-forge
   r-numderiv                     2016.8_1.1    r45hc72bb7e_7         conda-forge
   r-nycflights13                 1.0.2         r45h785f33e_5         conda-forge
@@ -473,10 +473,10 @@ List of packages in environment: "/opt/conda"
   r-reprex                       2.1.1         r45hc72bb7e_2         conda-forge
   r-reshape2                     1.4.5         r45h3697838_0         conda-forge
   r-rlang                        1.1.7         r45h3697838_0         conda-forge
-  r-rmarkdown                    2.30          r45hc72bb7e_0         conda-forge
+  r-rmarkdown                    2.31          r45hc72bb7e_0         conda-forge
   r-rodbc                        1.3_26.1      r45h54b55ab_0         conda-forge
   r-roxygen2                     7.3.3         r45h3697838_1         conda-forge
-  r-rpart                        4.1.24        r45h54b55ab_1         conda-forge
+  r-rpart                        4.1.27        r45h54b55ab_0         conda-forge
   r-rprojroot                    2.1.1         r45hc72bb7e_1         conda-forge
   r-rsample                      1.3.2         r45hc72bb7e_0         conda-forge
   r-rsqlite                      2.4.6         r45h3697838_0         conda-forge
@@ -492,7 +492,7 @@ List of packages in environment: "/opt/conda"
   r-shape                        1.4.6.1       r45ha770c72_2         conda-forge
   r-shiny                        1.13.0        r45h785f33e_0         conda-forge
   r-slider                       0.3.3         r45h3697838_0         conda-forge
-  r-sourcetools                  0.1.7_1       r45h3697838_3         conda-forge
+  r-sourcetools                  0.1.7_2       r45h3697838_0         conda-forge
   r-sparsevctrs                  0.3.6         r45h54b55ab_0         conda-forge
   r-squarem                      2026.1        r45hc72bb7e_0         conda-forge
   r-stringi                      1.8.7         r45h3d52c89_2         conda-forge
@@ -510,8 +510,8 @@ List of packages in environment: "/opt/conda"
   r-tidyverse                    2.0.0         r45h785f33e_3         conda-forge
   r-timechange                   0.4.0         r45h3697838_0         conda-forge
   r-timedate                     4052.112      r45hc72bb7e_0         conda-forge
-  r-tinytex                      0.58          r45hc72bb7e_0         conda-forge
-  r-tseries                      0.10_60       r45ha0a88a1_0         conda-forge
+  r-tinytex                      0.59          r45hc72bb7e_0         conda-forge
+  r-tseries                      0.10_61       r45ha0a88a1_0         conda-forge
   r-ttr                          0.24.4        r45h54b55ab_2         conda-forge
   r-tune                         2.0.1         r45hc72bb7e_0         conda-forge
   r-tzdb                         0.5.0         r45h3697838_2         conda-forge
@@ -529,7 +529,7 @@ List of packages in environment: "/opt/conda"
   r-withr                        3.0.2         r45hc72bb7e_1         conda-forge
   r-workflows                    1.3.0         r45hc72bb7e_1         conda-forge
   r-workflowsets                 1.1.1         r45h785f33e_1         conda-forge
-  r-xfun                         0.56          r45h3697838_0         conda-forge
+  r-xfun                         0.57          r45h3697838_0         conda-forge
   r-xml2                         1.5.2         r45he78afff_0         conda-forge
   r-xopen                        1.0.1         r45hc72bb7e_2         conda-forge
   r-xtable                       1.8_8         r45hc72bb7e_0         conda-forge
@@ -542,7 +542,7 @@ List of packages in environment: "/opt/conda"
   referencing                    0.37.0        pyhcf101f3_0          conda-forge
   reproc                         14.2.5.post0  hb9d3cd8_0            conda-forge
   reproc-cpp                     14.2.5.post0  h5888daf_0            conda-forge
-  requests                       2.32.5        pyhcf101f3_1          conda-forge
+  requests                       2.33.0        pyhcf101f3_0          conda-forge
   rfc3339-validator              0.1.4         pyhd8ed1ab_1          conda-forge
   rfc3986-validator              0.1.1         pyh9f0ad1d_0          conda-forge
   rfc3987-syntax                 1.1.0         pyhe01879c_1          conda-forge
@@ -564,7 +564,7 @@ List of packages in environment: "/opt/conda"
   tinycss2                       1.4.0         pyhd8ed1ab_0          conda-forge
   tk                             8.6.13        noxft_h366c992_103    conda-forge
   tktable                        2.10          h5a7a40f_8            conda-forge
-  tomli                          2.4.0         pyhcf101f3_0          conda-forge
+  tomli                          2.4.1         pyhcf101f3_0          conda-forge
   tornado                        6.5.5         py313h07c4f96_0       conda-forge
   tqdm                           4.67.3        pyh8f84b5b_0          conda-forge
   traitlets                      5.14.3        pyhd8ed1ab_1          conda-forge
@@ -1034,7 +1034,7 @@ lpSolve       "lpSolve"       "5.6.23"
 lubridate     "lubridate"     "1.9.5"
 magrittr      "magrittr"      "2.0.4"
 MASS          "MASS"          "7.3-65"
-Matrix        "Matrix"        "1.7-4"
+Matrix        "Matrix"        "1.7-5"
 memoise       "memoise"       "2.0.1"
 methods       "methods"       "4.5.3"
 mime          "mime"          "0.13"
@@ -1044,7 +1044,7 @@ modelenv      "modelenv"      "0.2.0"
 ModelMetrics  "ModelMetrics"  "1.2.2.2"
 modelr        "modelr"        "0.1.11"
 munsell       "munsell"       "0.5.1"
-nlme          "nlme"          "3.1-168"
+nlme          "nlme"          "3.1-169"
 nnet          "nnet"          "7.3-20"
 numDeriv      "numDeriv"      "2016.8-1.1"
 nycflights13  "nycflights13"  "1.0.2"
@@ -1098,10 +1098,10 @@ repr          "repr"          "1.1.7"
 reprex        "reprex"        "2.1.1"
 reshape2      "reshape2"      "1.4.5"
 rlang         "rlang"         "1.1.7"
-rmarkdown     "rmarkdown"     "2.30"
+rmarkdown     "rmarkdown"     "2.31"
 RODBC         "RODBC"         "1.3-26.1"
 roxygen2      "roxygen2"      "7.3.3"
-rpart         "rpart"         "4.1.24"
+rpart         "rpart"         "4.1.27"
 rprojroot     "rprojroot"     "2.1.1"
 rsample       "rsample"       "1.3.2"
 RSQLite       "RSQLite"       "2.4.6"
@@ -1117,7 +1117,7 @@ sfd           "sfd"           "0.1.0"
 shape         "shape"         "1.4.6.1"
 shiny         "shiny"         "1.13.0"
 slider        "slider"        "0.3.3"
-sourcetools   "sourcetools"   "0.1.7-1"
+sourcetools   "sourcetools"   "0.1.7-2"
 sparsevctrs   "sparsevctrs"   "0.3.6"
 splines       "splines"       "4.5.3"
 SQUAREM       "SQUAREM"       "2026.1"
@@ -1139,9 +1139,9 @@ tidyselect    "tidyselect"    "1.2.1"
 tidyverse     "tidyverse"     "2.0.0"
 timechange    "timechange"    "0.4.0"
 timeDate      "timeDate"      "4052.112"
-tinytex       "tinytex"       "0.58"
+tinytex       "tinytex"       "0.59"
 tools         "tools"         "4.5.3"
-tseries       "tseries"       "0.10-60"
+tseries       "tseries"       "0.10-61"
 TTR           "TTR"           "0.24.4"
 tune          "tune"          "2.0.1"
 tzdb          "tzdb"          "0.5.0"
@@ -1160,7 +1160,7 @@ whisker       "whisker"       "0.4.1"
 withr         "withr"         "3.0.2"
 workflows     "workflows"     "1.3.0"
 workflowsets  "workflowsets"  "1.1.1"
-xfun          "xfun"          "0.56"
+xfun          "xfun"          "0.57"
 xml2          "xml2"          "1.5.2"
 xopen         "xopen"         "1.0.1"
 xtable        "xtable"        "1.8-8"

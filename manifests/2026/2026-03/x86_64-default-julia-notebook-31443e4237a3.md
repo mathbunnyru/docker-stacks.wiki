@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-03-25T01:45:03Z
+- Build timestamp: 2026-03-30T04:22:30Z
 - Docker image: `quay.io/mathbunnyru/julia-notebook:31443e4237a3`
 - Docker image size: 4.33GB
 - Git commit SHA: [31443e4237a3a52ed598f5ff05c43bcf834ac014](https://github.com/mathbunnyru/docker-stacks/commit/31443e4237a3a52ed598f5ff05c43bcf834ac014)
@@ -42,10 +42,10 @@ Python 3.13.12
     conda-build version : not installed
          python version : 3.13.12.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=zen2
+       virtual packages : __archspec=1=icelake
                           __conda=26.1.1=0
                           __glibc=2.39=0
-                          __linux=6.14.0=0
+                          __linux=6.17.0=0
                           __unix=0=0
        base environment : /opt/conda  (writable)
       conda av data dir : /opt/conda/etc/conda
@@ -58,7 +58,7 @@ Python 3.13.12
                           /home/jovyan/.conda/envs
     temporary directory : /tmp
                platform : linux-64
-             user-agent : conda/26.1.1 requests/2.32.5 CPython/3.13.12 Linux/6.14.0-1017-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
+             user-agent : conda/26.1.1 requests/2.33.0 CPython/3.13.12 Linux/6.17.0-1008-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -79,9 +79,9 @@ Python 3.13.12
       user config files : /home/jovyan/.mambarc
  populated config files : /opt/conda/.condarc
        virtual packages : __unix=0=0
-                          __linux=6.14.0=0
+                          __linux=6.17.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v3
+                          __archspec=1=x86_64_v4
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -98,7 +98,7 @@ List of packages in environment: "/opt/conda"
   _openmp_mutex                  4.5           20_gnu                conda-forge
   _python_abi3_support           1.0           hd8ed1ab_2            conda-forge
   aiohappyeyeballs               2.6.1         pyhd8ed1ab_0          conda-forge
-  aiohttp                        3.13.3        py313hd6074c6_0       conda-forge
+  aiohttp                        3.13.4        py313hd6074c6_0       conda-forge
   aiosignal                      1.4.0         pyhd8ed1ab_0          conda-forge
   alembic                        1.18.4        pyhcf101f3_0          conda-forge
   annotated-types                0.7.0         pyhd8ed1ab_1          conda-forge
@@ -157,13 +157,13 @@ List of packages in environment: "/opt/conda"
   importlib-metadata             8.8.0         pyhcf101f3_0          conda-forge
   importlib_resources            6.5.2         pyhd8ed1ab_0          conda-forge
   ipykernel                      7.2.0         pyha191276_1          conda-forge
-  ipython                        9.11.0        pyhecfbec7_0          conda-forge
+  ipython                        9.12.0        pyhecfbec7_0          conda-forge
   ipython_genutils               0.2.0         pyhd8ed1ab_2          conda-forge
   ipython_pygments_lexers        1.1.1         pyhd8ed1ab_0          conda-forge
   isoduration                    20.11.0       pyhd8ed1ab_1          conda-forge
   jedi                           0.19.2        pyhd8ed1ab_1          conda-forge
   jinja2                         3.1.6         pyhcf101f3_1          conda-forge
-  json5                          0.13.0        pyhd8ed1ab_0          conda-forge
+  json5                          0.14.0        pyhd8ed1ab_0          conda-forge
   jsonpatch                      1.33          pyhd8ed1ab_1          conda-forge
   jsonpointer                    3.1.1         pyhcf101f3_0          conda-forge
   jsonschema                     4.26.0        pyhcf101f3_0          conda-forge
@@ -177,8 +177,8 @@ List of packages in environment: "/opt/conda"
   jupyter_events                 0.12.0        pyhe01879c_0          conda-forge
   jupyter_server                 2.17.0        pyhcf101f3_0          conda-forge
   jupyter_server_terminals       0.5.4         pyhcf101f3_0          conda-forge
-  jupyterhub-base                5.4.3         pyhc90fa1f_0          conda-forge
-  jupyterhub-singleuser          5.4.3         h22fd4b0_0            conda-forge
+  jupyterhub-base                5.4.4         pyhc90fa1f_0          conda-forge
+  jupyterhub-singleuser          5.4.4         h942873f_0            conda-forge
   jupyterlab                     4.5.6         pyhd8ed1ab_0          conda-forge
   jupyterlab_pygments            0.3.0         pyhd8ed1ab_2          conda-forge
   jupyterlab_server              2.28.0        pyhcf101f3_0          conda-forge
@@ -190,7 +190,7 @@ List of packages in environment: "/opt/conda"
   libcurl                        8.19.0        hcf29cc6_0            conda-forge
   libedit                        3.1.20250104  pl5321h7949ede_0      conda-forge
   libev                          4.33          hd590300_2            conda-forge
-  libexpat                       2.7.4         hecca717_0            conda-forge
+  libexpat                       2.7.5         hecca717_0            conda-forge
   libffi                         3.5.2         h3435931_0            conda-forge
   libgcc                         15.2.0        he0feb66_18           conda-forge
   libgcc-ng                      15.2.0        h69a702a_18           conda-forge
@@ -252,7 +252,7 @@ List of packages in environment: "/opt/conda"
   pycparser                      2.22          pyh29332c3_1          conda-forge
   pydantic                       2.12.5        pyhcf101f3_1          conda-forge
   pydantic-core                  2.41.5        py313h843e2db_1       conda-forge
-  pygments                       2.19.2        pyhd8ed1ab_0          conda-forge
+  pygments                       2.20.0        pyhd8ed1ab_0          conda-forge
   pyjwt                          2.12.1        pyhcf101f3_0          conda-forge
   pysocks                        1.7.1         pyha55dd90_7          conda-forge
   python                         3.13.12       hc97d973_100_cp313    conda-forge
@@ -268,7 +268,7 @@ List of packages in environment: "/opt/conda"
   referencing                    0.37.0        pyhcf101f3_0          conda-forge
   reproc                         14.2.5.post0  hb9d3cd8_0            conda-forge
   reproc-cpp                     14.2.5.post0  h5888daf_0            conda-forge
-  requests                       2.32.5        pyhcf101f3_1          conda-forge
+  requests                       2.33.0        pyhcf101f3_0          conda-forge
   rfc3339-validator              0.1.4         pyhd8ed1ab_1          conda-forge
   rfc3986-validator              0.1.1         pyh9f0ad1d_0          conda-forge
   rfc3987-syntax                 1.1.0         pyhe01879c_1          conda-forge
@@ -288,7 +288,7 @@ List of packages in environment: "/opt/conda"
   terminado                      0.18.1        pyhc90fa1f_1          conda-forge
   tinycss2                       1.4.0         pyhd8ed1ab_0          conda-forge
   tk                             8.6.13        noxft_h366c992_103    conda-forge
-  tomli                          2.4.0         pyhcf101f3_0          conda-forge
+  tomli                          2.4.1         pyhcf101f3_0          conda-forge
   tornado                        6.5.5         py313h07c4f96_0       conda-forge
   tqdm                           4.67.3        pyh8f84b5b_0          conda-forge
   traitlets                      5.14.3        pyhd8ed1ab_1          conda-forge
@@ -549,9 +549,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 4 × AMD EPYC 7763 64-Core Processor
+  CPU: 4 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
   WORD_SIZE: 64
-  LLVM: libLLVM-18.1.7 (ORCJIT, znver3)
+  LLVM: libLLVM-18.1.7 (ORCJIT, icelake-server)
   GC: Built with stock GC
 Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
 Environment:

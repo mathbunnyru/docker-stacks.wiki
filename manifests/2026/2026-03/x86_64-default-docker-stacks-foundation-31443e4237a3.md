@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-03-25T01:26:18Z
+- Build timestamp: 2026-03-30T04:03:41Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:31443e4237a3`
 - Docker image size: 665MB
 - Git commit SHA: [31443e4237a3a52ed598f5ff05c43bcf834ac014](https://github.com/mathbunnyru/docker-stacks/commit/31443e4237a3a52ed598f5ff05c43bcf834ac014)
@@ -45,7 +45,7 @@ Python 3.13.12
        virtual packages : __archspec=1=zen2
                           __conda=26.1.1=0
                           __glibc=2.39=0
-                          __linux=6.14.0=0
+                          __linux=6.17.0=0
                           __unix=0=0
        base environment : /opt/conda  (writable)
       conda av data dir : /opt/conda/etc/conda
@@ -58,7 +58,7 @@ Python 3.13.12
                           /home/jovyan/.conda/envs
     temporary directory : /tmp
                platform : linux-64
-             user-agent : conda/26.1.1 requests/2.32.5 CPython/3.13.12 Linux/6.14.0-1017-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
+             user-agent : conda/26.1.1 requests/2.33.0 CPython/3.13.12 Linux/6.17.0-1008-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -79,7 +79,7 @@ Python 3.13.12
       user config files : /home/jovyan/.mambarc
  populated config files : /opt/conda/.condarc
        virtual packages : __unix=0=0
-                          __linux=6.14.0=0
+                          __linux=6.17.0=0
                           __glibc=2.39=0
                           __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
@@ -129,7 +129,7 @@ List of packages in environment: "/opt/conda"
   libcurl                  8.19.0        hcf29cc6_0            conda-forge
   libedit                  3.1.20250104  pl5321h7949ede_0      conda-forge
   libev                    4.33          hd590300_2            conda-forge
-  libexpat                 2.7.4         hecca717_0            conda-forge
+  libexpat                 2.7.5         hecca717_0            conda-forge
   libffi                   3.5.2         h3435931_0            conda-forge
   libgcc                   15.2.0        he0feb66_18           conda-forge
   libgcc-ng                15.2.0        h69a702a_18           conda-forge
@@ -170,7 +170,7 @@ List of packages in environment: "/opt/conda"
   readline                 8.3           h853b02a_0            conda-forge
   reproc                   14.2.5.post0  hb9d3cd8_0            conda-forge
   reproc-cpp               14.2.5.post0  h5888daf_0            conda-forge
-  requests                 2.32.5        pyhcf101f3_1          conda-forge
+  requests                 2.33.0        pyhcf101f3_0          conda-forge
   ruamel.yaml              0.18.17       py313h54dd161_2       conda-forge
   ruamel.yaml.clib         0.2.15        py313h54dd161_1       conda-forge
   setuptools               82.0.1        pyh332efcf_0          conda-forge

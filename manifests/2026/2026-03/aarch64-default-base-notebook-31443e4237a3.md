@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-03-25T01:28:56Z
+- Build timestamp: 2026-03-30T04:06:28Z
 - Docker image: `quay.io/mathbunnyru/base-notebook:31443e4237a3`
 - Docker image size: 1.46GB
 - Git commit SHA: [31443e4237a3a52ed598f5ff05c43bcf834ac014](https://github.com/mathbunnyru/docker-stacks/commit/31443e4237a3a52ed598f5ff05c43bcf834ac014)
@@ -58,7 +58,7 @@ Python 3.13.12
                           /home/jovyan/.conda/envs
     temporary directory : /tmp
                platform : linux-aarch64
-             user-agent : conda/26.1.1 requests/2.32.5 CPython/3.13.12 Linux/6.14.0-1017-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
+             user-agent : conda/26.1.1 requests/2.33.0 CPython/3.13.12 Linux/6.14.0-1017-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -153,13 +153,13 @@ List of packages in environment: "/opt/conda"
   importlib-metadata             8.8.0         pyhcf101f3_0          conda-forge
   importlib_resources            6.5.2         pyhd8ed1ab_0          conda-forge
   ipykernel                      7.2.0         pyha191276_1          conda-forge
-  ipython                        9.11.0        pyhecfbec7_0          conda-forge
+  ipython                        9.12.0        pyhecfbec7_0          conda-forge
   ipython_genutils               0.2.0         pyhd8ed1ab_2          conda-forge
   ipython_pygments_lexers        1.1.1         pyhd8ed1ab_0          conda-forge
   isoduration                    20.11.0       pyhd8ed1ab_1          conda-forge
   jedi                           0.19.2        pyhd8ed1ab_1          conda-forge
   jinja2                         3.1.6         pyhcf101f3_1          conda-forge
-  json5                          0.13.0        pyhd8ed1ab_0          conda-forge
+  json5                          0.14.0        pyhd8ed1ab_0          conda-forge
   jsonpatch                      1.33          pyhd8ed1ab_1          conda-forge
   jsonpointer                    3.1.1         pyhcf101f3_0          conda-forge
   jsonschema                     4.26.0        pyhcf101f3_0          conda-forge
@@ -171,8 +171,8 @@ List of packages in environment: "/opt/conda"
   jupyter_events                 0.12.0        pyhe01879c_0          conda-forge
   jupyter_server                 2.17.0        pyhcf101f3_0          conda-forge
   jupyter_server_terminals       0.5.4         pyhcf101f3_0          conda-forge
-  jupyterhub-base                5.4.3         pyhc90fa1f_0          conda-forge
-  jupyterhub-singleuser          5.4.3         h22fd4b0_0            conda-forge
+  jupyterhub-base                5.4.4         pyhc90fa1f_0          conda-forge
+  jupyterhub-singleuser          5.4.4         h942873f_0            conda-forge
   jupyterlab                     4.5.6         pyhd8ed1ab_0          conda-forge
   jupyterlab_pygments            0.3.0         pyhd8ed1ab_2          conda-forge
   jupyterlab_server              2.28.0        pyhcf101f3_0          conda-forge
@@ -184,7 +184,7 @@ List of packages in environment: "/opt/conda"
   libcurl                        8.19.0        hc57f145_0            conda-forge
   libedit                        3.1.20250104  pl5321h976ea20_0      conda-forge
   libev                          4.33          h31becfc_2            conda-forge
-  libexpat                       2.7.4         hfae3067_0            conda-forge
+  libexpat                       2.7.5         hfae3067_0            conda-forge
   libffi                         3.5.2         h376a255_0            conda-forge
   libgcc                         15.2.0        h8acb6b2_18           conda-forge
   libgcc-ng                      15.2.0        he9431aa_18           conda-forge
@@ -244,7 +244,7 @@ List of packages in environment: "/opt/conda"
   pycparser                      2.22          pyh29332c3_1          conda-forge
   pydantic                       2.12.5        pyhcf101f3_1          conda-forge
   pydantic-core                  2.41.5        py313h5e7b836_1       conda-forge
-  pygments                       2.19.2        pyhd8ed1ab_0          conda-forge
+  pygments                       2.20.0        pyhd8ed1ab_0          conda-forge
   pyjwt                          2.12.1        pyhcf101f3_0          conda-forge
   pysocks                        1.7.1         pyha55dd90_7          conda-forge
   python                         3.13.12       h4c0d347_100_cp313    conda-forge
@@ -260,7 +260,7 @@ List of packages in environment: "/opt/conda"
   referencing                    0.37.0        pyhcf101f3_0          conda-forge
   reproc                         14.2.5.post0  h86ecc28_0            conda-forge
   reproc-cpp                     14.2.5.post0  h5ad3122_0            conda-forge
-  requests                       2.32.5        pyhcf101f3_1          conda-forge
+  requests                       2.33.0        pyhcf101f3_0          conda-forge
   rfc3339-validator              0.1.4         pyhd8ed1ab_1          conda-forge
   rfc3986-validator              0.1.1         pyh9f0ad1d_0          conda-forge
   rfc3987-syntax                 1.1.0         pyhe01879c_1          conda-forge
@@ -279,7 +279,7 @@ List of packages in environment: "/opt/conda"
   terminado                      0.18.1        pyhc90fa1f_1          conda-forge
   tinycss2                       1.4.0         pyhd8ed1ab_0          conda-forge
   tk                             8.6.13        noxft_h0dc03b3_103    conda-forge
-  tomli                          2.4.0         pyhcf101f3_0          conda-forge
+  tomli                          2.4.1         pyhcf101f3_0          conda-forge
   tornado                        6.5.5         py313he149459_0       conda-forge
   tqdm                           4.67.3        pyh8f84b5b_0          conda-forge
   traitlets                      5.14.3        pyhd8ed1ab_1          conda-forge
