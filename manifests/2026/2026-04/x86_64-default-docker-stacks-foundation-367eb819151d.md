@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-04-12T21:14:38Z
+- Build timestamp: 2026-04-13T04:09:13Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:367eb819151d`
 - Docker image size: 659MB
 - Git commit SHA: [367eb819151d0e3f7303eac5f0d2b71630827a7b](https://github.com/mathbunnyru/docker-stacks/commit/367eb819151d0e3f7303eac5f0d2b71630827a7b)
@@ -26,7 +26,7 @@ Python 3.13.13
     conda-build version : not installed
          python version : 3.13.13.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=icelake
+       virtual packages : __archspec=1=zen2
                           __conda=26.3.2=0
                           __glibc=2.39=0
                           __linux=6.17.0=0
@@ -65,7 +65,7 @@ Python 3.13.13
        virtual packages : __unix=0=0
                           __linux=6.17.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
