@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-04-13T04:09:13Z
+- Build timestamp: 2026-04-20T04:09:06Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:367eb819151d`
-- Docker image size: 659MB
+- Docker image size: 649MB
 - Git commit SHA: [367eb819151d0e3f7303eac5f0d2b71630827a7b](https://github.com/mathbunnyru/docker-stacks/commit/367eb819151d0e3f7303eac5f0d2b71630827a7b)
 - Git commit message:
 
@@ -54,7 +54,7 @@ Python 3.13.13
        libmamba version : 2.5.0
           mamba version : 2.5.0
            curl version : libcurl/8.19.0 OpenSSL/3.6.2 zlib/1.3.2 zstd/1.5.7 libssh2/1.11.1 nghttp2/1.68.1 mit-krb5/1.22.2
-     libarchive version : libarchive 3.8.6 zlib/1.3.2 liblzma/5.8.3 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.5 libb2/bundled
+     libarchive version : libarchive 3.8.7 zlib/1.3.2 liblzma/5.8.3 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.6 libb2/bundled
        envs directories : /opt/conda/envs
           package cache : /opt/conda/pkgs
                           /home/jovyan/.mamba/pkgs
@@ -109,7 +109,7 @@ List of packages in environment: "/opt/conda"
   keyutils                 1.6.3         hb9d3cd8_0            conda-forge
   krb5                     1.22.2        ha1258a1_0            conda-forge
   ld_impl_linux-64         2.45.1        default_hbd61a6d_102  conda-forge
-  libarchive               3.8.6         gpl_hc2c16d8_100      conda-forge
+  libarchive               3.8.7         gpl_hc2c16d8_100      conda-forge
   libcurl                  8.19.0        hcf29cc6_0            conda-forge
   libedit                  3.1.20250104  pl5321h7949ede_0      conda-forge
   libev                    4.33          hd590300_2            conda-forge
@@ -130,8 +130,8 @@ List of packages in environment: "/opt/conda"
   libssh2                  1.11.1        hcf80075_0            conda-forge
   libstdcxx                15.2.0        h934c35e_18           conda-forge
   libuuid                  2.42          h5347b49_0            conda-forge
-  libxml2                  2.15.2        he237659_0            conda-forge
-  libxml2-16               2.15.2        hca6bf5a_0            conda-forge
+  libxml2                  2.15.3        h49c6c72_0            conda-forge
+  libxml2-16               2.15.3        hca6bf5a_0            conda-forge
   libzlib                  1.3.2         h25fd6f3_2            conda-forge
   lz4-c                    1.10.0        h5888daf_1            conda-forge
   lzo                      2.10          h280c20c_1002         conda-forge
@@ -141,7 +141,7 @@ List of packages in environment: "/opt/conda"
   ncurses                  6.5           h2d0b736_3            conda-forge
   nlohmann_json-abi        3.12.0        h0f90c79_1            conda-forge
   openssl                  3.6.2         h35e630c_0            conda-forge
-  packaging                26.0          pyhcf101f3_0          conda-forge
+  packaging                26.1          pyhc364b38_0          conda-forge
   pip                      26.0.1        pyh145f28c_0          conda-forge
   platformdirs             4.9.6         pyhcf101f3_0          conda-forge
   pluggy                   1.6.0         pyhf9edf01_1          conda-forge
@@ -152,8 +152,8 @@ List of packages in environment: "/opt/conda"
   python                   3.13.13       h6add32d_100_cp313    conda-forge
   python_abi               3.13          8_cp313               conda-forge
   readline                 8.3           h853b02a_0            conda-forge
-  reproc                   14.2.5.post0  hb9d3cd8_0            conda-forge
-  reproc-cpp               14.2.5.post0  h5888daf_0            conda-forge
+  reproc                   14.2.7.post0  hb03c661_0            conda-forge
+  reproc-cpp               14.2.7.post0  hecca717_0            conda-forge
   requests                 2.33.1        pyhcf101f3_0          conda-forge
   ruamel.yaml              0.18.17       py313h54dd161_2       conda-forge
   ruamel.yaml.clib         0.2.15        py313h54dd161_1       conda-forge
