@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-06-21T17:24:30Z
+- Build timestamp: 2026-06-22T04:57:19Z
 - Docker image: `quay.io/mathbunnyru/pytorch-notebook:91aceb0b50cd`
 - Docker image size: 13.1GB
 - Git commit SHA: [91aceb0b50cd35c8c914ce6cb56ed33eb10abf9a](https://github.com/mathbunnyru/docker-stacks/commit/91aceb0b50cd35c8c914ce6cb56ed33eb10abf9a)
@@ -334,12 +334,12 @@ List of packages in environment: "/opt/conda"
   markupsafe                        3.0.3         py313h3dea7bd_1          conda-forge
   matplotlib-base                   3.11.0        py313hd23ff06_0          conda-forge
   matplotlib-inline                 0.2.2         pyhd8ed1ab_0             conda-forge
-  menuinst                          2.5.0         py313h78bf25f_0          conda-forge
+  menuinst                          2.5.0         py313hd5f5364_1          conda-forge
   mistune                           3.2.1         pyhcf101f3_0             conda-forge
   mpc                               1.4.0         he0a73b1_0               conda-forge
   mpfr                              4.2.2         he0a73b1_0               conda-forge
   mpmath                            1.4.1         pyhd8ed1ab_0             conda-forge
-  msgpack-python                    1.2.0         py313h7037e92_0          conda-forge
+  msgpack-python                    1.2.1         py313h7037e92_0          conda-forge
   munkres                           1.1.4         pyhd8ed1ab_1             conda-forge
   narwhals                          2.22.1        pyhcf101f3_0             conda-forge
   nbclassic                         1.3.3         pyhcf101f3_0             conda-forge

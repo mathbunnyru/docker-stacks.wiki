@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-06-21T17:24:00Z
+- Build timestamp: 2026-06-22T04:57:08Z
 - Docker image: `quay.io/mathbunnyru/julia-notebook:91aceb0b50cd`
 - Docker image size: 4.51GB
 - Git commit SHA: [91aceb0b50cd35c8c914ce6cb56ed33eb10abf9a](https://github.com/mathbunnyru/docker-stacks/commit/91aceb0b50cd35c8c914ce6cb56ed33eb10abf9a)
@@ -211,9 +211,9 @@ List of packages in environment: "/opt/conda"
   mamba                          2.8.1         h2a4bdc6_0            conda-forge
   markupsafe                     3.0.3         py313hfa222a2_1       conda-forge
   matplotlib-inline              0.2.2         pyhd8ed1ab_0          conda-forge
-  menuinst                       2.5.0         py313hd81a959_0       conda-forge
+  menuinst                       2.5.0         py313h3193a41_1       conda-forge
   mistune                        3.2.1         pyhcf101f3_0          conda-forge
-  msgpack-python                 1.2.0         py313he6111f0_0       conda-forge
+  msgpack-python                 1.2.1         py313he6111f0_0       conda-forge
   multidict                      6.7.1         py313hd3a54cf_0       conda-forge
   nbclassic                      1.3.3         pyhcf101f3_0          conda-forge
   nbclient                       0.11.0        pyhd8ed1ab_0          conda-forge

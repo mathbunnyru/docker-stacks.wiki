@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-06-21T17:02:39Z
+- Build timestamp: 2026-06-22T04:35:46Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:91aceb0b50cd`
-- Docker image size: 757MB
+- Docker image size: 758MB
 - Git commit SHA: [91aceb0b50cd35c8c914ce6cb56ed33eb10abf9a](https://github.com/mathbunnyru/docker-stacks/commit/91aceb0b50cd35c8c914ce6cb56ed33eb10abf9a)
 - Git commit message:
 
@@ -160,8 +160,8 @@ List of packages in environment: "/opt/conda"
   lzo                      2.10          h280c20c_1002         conda-forge
   mamba                    2.8.1         h73a5c8a_0            conda-forge
   markupsafe               3.0.3         py313h3dea7bd_1       conda-forge
-  menuinst                 2.5.0         py313h78bf25f_0       conda-forge
-  msgpack-python           1.2.0         py313h7037e92_0       conda-forge
+  menuinst                 2.5.0         py313hd5f5364_1       conda-forge
+  msgpack-python           1.2.1         py313h7037e92_0       conda-forge
   ncurses                  6.6           hdb14827_0            conda-forge
   nlohmann_json-abi        3.12.0        h0f90c79_1            conda-forge
   openssl                  3.6.3         h35e630c_0            conda-forge
