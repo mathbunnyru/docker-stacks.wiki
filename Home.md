@@ -28,16 +28,16 @@ In the tables below, each line represents:
 
 ## 2026
 
-| Month                  |   Builds |   Images | Commits                                                                                            |
-|------------------------|----------|----------|----------------------------------------------------------------------------------------------------|
-| [`2026-07`](./2026-07) |        5 |      140 | [14](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-07-01&until=2026-07-31) |
-| [`2026-06`](./2026-06) |        8 |      224 | [33](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-06-01&until=2026-06-30) |
-| [`2026-05`](./2026-05) |        1 |       28 | [15](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-05-01&until=2026-05-31) |
-| [`2026-04`](./2026-04) |        7 |      196 | [8](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-04-01&until=2026-04-30)  |
-| [`2026-03`](./2026-03) |        6 |      168 | [14](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-03-01&until=2026-03-31) |
-| [`2026-02`](./2026-02) |        5 |      140 | [4](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-02-01&until=2026-02-28)  |
-| [`2026-01`](./2026-01) |        5 |      140 | [10](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-01-01&until=2026-01-31) |
-| **Total**              |       37 |     1036 | [98](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-01-01&until=2026-12-31) |
+| Month                  |   Builds |   Images | Commits                                                                                             |
+|------------------------|----------|----------|-----------------------------------------------------------------------------------------------------|
+| [`2026-07`](./2026-07) |        6 |      168 | [90](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-07-01&until=2026-07-31)  |
+| [`2026-06`](./2026-06) |        8 |      224 | [33](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-06-01&until=2026-06-30)  |
+| [`2026-05`](./2026-05) |        1 |       28 | [15](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-05-01&until=2026-05-31)  |
+| [`2026-04`](./2026-04) |        7 |      196 | [8](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-04-01&until=2026-04-30)   |
+| [`2026-03`](./2026-03) |        6 |      168 | [14](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-03-01&until=2026-03-31)  |
+| [`2026-02`](./2026-02) |        5 |      140 | [4](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-02-01&until=2026-02-28)   |
+| [`2026-01`](./2026-01) |        5 |      140 | [10](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-01-01&until=2026-01-31)  |
+| **Total**              |       38 |     1064 | [174](https://github.com/mathbunnyru/docker-stacks/commits/main/?since=2026-01-01&until=2026-12-31) |
 
 ## 2025
 
