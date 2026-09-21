@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-09-18T09:44:35Z
+- Build timestamp: 2026-09-21T03:21:19Z
 - Docker image: `quay.io/mathbunnyru/minimal-notebook:30e0560ea7c5`
 - Docker image size: 1.69GB
 - Git commit SHA: [30e0560ea7c558349f44b9ae8a4da294a127804c](https://github.com/mathbunnyru/docker-stacks/commit/30e0560ea7c558349f44b9ae8a4da294a127804c)
@@ -93,7 +93,7 @@ List of packages in environment: "/opt/conda"
   anyio                          4.15.1        pyh5ded981_1          conda-forge
   archspec                       0.2.5         pyhd8ed1ab_0          conda-forge
   argon2-cffi                    25.1.0        pyhd8ed1ab_0          conda-forge
-  argon2-cffi-bindings           26.1.0        py313h7b61869_1       conda-forge
+  argon2-cffi-bindings           26.1.0        py313hc935821_2       conda-forge
   arrow                          1.4.0         pyhcf101f3_0          conda-forge
   asttokens                      3.0.2         pyhd8ed1ab_0          conda-forge
   async-lru                      2.3.0         pyhcf101f3_0          conda-forge
@@ -129,7 +129,7 @@ List of packages in environment: "/opt/conda"
   cpp-expected                   1.3.1         hdc560ac_1            conda-forge
   cpython                        3.13.15       py313hd8ed1ab_103     conda-forge
   cryptography                   50.0.1        py311h9269228_1       conda-forge
-  debugpy                        1.8.21        py313h6aaf4cc_2       conda-forge
+  debugpy                        1.8.22        py313h6aaf4cc_0       conda-forge
   defusedxml                     0.7.1         pyhd8ed1ab_0          conda-forge
   distro                         1.9.0         pyhd8ed1ab_1          conda-forge
   executing                      2.2.1         pyhd8ed1ab_0          conda-forge
@@ -137,7 +137,7 @@ List of packages in environment: "/opt/conda"
   fqdn                           1.5.1         pyhd8ed1ab_1          conda-forge
   frozendict                     2.4.7         pyh851646a_2          conda-forge
   frozenlist                     1.8.0         py313hf71145f_0       conda-forge
-  greenlet                       3.5.5         py313h8b329d9_2       conda-forge
+  greenlet                       3.5.6         py313h6aaf4cc_0       conda-forge
   h11                            0.16.0        pyhcf101f3_1          conda-forge
   h2                             4.4.1         pyhcf101f3_0          conda-forge
   hpack                          4.2.0         pyhd8ed1ab_0          conda-forge
@@ -231,7 +231,7 @@ List of packages in environment: "/opt/conda"
   parso                          0.8.7         pyhcf101f3_0          conda-forge
   pexpect                        4.9.0         pyhd8ed1ab_1          conda-forge
   pip                            26.2.1        pyh145f28c_0          conda-forge
-  platformdirs                   4.11.8        pyh5ded981_0          conda-forge
+  platformdirs                   4.11.11       pyh5ded981_0          conda-forge
   pluggy                         1.6.0         pyhf9edf01_1          conda-forge
   prometheus_client              0.26.0        pyhd8ed1ab_0          conda-forge
   prompt-toolkit                 3.0.53        pyha770c72_0          conda-forge
@@ -247,7 +247,7 @@ List of packages in environment: "/opt/conda"
   pydantic                       2.13.5        pyhcf101f3_0          conda-forge
   pydantic-core                  2.46.5        py313h568d67c_1       conda-forge
   pygments                       2.21.0        pyhcf101f3_0          conda-forge
-  pyjwt                          2.13.0        pyhcf101f3_0          conda-forge
+  pyjwt                          2.14.0        pyh5ded981_0          conda-forge
   pyproject_hooks                1.2.0         pyhd8ed1ab_1          conda-forge
   pysocks                        1.7.1         pyha55dd90_7          conda-forge
   python                         3.13.15       hd0fdf85_103_cp313    conda-forge
@@ -260,7 +260,7 @@ List of packages in environment: "/opt/conda"
   python-tzdata                  2026.3        pyhd8ed1ab_0          conda-forge
   python_abi                     3.13          9_cp313               conda-forge
   pyyaml                         6.0.3         py313hd3a54cf_1       conda-forge
-  pyzmq                          27.2.0        py312hf76be75_1       conda-forge
+  pyzmq                          27.2.0        py312h08ee891_2       conda-forge
   readline                       8.3           ha7194a6_1            conda-forge
   referencing                    0.37.0        pyhcf101f3_0          conda-forge
   reproc                         14.2.8.post0  hfb11796_0            conda-forge
@@ -279,14 +279,14 @@ List of packages in environment: "/opt/conda"
   sniffio                        1.3.1         pyhd8ed1ab_2          conda-forge
   soupsieve                      2.9.2         pyhd8ed1ab_0          conda-forge
   spdlog                         1.17.0        hb3fff47_2            conda-forge
-  sqlalchemy                     2.0.52        py313hc37f9cf_0       conda-forge
+  sqlalchemy                     2.0.54        py313he745173_1       conda-forge
   stack_data                     0.6.3         pyhd8ed1ab_1          conda-forge
   terminado                      0.18.1        pyhc90fa1f_1          conda-forge
   tinycss2                       1.4.0         pyhd8ed1ab_0          conda-forge
   tk                             8.6.13        noxft_hf03c496_4      conda-forge
   tomli                          2.4.1         pyhcf101f3_0          conda-forge
   tomli-w                        1.2.0         pyhd8ed1ab_0          conda-forge
-  tornado                        6.5.8         py313hc935821_2       conda-forge
+  tornado                        6.5.10        py313hc935821_0       conda-forge
   tqdm                           4.70.1        pyhfa0c392_0          conda-forge
   traitlets                      5.16.1        pyhcf101f3_0          conda-forge
   truststore                     0.10.4        pyhcf101f3_0          conda-forge
@@ -298,7 +298,7 @@ List of packages in environment: "/opt/conda"
   unearth                        0.18.3        pyhd8ed1ab_0          conda-forge
   uri-template                   1.3.0         pyhd8ed1ab_1          conda-forge
   urllib3                        2.8.0         pyhd8ed1ab_0          conda-forge
-  wcwidth                        0.8.3         pyhcf101f3_0          conda-forge
+  wcwidth                        0.8.4         pyh5ded981_0          conda-forge
   webcolors                      25.10.0       pyhd8ed1ab_0          conda-forge
   webencodings                   0.5.1         pyhd8ed1ab_3          conda-forge
   websocket-client               1.9.2         pyh5ded981_1          conda-forge

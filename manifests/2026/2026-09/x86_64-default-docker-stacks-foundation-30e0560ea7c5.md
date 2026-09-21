@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-09-18T09:39:20Z
+- Build timestamp: 2026-09-21T03:16:04Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:30e0560ea7c5`
 - Docker image size: 514MB
 - Git commit SHA: [30e0560ea7c558349f44b9ae8a4da294a127804c](https://github.com/mathbunnyru/docker-stacks/commit/30e0560ea7c558349f44b9ae8a4da294a127804c)
@@ -163,7 +163,7 @@ List of packages in environment: "/opt/conda"
   openssl                  3.6.4         h781a0a9_0            conda-forge
   packaging                26.3          pyhc364b38_0          conda-forge
   pip                      26.2.1        pyh145f28c_0          conda-forge
-  platformdirs             4.11.8        pyh5ded981_0          conda-forge
+  platformdirs             4.11.11       pyh5ded981_0          conda-forge
   pluggy                   1.6.0         pyhf9edf01_1          conda-forge
   py-rattler               0.25.0        py310hefeb9ab_5       conda-forge
   pybind11-abi             11            hc364b38_1            conda-forge
