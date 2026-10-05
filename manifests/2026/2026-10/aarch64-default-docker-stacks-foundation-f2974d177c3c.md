@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-10-01T10:09:27Z
+- Build timestamp: 2026-10-05T10:03:26Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:f2974d177c3c`
 - Docker image size: 833MB
 - Git commit SHA: [f2974d177c3cc1d2afc1522e0461c9faa07eb8a2](https://github.com/mathbunnyru/docker-stacks/commit/f2974d177c3cc1d2afc1522e0461c9faa07eb8a2)
@@ -22,12 +22,12 @@ Python 3.13.15
      active environment : None
        user config file : /home/jovyan/.condarc
  populated config files : /opt/conda/.condarc
-          conda version : 26.7.3
+          conda version : 26.9.1
     conda-build version : not installed
          python version : 3.13.15.final.0
                  solver : libmamba (default)
        virtual packages : __archspec=1=neoverse_n2
-                          __conda=26.7.3=0
+                          __conda=26.9.1=0
                           __glibc=2.43=0
                           __linux=7.0.0=0
                           __unix=0=0
@@ -43,7 +43,7 @@ Python 3.13.15
                           /home/jovyan/.conda/envs
     temporary directory : /tmp
                platform : linux-aarch64
-             user-agent : conda/26.7.3 requests/2.34.2 CPython/3.13.15 Linux/7.0.0-1012-azure ubuntu/26.04.1 glibc/2.43 solver/libmamba conda-libmamba-solver/26.7.0 libmambapy/2.8.1
+             user-agent : conda/26.9.1 requests/2.34.2 CPython/3.13.15 Linux/7.0.0-1012-azure ubuntu/26.04.1 glibc/2.43 solver/libmamba conda-libmamba-solver/26.7.0 libmambapy/2.8.1
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -54,7 +54,7 @@ Python 3.13.15
 ```text
        libmamba version : 2.8.1
           mamba version : 2.8.1
-           curl version : libcurl/8.22.0 OpenSSL/3.6.4 zlib/1.3.2 zstd/1.5.7 libpsl/0.23.1 libssh2/1.11.1 nghttp2/1.68.1 mit-krb5/1.22.2
+           curl version : libcurl/8.22.0 OpenSSL/3.6.5 zlib/1.3.2 zstd/1.5.7 libpsl/0.23.1 libssh2/1.11.1 nghttp2/1.68.1 mit-krb5/1.22.2
      libarchive version : libarchive 3.8.9 zlib/1.3.2 liblzma/5.8.3 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.7 libb2/bundled
        envs directories : /opt/conda/envs
           package cache : /opt/conda/pkgs
@@ -84,7 +84,7 @@ List of packages in environment: "/opt/conda"
   _python_abi3_support     1.0           hd8ed1ab_3            conda-forge
   annotated-types          0.8.0         pyhd8ed1ab_0          conda-forge
   anyio                    4.15.1        pyh5ded981_1          conda-forge
-  archspec                 0.2.5         pyhd8ed1ab_0          conda-forge
+  archspec                 0.2.6         pyhd8ed1ab_0          conda-forge
   backports.zstd           1.7.0         py313h3c49aea_1       conda-forge
   boltons                  26.2.0        pyhd8ed1ab_0          conda-forge
   brotli-python            1.2.0         py313hde08967_4       conda-forge
@@ -96,7 +96,7 @@ List of packages in environment: "/opt/conda"
   certifi                  2026.7.22     pyhd8ed1ab_0          conda-forge
   charset-normalizer       3.5.1         pyhd8ed1ab_0          conda-forge
   colorama                 0.4.6         pyhd8ed1ab_1          conda-forge
-  conda                    26.7.3        py313hd74e570_0       conda-forge
+  conda                    26.9.1        py313hd74e570_0       conda-forge
   conda-index              0.13.0        pyh5ded981_0          conda-forge
   conda-libmamba-solver    26.7.0        pyhcf101f3_0          conda-forge
   conda-lockfiles          0.2.2         pyhd8ed1ab_0          conda-forge
@@ -143,7 +143,7 @@ List of packages in environment: "/opt/conda"
   libpsl                   0.23.1        hb8431ed_1            conda-forge
   libpython                3.13.15       hc71fabe_103_cp313    conda-forge
   libsolv                  0.7.40        h6e0bd25_0            conda-forge
-  libsqlite                3.53.4        h399dd60_1            conda-forge
+  libsqlite                3.53.4        hd26f1b6_102          conda-forge
   libssh2                  1.11.1        h7572e3e_1            conda-forge
   libstdcxx                16.2.0        hef695bb_7            conda-forge
   libuuid                  2.42.4        hd6fdeab_0            conda-forge
@@ -153,19 +153,19 @@ List of packages in environment: "/opt/conda"
   lz4-c                    1.10.0        hfb11796_2            conda-forge
   lzo                      2.10          h29ee22c_1003         conda-forge
   mamba                    2.8.1         h2a4bdc6_0            conda-forge
-  markupsafe               3.0.3         py313hfa222a2_1       conda-forge
+  markupsafe               3.0.4         py313h024482b_0       conda-forge
   menuinst                 2.5.2         pyhba3e0a1_3          conda-forge
   msgpack-python           1.2.3         py313hd336b04_0       conda-forge
   ncurses                  6.6           h2b6f883_1            conda-forge
   nlohmann_json-abi        3.12.0        h0f90c79_2            conda-forge
-  openssl                  3.6.4         he6ad1d5_0            conda-forge
+  openssl                  3.6.5         he6ad1d5_0            conda-forge
   packaging                26.3          pyhc364b38_0          conda-forge
   pip                      26.2.1        pyh145f28c_0          conda-forge
-  platformdirs             4.12.2        pyh5ded981_0          conda-forge
+  platformdirs             4.12.3        pyh5ded981_0          conda-forge
   pluggy                   1.6.0         pyhf9edf01_1          conda-forge
   py-rattler               0.26.0        py311h40f29f8_0       conda-forge
   pybind11-abi             11            hc364b38_1            conda-forge
-  pycosat                  0.6.6         py313hc935821_5       conda-forge
+  pycosat                  0.6.6         py313hc935821_6       conda-forge
   pydantic                 2.13.5        pyhcf101f3_0          conda-forge
   pydantic-core            2.46.5        py313h568d67c_2       conda-forge
   pyproject_hooks          1.2.0         pyhd8ed1ab_1          conda-forge
@@ -198,7 +198,7 @@ List of packages in environment: "/opt/conda"
   unearth                  0.18.3        pyhd8ed1ab_0          conda-forge
   urllib3                  2.8.0         pyhd8ed1ab_0          conda-forge
   yaml-cpp                 0.8.0         h7ac5ae9_1            conda-forge
-  zipp                     4.1.0         pyhcf101f3_0          conda-forge
+  zipp                     4.1.1         pyh5ded981_0          conda-forge
   zstd                     1.5.7         h9d15635_7            conda-forge
 ```
 
@@ -279,7 +279,7 @@ libsemanage2/now 3.9-1build1 arm64 [installed,local]
 libsepol2/now 3.9-2 arm64 [installed,local]
 libsmartcols1/now 2.41.3-3ubuntu2.2 arm64 [installed,local]
 libss2/now 1.47.2-3ubuntu4 arm64 [installed,local]
-libssl3t64/now 3.5.5-1ubuntu3.6 arm64 [installed,local]
+libssl3t64/now 3.5.5-1ubuntu3.7 arm64 [installed,local]
 libstdc++6/now 16-20260322-1ubuntu1 arm64 [installed,local]
 libsystemd0/now 259.5-0ubuntu3.4 arm64 [installed,local]
 libtasn1-6/now 4.21.0-2 arm64 [installed,local]
@@ -298,8 +298,8 @@ mount/now 2.41.3-3ubuntu2.2 arm64 [installed,local]
 ncurses-base/now 6.6+20251231-1 all [installed,local]
 ncurses-bin/now 6.6+20251231-1 arm64 [installed,local]
 netbase/now 6.5build1 all [installed,local]
-openssl-provider-legacy/now 3.5.5-1ubuntu3.6 arm64 [installed,local]
-openssl/now 3.5.5-1ubuntu3.6 arm64 [installed,local]
+openssl-provider-legacy/now 3.5.5-1ubuntu3.7 arm64 [installed,local]
+openssl/now 3.5.5-1ubuntu3.7 arm64 [installed,local]
 passwd/now 1:4.17.4-2ubuntu3 arm64 [installed,local]
 perl-base/now 5.40.1-7ubuntu0.3 arm64 [installed,local]
 procps/now 2:4.0.4-9ubuntu1 arm64 [installed,local]
