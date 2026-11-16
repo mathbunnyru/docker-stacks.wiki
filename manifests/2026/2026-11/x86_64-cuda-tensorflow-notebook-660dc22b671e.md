@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-11-15T16:49:05Z
+- Build timestamp: 2026-11-16T11:00:11Z
 - Docker image: `quay.io/mathbunnyru/tensorflow-notebook:660dc22b671e`
 - Docker image size: 15.9GB
 - Git commit SHA: [660dc22b671e02e765273c9f8931588b4a00f263](https://github.com/mathbunnyru/docker-stacks/commit/660dc22b671e02e765273c9f8931588b4a00f263)
@@ -69,7 +69,7 @@ Python 3.13.18
     conda-build version : not installed
          python version : 3.13.18.final.0
                  solver : rattler (default)
-       virtual packages : __archspec=1=sapphirerapids
+       virtual packages : __archspec=1=x86_64_v4
                           __conda=26.10.0=0
                           __glibc=2.43=0
                           __linux=7.0.0=0
@@ -183,7 +183,7 @@ List of packages in environment: "/opt/conda"
   cairo                             1.18.6        h3c89d7e_0               conda-forge
   certifi                           2026.10.23    pyhd8ed1ab_3             conda-forge
   certipy                           0.2.3         pyhcf101f3_0             conda-forge
-  cffi                              2.1.1         py313ha52865f_3          conda-forge
+  cffi                              2.1.1         py313ha52865f_4          conda-forge
   charset-normalizer                3.5.2         h1114479_0               conda-forge
   click                             8.5.1         pyh5ded981_0             conda-forge
   cloudpickle                       3.1.2         pyhcf101f3_1             conda-forge
@@ -202,9 +202,9 @@ List of packages in environment: "/opt/conda"
   contourpy                         1.4.0         py313h2551ef2_1          conda-forge
   cpp-expected                      1.3.1         h171cf75_1               conda-forge
   cpython                           3.13.18       py313hd8ed1ab_100        conda-forge
-  cryptography                      50.0.2        py311hc91d8b8_0          conda-forge
+  cryptography                      50.0.2        py311hc91d8b8_1          conda-forge
   cycler                            0.12.1        pyhcf101f3_2             conda-forge
-  cython                            3.3.1         py313hb646302_0          conda-forge
+  cython                            3.3.1         py313hb646302_1          conda-forge
   cytoolz                           1.2.0         py313hd42f317_0          conda-forge
   dask                              2023.3.0      pyhd8ed1ab_0             conda-forge
   dask-core                         2023.3.0      pyhd8ed1ab_0             conda-forge
@@ -290,7 +290,7 @@ List of packages in environment: "/opt/conda"
   jupyterlab_widgets                3.0.17        pyhcf101f3_0             conda-forge
   keras                             3.15.1        pypi_0                   pypi
   keyutils                          1.6.3         h7cc23a3_1               conda-forge
-  kiwisolver                        1.5.1         py313h2551ef2_3          conda-forge
+  kiwisolver                        1.5.1         py313h2551ef2_4          conda-forge
   krb5                              1.22.2        hbc21106_2               conda-forge
   lark                              1.3.1         pyhd8ed1ab_0             conda-forge
   lazy-loader                       0.6           pyhd8ed1ab_0             conda-forge
@@ -409,7 +409,7 @@ List of packages in environment: "/opt/conda"
   notebook-shim                     0.2.4         pyhd8ed1ab_1             conda-forge
   numba                             0.68.1        py313h901f96d_0          conda-forge
   numexpr                           2.14.2        py313h2c65a36_101        conda-forge
-  numpy                             2.5.4         py313hb5f73ae_0          conda-forge
+  numpy                             2.5.5         py313hb5f73ae_1          conda-forge
   nvidia-cublas-cu12                12.9.3.13     pypi_0                   pypi
   nvidia-cuda-cupti-cu12            12.9.79       pypi_0                   pypi
   nvidia-cuda-nvcc-cu12             12.9.86       pypi_0                   pypi
@@ -450,7 +450,7 @@ List of packages in environment: "/opt/conda"
   prompt-toolkit                    3.0.53        pyha770c72_0             conda-forge
   propcache                         0.5.4         py313h6cd9899_3          conda-forge
   protobuf                          5.28.3        py313h46c70d0_0          conda-forge
-  psutil                            7.2.2         py313hd42f317_3          conda-forge
+  psutil                            7.2.2         py313hd42f317_4          conda-forge
   pthread-stubs                     0.4           h7cc23a3_1004            conda-forge
   ptyprocess                        0.7.0         pyhd8ed1ab_1             conda-forge
   pure_eval                         0.2.4         pyhd8ed1ab_0             conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-11-15T16:47:58Z
+- Build timestamp: 2026-11-16T11:02:15Z
 - Docker image: `quay.io/mathbunnyru/julia-notebook:660dc22b671e`
 - Docker image size: 4.94GB
 - Git commit SHA: [660dc22b671e02e765273c9f8931588b4a00f263](https://github.com/mathbunnyru/docker-stacks/commit/660dc22b671e02e765273c9f8931588b4a00f263)
@@ -153,7 +153,7 @@ List of packages in environment: "/opt/conda"
   cached_property                2.0.1         pyhcf101f3_0          conda-forge
   certifi                        2026.10.23    pyhd8ed1ab_3          conda-forge
   certipy                        0.2.3         pyhcf101f3_0          conda-forge
-  cffi                           2.1.1         py313h17ab224_3       conda-forge
+  cffi                           2.1.1         py313h17ab224_4       conda-forge
   charset-normalizer             3.5.1         pyhd8ed1ab_0          conda-forge
   colorama                       0.4.6         pyhd8ed1ab_1          conda-forge
   comm                           0.2.3         pyhe01879c_0          conda-forge
@@ -169,7 +169,7 @@ List of packages in environment: "/opt/conda"
   conda-self                     0.3.0         pyhd8ed1ab_0          conda-forge
   cpp-expected                   1.3.1         hdc560ac_1            conda-forge
   cpython                        3.13.18       py313hd8ed1ab_100     conda-forge
-  cryptography                   50.0.2        py311h9269228_0       conda-forge
+  cryptography                   50.0.2        py311h9269228_1       conda-forge
   debugpy                        1.8.22        py313h6aaf4cc_1       conda-forge
   defusedxml                     0.7.1         pyhd8ed1ab_0          conda-forge
   distro                         1.9.0         pyhd8ed1ab_1          conda-forge
@@ -280,7 +280,7 @@ List of packages in environment: "/opt/conda"
   prometheus_client              0.26.0        pyhd8ed1ab_0          conda-forge
   prompt-toolkit                 3.0.53        pyha770c72_0          conda-forge
   propcache                      0.5.4         py313h024482b_3       conda-forge
-  psutil                         7.2.2         py313he745173_3       conda-forge
+  psutil                         7.2.2         py313he745173_4       conda-forge
   ptyprocess                     0.7.0         pyhd8ed1ab_1          conda-forge
   pure_eval                      0.2.4         pyhd8ed1ab_0          conda-forge
   py-rattler                     0.28.1        py311h40f29f8_0       conda-forge

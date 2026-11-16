@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-11-15T16:27:36Z
+- Build timestamp: 2026-11-16T10:40:57Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:660dc22b671e`
 - Docker image size: 831MB
 - Git commit SHA: [660dc22b671e02e765273c9f8931588b4a00f263](https://github.com/mathbunnyru/docker-stacks/commit/660dc22b671e02e765273c9f8931588b4a00f263)
@@ -69,7 +69,7 @@ Python 3.13.18
     conda-build version : not installed
          python version : 3.13.18.final.0
                  solver : rattler (default)
-       virtual packages : __archspec=1=zen2
+       virtual packages : __archspec=1=sapphirerapids
                           __conda=26.10.0=0
                           __glibc=2.43=0
                           __linux=7.0.0=0
@@ -86,7 +86,7 @@ Python 3.13.18
                           /home/jovyan/.conda/envs
     temporary directory : /tmp
                platform : linux-64
-             user-agent : conda/26.10.0 requests/2.34.2 CPython/3.13.18 Linux/7.0.0-1019-azure ubuntu/26.04.1 glibc/2.43 solver/rattler conda-rattler-solver/26.11.0 py-rattler/0.28.1
+             user-agent : conda/26.10.0 requests/2.34.2 CPython/3.13.18 Linux/7.0.0-1016-aws ubuntu/26.04.1 glibc/2.43 solver/rattler conda-rattler-solver/26.11.0 py-rattler/0.28.1
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -109,7 +109,7 @@ Python 3.13.18
        virtual packages : __unix=0=0
                           __linux=7.0.0=0
                           __glibc=2.43=0
-                          __archspec=1=x86_64_v3
+                          __archspec=1=x86_64_v4
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda

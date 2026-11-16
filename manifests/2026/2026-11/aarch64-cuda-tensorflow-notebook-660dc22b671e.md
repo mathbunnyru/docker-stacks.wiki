@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-11-15T16:45:59Z
+- Build timestamp: 2026-11-16T10:59:17Z
 - Docker image: `quay.io/mathbunnyru/tensorflow-notebook:660dc22b671e`
 - Docker image size: 14.8GB
 - Git commit SHA: [660dc22b671e02e765273c9f8931588b4a00f263](https://github.com/mathbunnyru/docker-stacks/commit/660dc22b671e02e765273c9f8931588b4a00f263)
@@ -183,7 +183,7 @@ List of packages in environment: "/opt/conda"
   cairo                             1.18.6        hca320e2_0               conda-forge
   certifi                           2026.10.23    pyhd8ed1ab_3             conda-forge
   certipy                           0.2.3         pyhcf101f3_0             conda-forge
-  cffi                              2.1.1         py313h17ab224_3          conda-forge
+  cffi                              2.1.1         py313h17ab224_4          conda-forge
   charset-normalizer                3.5.1         pyhd8ed1ab_0             conda-forge
   click                             8.5.1         pyh5ded981_0             conda-forge
   cloudpickle                       3.1.2         pyhcf101f3_1             conda-forge
@@ -202,9 +202,9 @@ List of packages in environment: "/opt/conda"
   contourpy                         1.4.0         py313hd336b04_1          conda-forge
   cpp-expected                      1.3.1         hdc560ac_1               conda-forge
   cpython                           3.13.18       py313hd8ed1ab_100        conda-forge
-  cryptography                      50.0.2        py311h9269228_0          conda-forge
+  cryptography                      50.0.2        py311h9269228_1          conda-forge
   cycler                            0.12.1        pyhcf101f3_2             conda-forge
-  cython                            3.3.1         py313h7f966aa_0          conda-forge
+  cython                            3.3.1         py313h7f966aa_1          conda-forge
   cytoolz                           1.2.0         py313he745173_0          conda-forge
   dask                              2023.3.0      pyhd8ed1ab_0             conda-forge
   dask-core                         2023.3.0      pyhd8ed1ab_0             conda-forge
@@ -290,7 +290,7 @@ List of packages in environment: "/opt/conda"
   jupyterlab_widgets                3.0.17        pyhcf101f3_0             conda-forge
   keras                             3.15.1        pypi_0                   pypi
   keyutils                          1.6.3         h5bc82ec_1               conda-forge
-  kiwisolver                        1.5.1         py313hd336b04_3          conda-forge
+  kiwisolver                        1.5.1         py313hd336b04_4          conda-forge
   krb5                              1.22.2        h095d8e5_2               conda-forge
   lark                              1.3.1         pyhd8ed1ab_0             conda-forge
   lazy-loader                       0.6           pyhd8ed1ab_0             conda-forge
@@ -408,7 +408,7 @@ List of packages in environment: "/opt/conda"
   notebook-shim                     0.2.4         pyhd8ed1ab_1             conda-forge
   numba                             0.68.1        py313h6aaf4cc_0          conda-forge
   numexpr                           2.14.2        py313h5421fab_1          conda-forge
-  numpy                             2.5.4         py313h6bbad23_0          conda-forge
+  numpy                             2.5.5         py313h6bbad23_1          conda-forge
   nvidia-cublas-cu12                12.9.3.13     pypi_0                   pypi
   nvidia-cuda-cupti-cu12            12.9.79       pypi_0                   pypi
   nvidia-cuda-nvcc-cu12             12.9.86       pypi_0                   pypi
@@ -449,7 +449,7 @@ List of packages in environment: "/opt/conda"
   prompt-toolkit                    3.0.53        pyha770c72_0             conda-forge
   propcache                         0.5.4         py313h024482b_3          conda-forge
   protobuf                          5.28.3        py313hb6a6212_0          conda-forge
-  psutil                            7.2.2         py313he745173_3          conda-forge
+  psutil                            7.2.2         py313he745173_4          conda-forge
   pthread-stubs                     0.4           h5bc82ec_1004            conda-forge
   ptyprocess                        0.7.0         pyhd8ed1ab_1             conda-forge
   pure_eval                         0.2.4         pyhd8ed1ab_0             conda-forge

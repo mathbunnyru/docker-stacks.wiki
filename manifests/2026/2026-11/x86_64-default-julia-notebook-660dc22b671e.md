@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-11-15T16:48:07Z
+- Build timestamp: 2026-11-16T10:58:31Z
 - Docker image: `quay.io/mathbunnyru/julia-notebook:660dc22b671e`
 - Docker image size: 4.74GB
 - Git commit SHA: [660dc22b671e02e765273c9f8931588b4a00f263](https://github.com/mathbunnyru/docker-stacks/commit/660dc22b671e02e765273c9f8931588b4a00f263)
@@ -69,7 +69,7 @@ Python 3.13.18
     conda-build version : not installed
          python version : 3.13.18.final.0
                  solver : rattler (default)
-       virtual packages : __archspec=1=x86_64_v4
+       virtual packages : __archspec=1=sapphirerapids
                           __conda=26.10.0=0
                           __glibc=2.43=0
                           __linux=7.0.0=0
@@ -86,7 +86,7 @@ Python 3.13.18
                           /home/jovyan/.conda/envs
     temporary directory : /tmp
                platform : linux-64
-             user-agent : conda/26.10.0 requests/2.34.2 CPython/3.13.18 Linux/7.0.0-1019-azure ubuntu/26.04.1 glibc/2.43 solver/rattler conda-rattler-solver/26.11.0 py-rattler/0.28.1
+             user-agent : conda/26.10.0 requests/2.34.2 CPython/3.13.18 Linux/7.0.0-1016-aws ubuntu/26.04.1 glibc/2.43 solver/rattler conda-rattler-solver/26.11.0 py-rattler/0.28.1
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -153,7 +153,7 @@ List of packages in environment: "/opt/conda"
   cached_property                2.0.1         pyhcf101f3_0          conda-forge
   certifi                        2026.10.23    pyhd8ed1ab_3          conda-forge
   certipy                        0.2.3         pyhcf101f3_0          conda-forge
-  cffi                           2.1.1         py313ha52865f_3       conda-forge
+  cffi                           2.1.1         py313ha52865f_4       conda-forge
   charset-normalizer             3.5.2         h1114479_0            conda-forge
   colorama                       0.4.6         pyhd8ed1ab_1          conda-forge
   comm                           0.2.3         pyhe01879c_0          conda-forge
@@ -169,7 +169,7 @@ List of packages in environment: "/opt/conda"
   conda-self                     0.3.0         pyhd8ed1ab_0          conda-forge
   cpp-expected                   1.3.1         h171cf75_1            conda-forge
   cpython                        3.13.18       py313hd8ed1ab_100     conda-forge
-  cryptography                   50.0.2        py311hc91d8b8_0       conda-forge
+  cryptography                   50.0.2        py311hc91d8b8_1       conda-forge
   debugpy                        1.8.22        py313h901f96d_1       conda-forge
   defusedxml                     0.7.1         pyhd8ed1ab_0          conda-forge
   distro                         1.9.0         pyhd8ed1ab_1          conda-forge
@@ -280,7 +280,7 @@ List of packages in environment: "/opt/conda"
   prometheus_client              0.26.0        pyhd8ed1ab_0          conda-forge
   prompt-toolkit                 3.0.53        pyha770c72_0          conda-forge
   propcache                      0.5.4         py313h6cd9899_3       conda-forge
-  psutil                         7.2.2         py313hd42f317_3       conda-forge
+  psutil                         7.2.2         py313hd42f317_4       conda-forge
   ptyprocess                     0.7.0         pyhd8ed1ab_1          conda-forge
   pure_eval                      0.2.4         pyhd8ed1ab_0          conda-forge
   py-rattler                     0.28.1        py311hc91d8b8_0       conda-forge
@@ -600,9 +600,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 4 × AMD EPYC 9V74 80-Core Processor
+  CPU: 4 × Intel(R) Xeon(R) 6975P-C
   WORD_SIZE: 64
-  LLVM: libLLVM-20.1.8 (ORCJIT, znver4)
+  LLVM: libLLVM-20.1.8 (ORCJIT, graniterapids)
   GC: Built with stock GC
 Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
 Environment:
