@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-12-16T11:58:27Z
+- Build timestamp: 2026-12-21T10:08:04Z
 - Docker image: `quay.io/mathbunnyru/docker-stacks-foundation:96f61c4e4d81`
 - Docker image size: 909MB
 - Git commit SHA: [96f61c4e4d818bbf5692bcd2dd95a507599ed394](https://github.com/mathbunnyru/docker-stacks/commit/96f61c4e4d818bbf5692bcd2dd95a507599ed394)
@@ -26,7 +26,7 @@ Python 3.14.11
     conda-build version : not installed
          python version : 3.14.11.final.0
                  solver : rattler (default)
-       virtual packages : __archspec=1=zen2
+       virtual packages : __archspec=1=x86_64_v4
                           __conda=26.11.0=0
                           __glibc=2.43=0
                           __linux=7.0.0=0
@@ -43,7 +43,7 @@ Python 3.14.11
                           /home/jovyan/.conda/envs
     temporary directory : /tmp
                platform : linux-64
-             user-agent : conda/26.11.0 requests/2.34.2 CPython/3.14.11 Linux/7.0.0-1020-azure ubuntu/26.04.1 glibc/2.43 solver/rattler conda-rattler-solver/26.11.0 py-rattler/0.28.1
+             user-agent : conda/26.11.0 requests/2.34.2 CPython/3.14.11 Linux/7.0.0-1024-azure ubuntu/26.04.1 glibc/2.43 solver/rattler conda-rattler-solver/26.11.0 py-rattler/0.28.1
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -66,7 +66,7 @@ Python 3.14.11
        virtual packages : __unix=0=0
                           __linux=7.0.0=0
                           __glibc=2.43=0
-                          __archspec=1=x86_64_v3
+                          __archspec=1=x86_64_v4
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -102,7 +102,7 @@ List of packages in environment: "/opt/conda"
   conda-package-handling   2.6.0         pyh5ded981_0          conda-forge
   conda-package-streaming  0.13.0        pyhd8ed1ab_0          conda-forge
   conda-pycosat-solver     26.10.0       pyh5ded981_0          conda-forge
-  conda-pypi               0.13.0        pyh5ded981_1          conda-forge
+  conda-pypi               26.12.0       pyh5ded981_0          conda-forge
   conda-rattler-solver     26.11.0       pyh5ded981_1          conda-forge
   conda-self               0.4.0         pyhd8ed1ab_0          conda-forge
   cpp-expected             1.3.1         h171cf75_1            conda-forge
@@ -118,8 +118,8 @@ List of packages in environment: "/opt/conda"
   importlib-metadata       10.2.0        pyh5ded981_0          conda-forge
   jinja2                   3.1.6         pyhcf101f3_1          conda-forge
   jupyter_core             5.9.1         pyhc90fa1f_0          conda-forge
-  keyutils                 1.6.3         h7cc23a3_1            conda-forge
-  krb5                     1.22.3        hcdfc7bb_1            conda-forge
+  keyutils                 1.6.3         hebe6cf0_2            conda-forge
+  krb5                     1.22.5        h60a1d8a_1            conda-forge
   lazy-importer            0.1.0         pyh5ded981_0          conda-forge
   ld_impl_linux-64         2.46.1        bootstrap_ha15bf96_3  conda-forge
   libarchive               3.8.11        gpl_h5d826a5_102      conda-forge
@@ -128,8 +128,8 @@ List of packages in environment: "/opt/conda"
   libev                    4.33          h280c20c_3            conda-forge
   libexpat                 2.11.0        hd2095e1_0            conda-forge
   libffi                   3.7.0         h81df57d_1            conda-forge
-  libgcc                   16.2.0        ha9f2e26_8            conda-forge
-  libgomp                  16.2.0        he0feb66_8            conda-forge
+  libgcc                   16.2.0        ha9f2e26_9            conda-forge
+  libgomp                  16.2.0        he0feb66_9            conda-forge
   libiconv                 1.18          h0cb94f2_3            conda-forge
   liblzma                  5.8.5         h7cc23a3_0            conda-forge
   libmamba                 2.10.0        py314h9ca175b_5       conda-forge
@@ -143,7 +143,7 @@ List of packages in environment: "/opt/conda"
   libsolv                  0.7.41        h72ddc62_0            conda-forge
   libsqlite                3.55.0        hf739112_0            conda-forge
   libssh2                  1.11.1        h1814cea_3            conda-forge
-  libstdcxx                16.2.0        h934c35e_8            conda-forge
+  libstdcxx                16.2.0        h934c35e_9            conda-forge
   libuuid                  2.42.4        hcfc3c73_1            conda-forge
   libxml2                  2.15.4        he62e462_2            conda-forge
   libxml2-16               2.15.4        h8e18bcb_2            conda-forge
@@ -159,7 +159,7 @@ List of packages in environment: "/opt/conda"
   openssl                  3.6.5         h781a0a9_0            conda-forge
   packaging                26.4          pyhc364b38_0          conda-forge
   pip                      26.3.1        pyh145f28c_0          conda-forge
-  platformdirs             4.15.1        pyh5ded981_0          conda-forge
+  platformdirs             4.16.0        pyh5ded981_0          conda-forge
   pluggy                   1.7.0         pyh5ded981_0          conda-forge
   py-rattler               0.28.1        py311hc91d8b8_0       conda-forge
   pybind11-abi             11            hc364b38_1            conda-forge
@@ -286,7 +286,7 @@ libuuid1/now 2.41.3-3ubuntu2.4 amd64 [installed,local]
 libxxhash0/now 0.8.3-2build1 amd64 [installed,local]
 libzstd1/now 1.5.7+dfsg-3ubuntu0.1 amd64 [installed,local]
 locales/now 2.43-2ubuntu2.8 all [installed,local]
-login.defs/now 1:4.17.4-2ubuntu3.1 all [installed,local]
+login.defs/now 1:4.17.4-2ubuntu3.2 all [installed,local]
 login/now 1:4.16.0-2+really2.41.3-3ubuntu2.4 amd64 [installed,local]
 logsave/now 1.47.2-3ubuntu4 amd64 [installed,local]
 mawk/now 1.3.4.20260129-1 amd64 [installed,local]
@@ -296,8 +296,8 @@ ncurses-bin/now 6.6+20251231-1 amd64 [installed,local]
 netbase/now 6.5build1 all [installed,local]
 openssl-provider-legacy/now 3.5.5-1ubuntu3.8 amd64 [installed,local]
 openssl/now 3.5.5-1ubuntu3.8 amd64 [installed,local]
-passwd/now 1:4.17.4-2ubuntu3.1 amd64 [installed,local]
-perl-base/now 5.40.1-7ubuntu0.6 amd64 [installed,local]
+passwd/now 1:4.17.4-2ubuntu3.2 amd64 [installed,local]
+perl-base/now 5.40.1-7ubuntu0.7 amd64 [installed,local]
 procps/now 2:4.0.4-9ubuntu1 amd64 [installed,local]
 rust-coreutils/now 0.10.0-1ubuntu2~26.04.2 amd64 [installed,local]
 sed/now 4.9-2ubuntu1 amd64 [installed,local]
